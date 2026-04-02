@@ -1,31 +1,28 @@
 import torch
-import sounddevice as sd
 import numpy as np
+import soundfile as sf
 from transformers import Wav2Vec2Processor, Wav2Vec2ForCTC
 
 # ── Parameters ────────────────────────────────────────────────
-SAMPLE_RATE = 16000   # Wav2Vec2 expects 16kHz audio
-DURATION    = 5       # seconds to record
+SAMPLE_RATE = 16000
 MODEL_ID    = "facebook/wav2vec2-lv-60-espeak-cv-ft"
+AUDIO_PATH  = "01_phoneme_extraction/test.wav"
 
-# ── 1. Record from microphone ─────────────────────────────────
-print(f"Speak for {DURATION} seconds...")
-audio = sd.rec(
-    int(DURATION * SAMPLE_RATE),
-    samplerate=SAMPLE_RATE,
-    channels=1,
-    dtype="float32"
-)
-sd.wait()  # wait until recording is done
-audio = audio.squeeze()  # (N, 1) → (N,)
-print("✅ Recording done")
+# ── 1. Load audio file ────────────────────────────────────────
+print("Loading audio file...")
+audio, sr = sf.read(AUDIO_PATH)
+if audio.ndim == 2:
+    audio = audio.mean(axis=1)
+if sr != SAMPLE_RATE:
+    raise ValueError(f"Expected 16kHz audio, got {sr}Hz. Run: ffmpeg -i input.wav -ar 16000 output.wav")
+print(f"Audio loaded — {len(audio)/sr:.1f} seconds")
 
 # ── 2. Load model ─────────────────────────────────────────────
-print("Loading model (first time = ~1GB download)...")
+print("Loading model...")
 processor = Wav2Vec2Processor.from_pretrained(MODEL_ID)
 model     = Wav2Vec2ForCTC.from_pretrained(MODEL_ID)
 model.eval()
-print("✅ Model loaded")
+print("Model loaded")
 
 # ── 3. Inference ──────────────────────────────────────────────
 inputs = processor(
@@ -41,5 +38,5 @@ with torch.no_grad():
 predicted_ids = torch.argmax(logits, dim=-1)
 phonemes = processor.decode(predicted_ids[0])
 
-print("\n Extracted phoneme sequence:")
+print("\nExtracted phoneme sequence:")
 print(phonemes)
