@@ -1,0 +1,422 @@
+{
+  "D_0000055294": {
+    "true_label": "spoof",
+    "attack": "A12",
+    "prediction": "Real",
+    "confidence": 0.8,
+    "ctc_stream": "---------AS-||B-E----ER-E|B-Y---|-TH-E--|-WHO-L-L-|-----S---A-T--|-U-S--|--OF--|--L-E--V---IN-G||-------------------------------D--I-S-----T-U-R------|-------------D-U---R--INN-G|-THE-|-I----AI---|Q-UIL----||B-E--TW-E-E-N-|THE||FF-IR-STT-||-AN-D||A||-S--E-CC-ON-D|M-A-||-----I-N-----T--EF--T-|-CHR---I--S-T--||----------ANDD-|--E-SS---P--ECI-AL--LY|||--A-||S---A--TE-|-OF|||TH-E---A-T--C--ER--ON-|------|-"
+  },
+  "D_0000112792": {
+    "true_label": "spoof",
+    "attack": "A12",
+    "prediction": "Real",
+    "confidence": 0.8,
+    "ctc_stream": "---------------ANND-||||-H-E-|----------------AN----T--IN--T--E--|S-O-------------T-----R---A--Y----|--S---I-R---||---AND-||||H--E|-W--AS---||-P---AU----SE--|T------RR----------||--S-H-I------|T-E-|RE---V--AL--L--I--O-NN-||------AND-|-A-S-----|-M--E--|TH-IR--Y-Y--||P-ER--S---IN--|-O-T||-|-L------ING||||-AN---Y|---ONE|D-I--T-O--T--||CH--AR--SE-|-OF-||TH---A--T|||-M--IL-LI--O-N-|||----W-IT--|THE-----IR--R-E---P----A-----F-L-||IN|THEE||P-AM-----W-UL--|BB--UR-T-E-R-A--"
+  },
+  "D_0000163696": {
+    "true_label": "spoof",
+    "attack": "A12",
+    "prediction": "Real",
+    "confidence": 0.8,
+    "ctc_stream": "B--E---T---ED-||R-A--T--EF-||-D-I--S--I--T-ENT-||CRRE-E-T--URE--||S-T--E-M--ER|TRRE--ET-||-WH-ENN-||F-A--T--EN-|||||BRRO------N--SS|----||B---O-Y-||||-C----A--M-E-|||-U-P--|-T-O-||THE||-ED--GE-|--OF--||||||||TH|||Y---EEARR--|||--O-L-D-|||--B-R---OW-NN||---OF-F--||-------AN-D-|--S----O---|------|S--AY-S-|--AS--|TH-----A-T-||||---R-AB--B--ERT-||TH-----A--T-||--W-IT---|CH-A--R-AC---T-------------|---------P---------Y---|-B-L---I--HT-----||S--AI-D-||-"
+  },
+  "D_0000200614": {
+    "true_label": "spoof",
+    "attack": "A12",
+    "prediction": "Real",
+    "confidence": 0.8,
+    "ctc_stream": "---CL-E--N-EL-|C--A--S--T--ON--|--A---|B--AL---L-|||SHE'L-LSK-E-N-|FO--IM--|--N----OW-||-I--|-------RRY-||-IT-|TH--I-S||AF--F-EN--D-|O--||-AN-T--ERR-||---N-O-T|TTO-|--A--C-H-B-U--T-|------------------AN---||-----------------"
+  },
+  "D_0000206053": {
+    "true_label": "spoof",
+    "attack": "A12",
+    "prediction": "Real",
+    "confidence": 0.8,
+    "ctc_stream": "-------------------G----A-RR------|-ANND|-I-S||NO-TT|-OF-||H--A---T-|-AN-------G-O---||---OR-----E--|---AND-------ON---GE--|L-A-Y--|M-EN--|M-A--|-G-RE-A-||BL-O--K--MO-----N-|-F--EL--L-E--S|W-ITH||||A||TH-R-IS-T---W--Y----------W-ITH|||||THE|B-O--D-I-ST--EN---|-A-ND---|----RR-------ING------S|-B--A-R-----|-----AND----M-----------------------|-OFF-||-N-E-B--O-----I---|D-E-MMA--C-O--NT--|--------IG---N--|"
+  },
+  "D_0000262228": {
+    "true_label": "spoof",
+    "attack": "A12",
+    "prediction": "Real",
+    "confidence": 0.8,
+    "ctc_stream": "--------N-E---|--O----|M--A-N--||-F--OR-T-E--R-|E-V-E-R--|-F-L-E--E-T---B-E--T-OR-||----F-I-N--ISHH---||-E---W-OR--D-||-----------------------------------------------------------IT-|-A-|----WR-ON-G-|||||--T-R-A--D|OF-||--G------A-------SS--||---O-V-ER-||-E------F-L--I--P----T-I--ON--||--------A---AN--||-W-O---IN-|OF||-A|-T---E----R--S|--O----||M-I-GHT|B--E---|--S---O---|--I------|-------S--EN-T-------||----------"
+  },
+  "D_0000363196": {
+    "true_label": "spoof",
+    "attack": "A12",
+    "prediction": "Real",
+    "confidence": 0.8,
+    "ctc_stream": "--O---RR----I--|-----T---AC---T-R-I-N-A----C--A--S---I---M--E---|-----QU-IC-K-|----------------------------T--RA---N--|-E-N----B-O-RRR-SS|-AT-|-M--O----S---IL--V---||--------------------T-E--|-E----SS--L--A--N-A---C--A---|SS--NG-AM-B-LE-----------|M-E--||"
+  },
+  "D_0000375397": {
+    "true_label": "spoof",
+    "attack": "A12",
+    "prediction": "Real",
+    "confidence": 0.8,
+    "ctc_stream": "-----H--A--S-|-M--E--|-----D|Y--E-T-ER-S--IN----E-----S|-E--C--------ER--M-A-N--||---AN-|---A-|--A-N-T-|V--E---ON----|--S-H--I---L-----||B--E--M--E----S----Y--||-----ND|-N-A--T------O---N--Y--|---AN-|---A-----|"
+  },
+  "D_0000491968": {
+    "true_label": "spoof",
+    "attack": "A12",
+    "prediction": "Real",
+    "confidence": 0.8,
+    "ctc_stream": "-F---ARR-N-----E---|--AN----------------|WE--|HAVE||B--ONE||M--ON-|THE|-A---------|--F--AN--|--O---C--O--S|----D------A--N-------|---C----ARR----|H-E--|W-A-S-||A||-V---E-RR-Y--|||-----L-EAR-N--I-NG||-E--R---AP--T-I-ON--||----------------------------------|---ON---TH--------TH-||PH-I-L---O-SS--O-PH----Y--|||-----T-HE-|--------VI---L-I--T---|---S----I----E-SS|WIL-L|TT-I--KE|-AS"
+  },
+  "D_0000507025": {
+    "true_label": "spoof",
+    "attack": "A12",
+    "prediction": "Real",
+    "confidence": 0.8,
+    "ctc_stream": "------------------AF--T--ER-||W--E--||||AAT--T-EM-P-T---TO--|THE||HIN--N-ERRS-|WI-L-L|D-EARR-N-|||||I-|SH-AL--L||P--------F---F||YOU-R||T---U-N--I---T----Y---|--THE||F--AS-S-I---H-I-N--|||-------------------------------------------------M--IS--S--||B-----RU--S-T-O-N---|||------H---OW||W-UL-|H-E-||BE--L-I--KE||-F-OR||-E||-N-I--VE--||-I-|SH-AL-L||||------NN----OW----|-WH-AT-|||"
+  },
+  "D_0000551293": {
+    "true_label": "spoof",
+    "attack": "A12",
+    "prediction": "Real",
+    "confidence": 0.8,
+    "ctc_stream": "--------RR-D-A-N----------R-A--N---|F--A-C-|FOR--S|--O----K-IN-||-IS-||-N-O--|-ONE||--O-N---||----B--R---OW-N--||---------------------W--EL-LL||H-E--|H-AD-|-T--OUGHT|-O------|YYOU---|B-U--|-I--||NI--T--||W-IT-||THE|F--E--OF---IN|I-|FE-RR-|NE----T--IN-G-||TH----A-T-|||-W-O----R-D|-IN-|P-EA-C--AB--LE||||H----F--OUGHT-ER--D||L----O-V-||O---P-------NNA-NE-|---S------I---S----------|-"
+  },
+  "D_0000588232": {
+    "true_label": "spoof",
+    "attack": "A12",
+    "prediction": "Real",
+    "confidence": 0.8,
+    "ctc_stream": "---------------A----T-E--------|-L-----A----D----R--IT-----A---|-N---I------------T-|-M--E--||||-----------------------------AN-D|---|-T-R-E------||------------------I---SS--|-M---E-|||----T-R-I--D--||--P-L-E-ASSE||G--O-|||--H-A-RR--G----L--I---E-N--|||------------------------------L-E-T-''S|-B--E---|||---"
+  },
+  "D_0000797833": {
+    "true_label": "spoof",
+    "attack": "A12",
+    "prediction": "Real",
+    "confidence": 0.8,
+    "ctc_stream": "----F--OR--|-TH-I-RR--|-L---A-M------A--P--S|------------P---AA--PP--ERR--||---------F--ORR--|-G-R-----A--T--IN--||||||||M--ANN--Y||--O-TTH-ER--|||--THH--I-NG--SS|---------N---A---T--S-|T-O--|B-E--||A||-----------------AN-D||-Y---OU--|-UN-D--ER-----------S----O---||--------------------AND-||---A--PP-RR-I-LL||------------------------A-N--T-|-B-E--L--A----T------Y-|||"
+  },
+  "D_0000802180": {
+    "true_label": "spoof",
+    "attack": "A12",
+    "prediction": "Real",
+    "confidence": 0.8,
+    "ctc_stream": "------S---OM-E---T---I-ME-S||||--N------OW-|||---E------|-CR--OS---S----I-SS-|--------TH----A-TT|||-M-A-N-|-W-H------Y--|||---------------------IT--|-P-A-----TH--O---S--||----Y-I----|N-O---|-SH---E--N-K---A--|-E---R-----||---------------------------I---G---O----|--E-X----IN-----|HO---L-EM---|-------------------------A---|H-AV----THR---E---||--TH-AT-|--FFR-OM-||V-E-LL-F----S--AT-|M-Y---||L--A-R-G-E-S-T|--I--|F-E---S----VIL--LY-E---|--O------||||SS--N-E--E-L--INGG|--F-O----"
+  },
+  "D_0000805624": {
+    "true_label": "spoof",
+    "attack": "A12",
+    "prediction": "Real",
+    "confidence": 0.8,
+    "ctc_stream": "---------B--EC--T--E--|THE-|-C--A--R---T-||R-A---T-ER--N--A--N---|||-L---A-Y-||-ON-|THE||FL--OR--SH--|||B-E--H--INND||THE||-T---A---BB--LLE-||||----------------------AN-D-|||-----------------------------------------------C--O-V-E-R-EDD|W--ITH|-WITH-||A||-W--I---T-|H-EA-P-------|--CH---AR-----N-|T-O-|-H-IM--|||----"
+  },
+  "D_0000826183": {
+    "true_label": "spoof",
+    "attack": "A12",
+    "prediction": "Real",
+    "confidence": 0.8,
+    "ctc_stream": "-----UN----C-OMPL-A-T--ING||-THE-|GR-OU-ND|-AT-|W--I---S------IN-|--A-|G---E-NN----|---------------------------TH-AT-----UL-D|-TH-A--T---|-W--ERR--|THHE||RO-OM-|--EVEEN--ING|||-C-RR-OW-D--E-|W-E--|-O---IN--||A-C-ROS-S||THE|---------"
+  },
+  "D_0000826855": {
+    "true_label": "spoof",
+    "attack": "A12",
+    "prediction": "Real",
+    "confidence": 0.8,
+    "ctc_stream": "-TH-IN---P--I--T--------|--K-----I-N-D--S||--OF||------EM--P-EE-RR---O-R---||--T---IN-K|--A---YOU-||-CO-ULD---||S--E---E||-AL--L|TH-E-R-||S------OW-------EE-S-|||-SS-T----OU---T--|-W----A---V---INNG|||---------------------------------"
+  },
+  "D_0000851425": {
+    "true_label": "spoof",
+    "attack": "A12",
+    "prediction": "Fake",
+    "confidence": 0.8,
+    "ctc_stream": "----IT''S|-TH----A--T||||---SSHE||HAD-|-F-O--SS--A--G--AN||LO-OKED|AT||HIS-SENCE|ON||IISS|OW-N-||-----E---V---ERRR-|-----------AN-||NA----||-N-E-SE-T-I-ME-S|W-ARE|FFL-I--D--E-|-E---||----S--IN-C-E-|-TH-ATT-|-----SHE||S-AI-D|||---"
+  },
+  "D_0000853819": {
+    "true_label": "spoof",
+    "attack": "A12",
+    "prediction": "Real",
+    "confidence": 0.8,
+    "ctc_stream": "------------I--||-CR-E-PP-T-|-------OU-T-|OOF||MM-Y--||---V---O-I--CE-||-IN-|||A||-M-AN--N--ERR-||------O-----||S---A-----AN-GE||OFF-||--A-L----AR-M---||--OR-----A---D-L--I-N--||---AD--D--EDD||||-QUU---I--EE-T---L--Y--|--T--O-||THE|-M-AN-----ON--|Y-OU--||||B-ET--T--E-RR-|---OL---||--N-----O----T--|------E-R-|--IN---D-------|"
+  },
+  "D_0000912745": {
+    "true_label": "spoof",
+    "attack": "A12",
+    "prediction": "Real",
+    "confidence": 0.8,
+    "ctc_stream": "-------H--E--N-----O--S||-----F-E----I---T----O--S--||---W-AT'S||A-|TU-R-N-I-V-ALL--|------------------------T-EY---|CO--T-|RRE--EAASED-|WITH|YOUURN-ING---L-|IN-||THE|B-A-R-G--Y-|AN--|S--UB--V-LLENNC---T-Y---||S--ILL-K-S||||-"
+  },
+  "D_0001101325": {
+    "true_label": "spoof",
+    "attack": "A12",
+    "prediction": "Real",
+    "confidence": 0.8,
+    "ctc_stream": "-----------B--E--INGG||TH-E||C-----A---SEE|||---H--E-|-W-ENN-T-||----ONN-||||------T---UR--N---ING-||--T--O-|-T-EL--L|-I-|W-OULDDN'T||Y-OU--|-C---AN--G-----|-M-E--|-RRIIG-HT-|--IN-|--O----|-O--T---ER--|-T-O-||TH-----A-T-|||---I-F-||---E-----||-T--O-|---E-||C--OM-M--AN-D----E-R-|--I-----D--ER-----||H--IM-||-TH----A--T-||----W-E--VE-|"
+  },
+  "D_0001235914": {
+    "true_label": "spoof",
+    "attack": "A12",
+    "prediction": "Real",
+    "confidence": 0.8,
+    "ctc_stream": "-----------------------------------H-E-||D-OES-|Y-OU||KNNOW--||||-M-E--||---------------------------------------------D-O-----T||-AL--L||RE---LI-----RR-Y-||M--ONEY-||||-----------------------------------TH----A--T||||M-E-N-|HA-VE||M--O-NE-Y--|||--------------------------------A-N--|T-E---|S-H-O-L---B-E-|G-I-V----|||"
+  },
+  "D_0001242928": {
+    "true_label": "spoof",
+    "attack": "A12",
+    "prediction": "Real",
+    "confidence": 0.8,
+    "ctc_stream": "---------F--OR--||-W-E--|AL--L--S---O----R-|||M--AY--|-B-E------||S--OM--|D---A--T-----||--F--OR--||M---AS---T---ERR---|-----O---------------|----B-U-T-|W--E-|-ARE|||J--US-T-|-AS--|---AS--|-A|-L---I--KEE-----L--Y-|-A---|T--O-|B--E---------IS--T-----|----OR--|-R-----I-N-----T----O-N-||------------O------"
+  },
+  "D_0001285222": {
+    "true_label": "spoof",
+    "attack": "A12",
+    "prediction": "Fake",
+    "confidence": 0.8,
+    "ctc_stream": "----FRRE--E----B---OA-R-|THAT|||HE||S-CHHO--O-L---||--SE---E-M-ED--||-----T-O-||B-E-||HIISS||P-AR--T--I--C---U-LL-ARR|||FRRIIEENND--|----------AN-D||-E-MM-A-NN-IAA--|-C-AL--LLED-||--O-||HH-IM--|THE||-H-OW--|D-I-D||TH-EY-||-OM--M-I---T------|||----------B-E--C--AU-SE||-IF-|--I-||-E-V-ERR|||HHO--LL--I--D--AY|||||W-AS-|--W--ANNC-------||F-OR-|-H--A--RR-I--O---|WH-ICH||||------B-E--C--A-ME-|--A-LL-E-V-----A--R---|-IN-|TE"
+  },
+  "D_0001322077": {
+    "true_label": "spoof",
+    "attack": "A12",
+    "prediction": "Real",
+    "confidence": 0.8,
+    "ctc_stream": "-|---OF-|-M--A-NN---Y-|||--Y-OU--R-SS||--B-UT--T-ER-|--------------------------THIN-K-S|--OF--|THH-I------IN--|-------------ANDD|--T---RR-E-E--|--F---I--S---T-----O---SS|-------IN--|-T---A----V--E--|--------------I-------C--O--|--AN----A-T-|--W------A-----||--------------IF---|||-B--L--O--------R---I---|------------------------------A------R--|-A-V--N----|T--E----G-R---E---|F-OR---|-M-E--R-I-T--|--W--O------D--AN-|W--I---|"
+  },
+  "D_0001339381": {
+    "true_label": "spoof",
+    "attack": "A12",
+    "prediction": "Real",
+    "confidence": 0.8,
+    "ctc_stream": "------------------AN-------H-E--|M-US-T-----||-T--A-KEE|||-SH-AR----ES||OF-||MIS-SS|MU-SST--ICC-|A--BOU-T|THE|RO--OM--SS-|---------SHHE-|W-AS-|--AT----|-THE-|S---A-MEE||---A--G-E-||-------------C---LL-E--B-E---L--E-N--T--||---------------------------ONN--L--Y||-V--AR---T--ERR-|||-TH-A---S-|THE-|P-RI--S-ON----|S----S---T--E-L--T---|-----------------------------------------------"
+  },
+  "D_0001392742": {
+    "true_label": "spoof",
+    "attack": "A12",
+    "prediction": "Real",
+    "confidence": 0.8,
+    "ctc_stream": "--------Y--E-------S--|-T--E---||-----O-V-ER-----O-----F--A-----|-R-------L--ORR---C-------O--R-----OU-S-----L--YY-||-------AT-|-I---|-C--AN-------|----C--E-----S-H---||A-G--AII-N-||----I-------AL---|-IT-|W--A-S-|-W--I-SS----S-|--------------O--T-ER--|T--AN-|-I----E---M-Y------||G--O-V----N--A-N-----S|---A-T-|-T-O--|B-E---||W--I---|----TH--E-R---I-N--|-N-A--B----E--||----------------AND|--A-||-F--A---G-E-R-N---|---AN--|---A-|-S--ER-T-AONN-|----------------------"
+  },
+  "D_0001403914": {
+    "true_label": "spoof",
+    "attack": "A12",
+    "prediction": "Real",
+    "confidence": 0.8,
+    "ctc_stream": "---I---S-|-QUU-I--TE-||-TR----I-S----IN---||----A---D--||-----T---I--SS||-M-A--D--|-AN-|V-I---S-IT-||S---O---|-----S--W--E--E--T-||-----ANDD||||---S---O---|-----UN----L--I-KE-||--AN---Y|-B--O----D----Y--|---W---E-L--L-||||----"
+  },
+  "D_0001492639": {
+    "true_label": "spoof",
+    "attack": "A12",
+    "prediction": "Real",
+    "confidence": 0.8,
+    "ctc_stream": "---GO--OD-|W-ORR-D-||YOU|C--AND|---------------------------TH-A-T-||-I--|||W-UL-N'T||R-E---H--O-I---L--T||OF--FFUL-||SHA-R-||--GLLA-N-CE||||--A------I----|SS--IM---||--O-----|S-I-L----I--S-||B--O-T--|OF|--EN||B--A----N-E--T-O--|--ET-|-AR-D-O----EN--|-------------------------S--A--YE||TH---A-TT||||M-A---DY--------"
+  },
+  "D_0001506121": {
+    "true_label": "spoof",
+    "attack": "A12",
+    "prediction": "Real",
+    "confidence": 0.8,
+    "ctc_stream": "------------A----O--||MA------M---|-A---||PP-L-A--CE-|TO-|D-RR-----|---A-----|-------------------------B-EL--L--SS|AR-----IN-||M-Y----||S--E------IN----||-------------------------I-----|TH-I-SS---G-A---T|THEE|O-THHER||ME---||S----IN---S|S-IL-D-|HIN||WITH|---I-||-INN-----|---------------------------AND||TH-E---|"
+  },
+  "D_0000017662": {
+    "true_label": "bonafide",
+    "attack": "bonafide",
+    "prediction": "Real",
+    "confidence": 0.8,
+    "ctc_stream": "-G---U-Y--|||||----------------------------------I-||-GUEES--S-||-I||SSH-AA-NN'TT||-F--OR--G--E-TT||-THH---ISS-|||-----------------------------------------D--ONN'TT||Y-OU-||T--AKKE|||--N--O---||-P-AIINN--S||T-O-||RRE--M-E-M-B-ER-||IT|||B-E---F--OR-E||||--S---I--S--|"
+  },
+  "D_0000049750": {
+    "true_label": "bonafide",
+    "attack": "bonafide",
+    "prediction": "Real",
+    "confidence": 0.8,
+    "ctc_stream": "-----S-AI-DD||THHEE|-O-LL-D|||L--A---D---Y-|||------WWRR---A-T-H----F--UL----L-YY||||----------------------------------------------OO---H--|||---L-------AW-||||--------------------G-R--OA-N-ED||THHE||C-ON--D---UC-T--O-R-||-----------------------I--'M--||--SS--ICCKK-||OF|||"
+  },
+  "D_0000065563": {
+    "true_label": "bonafide",
+    "attack": "bonafide",
+    "prediction": "Real",
+    "confidence": 0.8,
+    "ctc_stream": "FERR--||||T-O||-P--AY-||HHE-R||||P---AAS---SS---A-G-E||--------------------------I-|||-S---AWW--||HHEER-|||-W-I-TH-||--M---Y--||---OW--NN||-----EYYEES|||----------------------------NN-OW||YOUU'RE||GOING|||TO||-P-U-T-|HHER||----OF--FF|||-THE-|-T-RR--AAI-N-|||--------------------------------------I-T-''S-||-AL---LL|||RR----IGHHT|||--M-----A'AAAM--||||---------"
+  },
+  "D_0000078940": {
+    "true_label": "bonafide",
+    "attack": "bonafide",
+    "prediction": "Real",
+    "confidence": 0.8,
+    "ctc_stream": "--------ANDD||-C-AN---N-O--T-||-B--EA-RR|||--NN----O-I--S-E-|||------ANND|||-BB--U-S--TT---LLEE||||----------------------------IFF||Y--OU||C--ANN-||B-E--|--QU------I----EE--T--|||-------------I-||SHH-AL---L||BE-||G-LL-AA-DD||T-O|||-S--E--EE|||Y-OUU-||---OF--F|"
+  },
+  "D_0000327853": {
+    "true_label": "bonafide",
+    "attack": "bonafide",
+    "prediction": "Real",
+    "confidence": 0.8,
+    "ctc_stream": "--TH-E-||-O--T-H-ERR||-P-R-E--S----EN--CE-||------IN-||-HH-ER-||HH----A-NN-D--S|||---------------------------------------------AN-D-||---TH------E--SSEE-|||----M----Y--||-D----E---ARRR----SS-||--------------------------SHH-E-||--S---AI--DD||||---------------------------I---||-----AS--K--"
+  },
+  "D_0000457675": {
+    "true_label": "bonafide",
+    "attack": "bonafide",
+    "prediction": "Real",
+    "confidence": 0.8,
+    "ctc_stream": "----------------B-E---F--ORREE|||THEE||EN-D-||-OF|||TH-E|||W-EE---E-K--||--TH-E-||-CH--IL-D-RR-EN-|-H-ADD||-L---E-F--T--|------OF--F-||-LOO--OK---INGG||-G-RR---A--VEE||----AT-||TTH-E||-L---A--D-----Y|||-------"
+  },
+  "D_0000509314": {
+    "true_label": "bonafide",
+    "attack": "bonafide",
+    "prediction": "Real",
+    "confidence": 0.8,
+    "ctc_stream": "---F---A---TH-ERR-'SS|N--A-MEE-||-P-INN--NE-D||-IN---S----I-DEE||Y--OU-R||--DDRR--ESS--SS--||-----------------------------------------HHEEREE--'S||||A|||L---UU-NN-C-H-|||------------------------------AN-D-|-HH--E|||P-R-OO-D--UU-C-EDD||--A||P---ARR---C-EELL-||FRROM-||HHE-R||P---OC---K---ET-||-----------------------D-O-N-'T-|--F-RR--E--T--||----------------S---I-SS-T--ERR-|-C--A--N-'T-||-G--E-T--||-H---O-ME-|||-M--U-CH-|||B--E--F--OREE||||-B-R-EAAKK--F---A-S-T-||---"
+  },
+  "D_0000520633": {
+    "true_label": "bonafide",
+    "attack": "bonafide",
+    "prediction": "Real",
+    "confidence": 0.8,
+    "ctc_stream": "---------------------AN-D-|-WHH-EN-||THEE||-W--INN-D-||B-LL--EEW-||--A--C--R--OOS--SSS-|||-THHE-|--FF---I-E-LLDD--||-----------TH-EE||-CC-R-EE-A-T---URE-|-WHHO-||-G-U-AR-D--ED-|||THE||-C-----ORR--N--|||---S-HOO---O-K-||-W-ITTH-||-R---A--GGEE-||--FRR-OM-|-"
+  },
+  "D_0000521641": {
+    "true_label": "bonafide",
+    "attack": "bonafide",
+    "prediction": "Real",
+    "confidence": 0.8,
+    "ctc_stream": "------D--U-R-ING-|TH-ESEE||--F---O-R--T--Y-|EIIGHTT||-H---OU---RR---SS|||---------------------------------Y-OU---||M-E-AAN---WH---ILLEE||||--B---OR--R-OW---||M--Y-||-R---O---N--||-F----I---LL--Y--||--------------------------Y-OUURR||-OWW-NN-|--M----A---RR-E-|---A-S--||-TH--A-T|||---B---E------T||--------"
+  },
+  "D_0000521914": {
+    "true_label": "bonafide",
+    "attack": "bonafide",
+    "prediction": "Real",
+    "confidence": 0.8,
+    "ctc_stream": "F-ORR|||CHH--IIL-DD-R--ENN|||--------------------W-H-ICHH||||-------AA--GGE-||-AN-D||-W-EE-A-K----N--ES--SSS||-H--AD-||----AL----M--O-SSTT||--M-AA-DEE||H-EER|||--FF----A-N----C-----YY-|||-W--AS--|SS----N-IP--P-ED||---AN-D||-B--L---I-GH-TT---EE-D-||||-----------------------B-E--G---A--NN-||TT--O||------"
+  },
+  "D_0000527206": {
+    "true_label": "bonafide",
+    "attack": "bonafide",
+    "prediction": "Fake",
+    "confidence": 0.8,
+    "ctc_stream": "--------------AN-D||||-TH--E-N--|||------ALL--L|||||THH--O-SEE|||----O-LLDD|||-D----A-Y--SS-|||--C---A-MEE||--F-R--E-SSHH-||-T--O---||H-ERR|-M-----I-N-D-|||--------------------------------MMIS---SSUSSS||H----OWW----ARR-D--||HH-AD-||-S--EN--T-||-A||-F-RIIENN-D||-T--O-||-L--OON--D---O-NN-|||---------T--O||G-E-TT||||||-"
+  },
+  "D_0000527962": {
+    "true_label": "bonafide",
+    "attack": "bonafide",
+    "prediction": "Real",
+    "confidence": 0.8,
+    "ctc_stream": "-----ANDD||W-EL--L-||-SH-EE||--M----IG-H-T-||-------------------F--OR-|-SH-E||W-AAS-||--V---EE--RR---YY-|||--------V----E-RRR--Y-|||-H--U-NN-GG--RR---Y-||||-------------------ANNDD||---AS--||SH-E||-W-AS||-N--OW-||||TTO---O-||------O-LLDD|||--AND|||L---A--ME-||-T-O-|-G--O-||----OF---F-|||||-----ANN---Y-||---D---I-SS--T-----ANN--C-E-||--T--O-||--F----O-RRRR--A--GE--||F--OR-||H-E-R--SS----ELL-F-||-----"
+  },
+  "D_0000533170": {
+    "true_label": "bonafide",
+    "attack": "bonafide",
+    "prediction": "Real",
+    "confidence": 0.8,
+    "ctc_stream": "----C----AP--T---ENN--D----A----N--I--||H--AD--|--STH---UC--K-||-A---B-U-RR-I--D|||-T-R--EAA--S---UREE|||-----------------------S---AI-D-||-MM-I-SS--T---ER-|||--G-O--OD-----F---EL---L--OW-|||-------------------------TT-WW--AS-|||A||J----O--KEE||-IN-||THE||--P----U-B--LL---IC--SS-||--------------ANDD||W-ITH-|THE|||STRRE--ET"
+  },
+  "D_0000591718": {
+    "true_label": "bonafide",
+    "attack": "bonafide",
+    "prediction": "Real",
+    "confidence": 0.8,
+    "ctc_stream": "--------------------M-IS-SSSS|-B--E-L----CH--ER---||HH-AD||--W-ITTH---DRR-AWW-NN||T--O-||H-ERR||-GR-EEA-T--||-H---OUU-S-E||------------------A-S---T--ER-|-IN---S--ISS--T---INGG||TH-AT||--I-||-M-US-T||-B-E-|-F---E--DD||||----ONN-CE|||-"
+  },
+  "D_0000659758": {
+    "true_label": "bonafide",
+    "attack": "bonafide",
+    "prediction": "Real",
+    "confidence": 0.8,
+    "ctc_stream": "-----------ANN-D-||-----ONN--L-Y-|||A||--F--E---E-BB--LLE|||----------Y------E--SS--||--------------------------------WH-ENN-||SHHEE||--S--UD---D-EENN--LL-YY||||---T-----UR-N-EDD|||-ANDD||-TH-R--EW--||TH-E||-L--I-GHHT-||--OF-||TH-E||-L---AN---T--E-RNN-||-----ON-||-H-EER|||-W-ITTH-|||A||-B-R---ISS-K---||---------------------D--O-NN''T-||Y-OUU||-W--AN--T-|||T-O-|-KKNN-OW-|||WHH-AT-||L-----I-E|-AMM-|||GOOINNG-||TO||"
+  },
+  "D_0000711460": {
+    "true_label": "bonafide",
+    "attack": "bonafide",
+    "prediction": "Real",
+    "confidence": 0.8,
+    "ctc_stream": "--------|-TH--EMM-|||------------------------------------B--UT-|-SSH-E|||-TH--OUGGHTT-||T--AT-|---SHH-EE||-W-O-ULDD||||---OB----SS-----ERR-V-E-||-TH-EI-R|||W---A---S-T-E-|-F----I-RR--SS-TT-||-----------------------------------AN-D-||-IN-||--D---O---INNG-||---SS-----O--|||||-----SSH-E-||--S----AW---|||-SS--EE-V-ERRAAL--|||-TH--IN-G--SS-||--WH-ICCHH|||--P-L-EEAA-S-EDD||HH-ERR||||-------------------"
+  },
+  "D_0000712111": {
+    "true_label": "bonafide",
+    "attack": "bonafide",
+    "prediction": "Real",
+    "confidence": 0.8,
+    "ctc_stream": "H--E--RE-||-----------B--UT-||-A-|BBRR-A--K-E---M--A-N-|||--C---A-MMEE|||---------------------------------------G---O--D-||C---AR--R-I-ED||-B-E-Y-O-N-D||Y-OURR||S-T---A---T-I-ONN-||||LIT--TL-E||G-I-R--L-||---------------YOU--'REE|||IN||C---A-NN---A-D---A--||N---OW-|||-----------B-UT-|-IT''S||---AL---LL|||-R--IGGHT-|||---------W-E-'L--L|SH---I--P-|YY-OU-||--OF--FF|||AT||THE|||N-E-X--T-||S-T-----ALP--|------------------------N---O--B--ERR-||-EIIGHHTH-||-W-I-L--L||T-A-"
+  },
+  "D_0000729772": {
+    "true_label": "bonafide",
+    "attack": "bonafide",
+    "prediction": "Real",
+    "confidence": 0.8,
+    "ctc_stream": "--G----IRR--LL--|||-------------------THOU-GH||SH-E||-W-AS-||-TOO---OO-||-------O-LLLD-|||------TT-O-||-B-EE-||--S-----O---||---C-----AL---LEED|||---------------------------B-U-T-||ITT||-W-ASS||A|||--H---A---B--I--T--|---IN--||TH---O-SEE||-D----A-Y--SS-|-------AN--|-R--I-S----T---Y-|--O-LL-D-||-LL-A--D-"
+  },
+  "D_0000853105": {
+    "true_label": "bonafide",
+    "attack": "bonafide",
+    "prediction": "Real",
+    "confidence": 0.8,
+    "ctc_stream": "-JJ---U--LL---------Y--||||-------------------------IN---||A||--V---EE--RR--Y-||||---H-----O----T--||------C--L-----O---S-E--|---D-----A-Y-|||------------------------------M-ISS--SSUSS|||H---OW----AR-D--||SS-A---TT-|||AT|||HHE-R||-W--INN--D----OW-||||-------------------------------AN-D-|-S--O--|||THE||LL-IT---T-LEE|||-----O-N-EESS||||--G---O---||--A-S-|-----U---S--U----AALL|||||-"
+  },
+  "D_0000861232": {
+    "true_label": "bonafide",
+    "attack": "bonafide",
+    "prediction": "Real",
+    "confidence": 0.8,
+    "ctc_stream": "------M----O-VE--||----T--O-|-B--R-EE-ATHHEE||----------------------------------AAL--L-|-H-ERR|||-L--IIFFE-||H-AAD||B-E--EN||SS--P-E-N-TT||||IN|||THE|||-QU----I--E-TT-||---PRR--E----C----INNC-T-S|||-----OF||||TH-E|||-A--S------Y--L---UMM|||------------"
+  },
+  "D_0000896911": {
+    "true_label": "bonafide",
+    "attack": "bonafide",
+    "prediction": "Real",
+    "confidence": 0.8,
+    "ctc_stream": "---------T--EL--L-||--USS-||-M-ISS---TRR-ES--SSS||-T-H-ATT|TTHEE||M-IS--S---ESSSS|-W--ERRE-|-W-IT-H-||TH-E||-L--A--DD---Y-|||------------------------ANNDD||T-H-AT-||-SHH-E||-WOOUL-D-|--K-E---EP-||-TH-EMM-|---TIIL-L||TH-E||S-T---OR--M-||WW-ASS-|-----OO-V---ERR||||--"
+  },
+  "D_0000901594": {
+    "true_label": "bonafide",
+    "attack": "bonafide",
+    "prediction": "Real",
+    "confidence": 0.8,
+    "ctc_stream": "------S---O---L-E-|-A---C-R----OS---SS-|||----------HH-AL-F-||--DRR-ES--SSED-|----------T-O-||M--Y-||-F---A--TTHEER-''SS|-RROO--OM--||-T--O||-CH---AAN--GEE|||-IT||----------------------TH-E|||F--AIIN-T--|RR-AA-C-E-||OF"
+  },
+  "D_0000952267": {
+    "true_label": "bonafide",
+    "attack": "bonafide",
+    "prediction": "Real",
+    "confidence": 0.8,
+    "ctc_stream": "-----A-|--M--A--G---I-SSS-T-RR--AA-TE-||------------------AL--LL|||-TH--INNG--SS||------AR-E|||-P---OSS--SS---I-B--LLEE||-------------------------B--UT|||I|||DOONN'TT||TH-IN-K-||-IT||||||T||------ALL-LL||--L---IKE-||"
+  },
+  "D_0000982528": {
+    "true_label": "bonafide",
+    "attack": "bonafide",
+    "prediction": "Real",
+    "confidence": 0.8,
+    "ctc_stream": "------WH-AT-||WASS||TTHE||-N-AA-MEE||OF-||-H-ISS||--T--EE-A--C-H---ER--|||------------------------------------A-||C---A-P---AI-N||BRR--A--N---S--K---O----||-M-----AAAN--|||----------------HE-||IS-||-A-||T--E-A-CHH--ERR-||-AT-||-S-T--E--M----C-----O----S--||----------------------------------"
+  },
+  "D_0001049623": {
+    "true_label": "bonafide",
+    "attack": "bonafide",
+    "prediction": "Real",
+    "confidence": 0.8,
+    "ctc_stream": "--THEY-|W-ER-E||G-O--IINGG||--OU-T-||-OF|||TH-E||-C--OUUNN--T-RR---Y-||--AN-D||SH-E||W--AS-||--F----A-RR-|--IGN-||Y---EEA-RR---SS-|||------------------------SH--E-||--M-----IG-HTT-|||--------------P-EER-HH----A--P--SS||-----------------------NN-E-V-ERR|||-S-E--E-||TTH-EM-||--A-G---AI-N|||||------------IN-||-TH--I-S-||---W---ORR-LLLDD-||||-----------------------------------------SSH-E-||-TH-E-N--|||-SS--PP---O-K-E"
+  },
+  "D_0001108885": {
+    "true_label": "bonafide",
+    "attack": "bonafide",
+    "prediction": "Real",
+    "confidence": 0.8,
+    "ctc_stream": "------AND-|-C---I--S-T-RR--AL---|||---R----A-V-E-||-ANND-|-T-----AA-RRR--|||-------------AN-D|||-R---U-N--||--RR-----OU-N-D-|||---L--I-KE-||A|||-C-R--A--Z----Y-||T-H----IN-G-|||-----------AN-D|||LOO-O-K-||AT||||M-IS--SSS|GR--A-N-N--I--SS-||----OU--T|-OF-|||THE||-C---ORR--N--ERR--||----OF||"
+  },
+  "D_0001135723": {
+    "true_label": "bonafide",
+    "attack": "bonafide",
+    "prediction": "Real",
+    "confidence": 0.8,
+    "ctc_stream": "||-TH-E||-G---ARR-D---ENN-||-H---E-RE||||---------------------------THH-EERRE||-IN||TH-E||SS--UM--MM-ERR-|HH---OU--SE-||H--E-|-F--OUNNDD||--A-||M---A---J----ORRR||||-------------------WHH-O-|||-M-EE-AN--WH--I-L-E-||--H--AD||-F--ET--CHH-ED|||HH-IS||--C-----A--SSH--|--B---O--X----|-FRR-OM-|||THE-||H---OU---SE-||----AN-D|-L-OOC-KEED||-A||CHH-ARR--T-||-----U-P||------INN-||--I-T|||----------------------WH--AT-|---F---OL---L-OOW-EDD|||--"
+  },
+  "D_0001138663": {
+    "true_label": "bonafide",
+    "attack": "bonafide",
+    "prediction": "Real",
+    "confidence": 0.8,
+    "ctc_stream": "-T-H--ERR--|||-----------------M----U--S-ED-|---M--I-S--T--ER-|||-R--O----G--ERR-SS-|-------------------A||-C--OUU-P-LLE-||OF|||||-M---URR--D--ERRR--S||||IN|||TH--I-S-||--P---AR--T||OF-||TH-E||W-OORRLLD-||---------"
+  },
+  "D_0001165144": {
+    "true_label": "bonafide",
+    "attack": "bonafide",
+    "prediction": "Real",
+    "confidence": 0.8,
+    "ctc_stream": "-----------YOUU-|--AR-E|||--S--URREE||-TH--IS-||-C----A-PP--T--AI-N--||-C----OF---F----INN--||-SH--OW-ED||THE||-CHH--AR---T--|-T--O-||--N---O-||--ONNE-||-B-UTT||Y-OUURR--S------ELL-F-||------------------------------SHHEE|||----ASS--K-E-D-|--------------------------------------I--|--AM-||-PRR-EET-TT-Y|||--S----URREE|||-M----A''ANM-||||----------------"
+  },
+  "D_0001295617": {
+    "true_label": "bonafide",
+    "attack": "bonafide",
+    "prediction": "Real",
+    "confidence": 0.8,
+    "ctc_stream": "-||---------O--N-E|||--------------------------FF-O-R-|--IT-|-WW-A-S-|||A|||HH--A-L-FF--||--H---O--LLL-I--D---AA-Y-|||-------------------------------------TTH-E-|--HH--E--A-T--||---BEE---C---A-MME||||-G-R--EEA--T--E-R-||----AN-D||-G-R-EEAA-T-EERR|||--T---O--W--AR-DD-S-|||--N-O----O-NN--||----------------------------------------TH-EERE-||W-ASS||-N--O--T-||A||-BR-EA-THH|||OF||||-----AI-RRR|||-----------------ANDD|T-HE||SS-U-N--||W-AS-|HH-IDD--D-ENN|||--"
+  }
+}

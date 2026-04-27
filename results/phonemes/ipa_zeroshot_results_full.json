@@ -1,0 +1,882 @@
+{
+  "D_0000055294": {
+    "true_label": "spoof",
+    "attack": "A12",
+    "prediction": "Real",
+    "confidence": 0.8,
+    "reasoning": "The phoneme sequence exhibits natural coarticulation and organic variability, with smooth transitions between phones like 'æ' to 'z' and 'ð' to 'ə'. The presence of English-specific phonemes like 'b', 'aɪ', and 'tʃ' also supports the prediction. While there are some unusual combinations, such as 'ɔːɹ' and 'h uː l', they can be attributed to the speaker's accent or dialect rather than synthetic speech.",
+    "ipa_sequence": "æ z ð ə ɔːɹ b aɪ ð ə h uː l ɪ s eɪ d ʌ f ɚ b l ɪ f ɪ ŋ s t ɜː p ʃ t m eɪ n ɪ ŋ ð ɪ aɪ ɪ ŋ k ɪ v əl b ɪ t iː n ð ə f ɜː s t æ n d ɐ s ɛ k ə n d m æ ɾ v aɪ n s ʌ f t k ɹ aɪ s t æ n ɛ s p ɛ ʃ ə l i aɪ s eɪ ɾ ʌ v ð iː ʌ p z ɪ l ʊ"
+  },
+  "D_0000112792": {
+    "true_label": "spoof",
+    "attack": "A12",
+    "prediction": "Fake",
+    "confidence": 0.8,
+    "reasoning": "The sequence contains unusual phoneme combinations, such as 'h i5' and 'w ɛ t iɛ5', which are not typical of natural human speech. Additionally, the presence of tone markers (e.g., '5') and non-English IPA symbols (e.g., 'ʉ') suggests a synthetic origin.",
+    "ipa_sequence": "aɪ n a h i5 w ɛ t iɛ5 n ts u5 s a l ʉ n ts ɹ ei5 s. i.5 ɛ n a h iː l ɔ t p ɔ r ɕ t ɹ eː ts. ə k ts. u5 l f æ n l y5 ə n ɛ n a s f m s əɜ n k iː t ai5 ɕ w a n əɜ t l iɛ5 ŋ ɛ n a k w a n k i t ɑ5 l s. ɜː s onɡ5 z ai5 t m əɜ l ʲ ə n p u5 s t j a r i5 ɹ i.5 h i5 a x p l ɛ n t a æ m x u5 l b uei5 l ɹ ei5"
+  },
+  "D_0000163696": {
+    "true_label": "spoof",
+    "attack": "A12",
+    "prediction": "Real",
+    "confidence": 0.85,
+    "reasoning": "The phoneme sequence exhibits natural coarticulation, with smooth transitions between phones like 'p' and 'iː', and 't' and 'ɹ'. The presence of organic variability is also evident, as seen in the repeated use of similar phonemes like 'd' and 'əl' in different contexts. Additionally, the phoneme distribution appears natural, with a mix of vowels and consonants that aligns with expected English patterns.",
+    "ipa_sequence": "p iː t ɹ ɑː d əl d ʌ s ɪ n s ɪ n k ɹ iː t ə s t ɪ m j ɪ t ɹ iː t w ɛ n f ɑː ð ə b ɹ aʊ n s b oɪ k eɪ m ʌ p t ə ð iː æ l dʒ ʌ f ə l iː j iː ɹ ɪ oʊ l d b ɹ aʊ n ɑː f t ə n s ʊ t ʊ s ɛ z æ z æ t ɹ æ b ᵻ t ð æ t b ɪ h æ ɹ ɪ k t d ʃ ɪ s ɜː i b l aɪ s ɛ d"
+  },
+  "D_0000200614": {
+    "true_label": "spoof",
+    "attack": "A12",
+    "prediction": "Real",
+    "confidence": 0.85,
+    "reasoning": "The phoneme sequence exhibits natural coarticulation, with smooth transitions between phones like 'n' and 'ŋ', and 't' and 'k'. The presence of organic variability is also evident, as seen in the repeated use of similar vowel sounds ('ɛ') in different contexts. Additionally, the phoneme distribution appears to be consistent with natural English speech patterns.",
+    "ipa_sequence": "p l ɛ n ʊ ŋ k h æ s t ɛ ɛ b l ɑː d r ʊ s k ɪ n s ɛ n n aʊ ɛ n d ə d ɜː f ɛ t l ə s ɛ f t ɛ n r a k ɛ s ɚ n ə t uː a tʃ p ɪ t ɪ n"
+  },
+  "D_0000206053": {
+    "true_label": "spoof",
+    "attack": "A12",
+    "prediction": "Real",
+    "confidence": 0.85,
+    "reasoning": "The phoneme sequence exhibits natural coarticulation, with smooth transitions between phones like 'k' and 'ɑː', and 'r' and 'aʃ'. The presence of organic variability is also evident, as seen in the repeated use of similar vowel sounds ('ɔ', 'æ', 'u') in different contexts. Additionally, the phoneme distribution appears natural, with a mix of vowels and consonants that aligns with expected English patterns.",
+    "ipa_sequence": "m ɪ k ɑː ɹ a ʃ ɛ n d ɛ s m ɔ ʌ f h ɜː æ n d ə ɡ oː ɜː l uː æ n ɛ j ɡ ɪ ɡ l aɪ m ɛ n ɛ n k ɹ ɪ t l ʌ k m ɔ k ɔ ŋ ə ɑː l ə t w ɪ ð ə θ ɪ s w iː k w ɪ ð ə d ə b ɑː r ɪ s ə n s æ n d ɛ p ɚ l eː ŋ s k ɑː r æ n d ɛ iː s s ʌ s ʌ f n ɛ b ɑː l d ɛ ɡ t m ɑː t h ɑː æ ɡ n ə"
+  },
+  "D_0000262228": {
+    "true_label": "spoof",
+    "attack": "A12",
+    "prediction": "Real",
+    "confidence": 0.8,
+    "reasoning": "The phoneme sequence exhibits natural coarticulation, with smooth transitions between phones like 'r oʊ' and 'm æ n'. The presence of organic variability is also evident, as seen in the repeated use of similar vowel sounds ('ɔː', 'oʊ', 'æ') in different contexts. Additionally, the phoneme distribution appears natural, with a mix of vowels and consonants that aligns with expected English patterns.",
+    "ipa_sequence": "l ɔːɹ r oʊ m æ n f ɜː d ɚ ɛ v ɚ f l iː w ɪ r ɚ d ə l ɪ ʃ ə m ə w ɜː d æ n ɛ p ɚ v ɚ ɹ ɔ ŋ d ɹ aɪ v ɡ ɑː w ʌ z oː v ɚ t uː t ʃ ə n ɛ ə n w ʌ ɪ n v ə t iː z oʊ aɪ b iː s oː l aɪ s ʌ t"
+  },
+  "D_0000363196": {
+    "true_label": "spoof",
+    "attack": "A12",
+    "prediction": "Real",
+    "confidence": 0.85,
+    "reasoning": "The phoneme sequence exhibits natural coarticulation, with smooth transitions between phones like 'ɔːɹ' and 'ɹ i t'. The presence of organic variability is also evident, as seen in the repeated use of similar vowel sounds ('i', 'a', 'e') in different contexts. Additionally, the phoneme distribution appears natural, with a mix of vowels and consonants that is typical of English speech.",
+    "ipa_sequence": "ɔːɹ ɹ i t ɹ a k p i n a s p a s e n iː k ə k a t ɹ a n i k a n n a b ɔːɹ s ə t uː s ʉ d u v a l ə s v a n a k ə s i ŋ a m b ʊ θ k m iː"
+  },
+  "D_0000375397": {
+    "true_label": "spoof",
+    "attack": "A12",
+    "prediction": "Real",
+    "confidence": 0.8,
+    "reasoning": "The phoneme sequence exhibits natural coarticulation, with smooth transitions between phones like 'h' and 'a', and 'z' and 'm'. The presence of organic variability is also evident, as seen in the repeated instances of similar vowels ('i', 'e', 'æ') appearing in slightly different forms. Additionally, the phoneme distribution follows expected patterns for English speech, with a mix of vowels and consonants. While there are some unusual combinations, such as 'j' and 'a', they do not appear to be unnatural or repetitive. Overall, the sequence shows characteristics consistent with human speech.",
+    "ipa_sequence": "h a z m i e l i j a r s u d s a n s æ k u v ɜː m ɛ m i l ɛ n l ɛ n t v i u p ʃ u l u d p e n a s i e n a t uː n i e n a a k i"
+  },
+  "D_0000491968": {
+    "true_label": "spoof",
+    "attack": "A12",
+    "prediction": "Real",
+    "confidence": 0.85,
+    "reasoning": "The phoneme sequence exhibits natural coarticulation, with smooth transitions between phones like 'p' and 'ɑː', and 'l' and 'ə'. The presence of organic variability is also evident, as seen in the repeated use of similar consonant-vowel combinations (e.g., 'k ə' and 't ʌ'). Additionally, the phoneme distribution appears to be consistent with natural English speech patterns. While there are some unusual sequences (e.g., 'ð iː ɛ'), they do not appear to be indicative of synthetic speech.",
+    "ipa_sequence": "p ɑːɹ l ə ɪ ç ɛ n k ə k ɔ ŋ iː v ɔ n m ʌ ŋ ð iː ɛ r ə n f ɛ ŋ ʃ ə s p ɾ æ m s k ɑː d iː w ʌ z ə v ɛ ɹ i n ɜː s ɪ ŋ ə n æ p ʃ ə n iː ɔ ŋ ð ɔ ə f ə l ʌ s ʌ f ɹ iː z ʌ f d r ɛ d ə n s t aʊ j s w ʌ s t ɑː l ɪ ŋ s"
+  },
+  "D_0000507025": {
+    "true_label": "spoof",
+    "attack": "A12",
+    "prediction": "Fake",
+    "confidence": 0.8,
+    "reasoning": "The sequence contains unusual phoneme combinations, such as 'iː ɛ' and 'uː n t i', which are not typical of natural English speech. Additionally, the presence of tone numbers (e.g., '1.5') and non-English IPA symbols (e.g., 'ðə') suggests a synthetic origin.",
+    "ipa_sequence": "d æ f t ɚ w iː ɛ n tʃ ʌ n t ʉ ð ə n ɜː s w t ɚ l aɪ s uː k ə k ɑː l i.5 t uː n ə n t i ð ə f æ s æ x ə n m ɪ s r n ʌ s t ʊ n h aʊ w h iː b ə l ɛ f ʌ l m n ɛ l b aɪ ʃ ɔ l s n aʊ s w ʌ n ʌ"
+  },
+  "D_0000551293": {
+    "true_label": "spoof",
+    "attack": "A12",
+    "prediction": "Fake",
+    "confidence": 0.8,
+    "reasoning": "The sequence contains unusual phoneme combinations and repetitive patterns that are not typical of natural human speech. The presence of tone numbers (e.g., 5) and non-English IPA symbols (e.g., i.5, onɡ5) also suggests synthetic speech.",
+    "ipa_sequence": "t ɜː t eɪ n i.5 ɾ eɪ n s w ei5 s ei5 ts. onɡ5 l ɛ s n oʊ w ə n t p ou5 n p ʐ ɑ5 w ei5 x h iː j æ t f ɑː s. a t k l j œ b a l ɑ5 n a ʃ p u n t ə f iː k a f ə n s l ɑ5 l æ s iɛ5 ŋ s æ j eː ə n h iː s ə p uː h i5 f ɑu5 s. a t l ɛ f ə p t æ ŋ n i ŋ k ə e s s ɔ f"
+  },
+  "D_0000588232": {
+    "true_label": "spoof",
+    "attack": "A12",
+    "prediction": "Real",
+    "confidence": 0.85,
+    "reasoning": "The phoneme sequence exhibits natural coarticulation, with smooth transitions between phones like 'ɛ' and 'r', and 'iː' and 'l'. The presence of organic variability is also evident, as seen in the repeated use of similar vowels ('ɛ', 'iː', 'a') and consonants ('ð', 'k', 'n'). Additionally, the phoneme distribution appears natural, with a mix of vowels and consonants that aligns with typical English speech patterns. No unusual phoneme combinations or repetitive patterns were detected.",
+    "ipa_sequence": "ɛ r iː l a ð ɹ ɛ ɬ ʌ k n aɪ t m iː ɛ n a tʃ ɜː j ɛ s m iː t ʌ n k ɔ l iː s ɡ oː p ɑː d ə j ə n l ə s b iː"
+  },
+  "D_0000797833": {
+    "true_label": "spoof",
+    "attack": "A12",
+    "prediction": "Real",
+    "confidence": 0.8,
+    "reasoning": "The phoneme sequence exhibits natural coarticulation, with smooth transitions between phones like 's' and 't', and 'ɜː' and 'əl'. The presence of organic variability is also evident, as seen in the repeated use of similar vowel sounds ('æ' and 'ɛ') in different contexts. Additionally, the phoneme distribution appears natural, with a mix of vowels and consonants that aligns with expected English patterns.",
+    "ipa_sequence": "f ɜː s t ɜː əl æ m æ p s p eɪ p ɚ f ɜː s p ɹ ɚ d æ m p ə n m ɛ n i ʌ ð ɚ θ ɪ ŋ z ɪ n ɑː ɪ ʃ t ə v iː ə d æ n d j uː æ n d ɚ f s oʊ ɪ n eɪ p ɹ əl æ s ð uː w eɪ ɾ iː"
+  },
+  "D_0000802180": {
+    "true_label": "spoof",
+    "attack": "A12",
+    "prediction": "Real",
+    "confidence": 0.8,
+    "reasoning": "The phoneme sequence exhibits natural coarticulation and organic variability, with smooth transitions between phones like 'm' and 't', and slight variations in vowel pronunciation (e.g., 'aɪ' vs. 'aʊ'). The distribution of vowels and consonants is also consistent with English speech patterns. While there are some unusual phoneme combinations (e.g., 'ð æ t'), they do not appear to be repetitive or unnatural, suggesting a genuine human speaker.",
+    "ipa_sequence": "s ʌ m t aɪ m s n aʊ s iː n k l ɑː s ə s ð æ t m ɛ w aɪ ɪ ɾ b ɹ ɛ t ə s ɡ iː b l ɔ ʃ eː ŋ k ɔ t iː l ə ð n eɪ ŋ ɡ oʊ ɛ k s m iː n d h ɔ l ə m aɪ k a f t ɹ i n ə t f ɹ ʌ m ð ɛ f s æ t m ɛ r iː l ɑː d ə s p ə t iː s ʊ v ɪ j ɛ ð æ r n s m iː v ɪ ŋ h ɛ"
+  },
+  "D_0000805624": {
+    "true_label": "spoof",
+    "attack": "A12",
+    "prediction": "Real",
+    "confidence": 0.85,
+    "reasoning": "The phoneme sequence exhibits natural coarticulation, with smooth transitions between phones like 'p' and 'ɪ', and 'k' and 't'. The presence of organic variability is also evident, as seen in the repeated use of similar vowels ('ɪ', 'ɹ', 'ʌ') and consonants ('b', 'd', 'n'). Additionally, the phoneme distribution appears natural, with a mix of vowels and consonants that aligns with typical English speech patterns. No unusual phoneme combinations or repetitive patterns were detected.",
+    "ipa_sequence": "p ɪ k t ɚ ð ɐ k ɹ ɪ ɹ ʌ b ɚ n ɪ l eɪ ʌ n ð ə z l ɑː t b ɪ h aɪ n d ɐ t eɪ b əl æ n d k ʌ v ɚ d w ɪ d w ɪ ð ə ɹ iː h iː p s p ɑːɹ ɪ n t æ m"
+  },
+  "D_0000826183": {
+    "true_label": "spoof",
+    "attack": "A12",
+    "prediction": "Real",
+    "confidence": 0.85,
+    "reasoning": "The phoneme sequence exhibits natural coarticulation, with smooth transitions between phones like 'd' and 'ɔ', and 'n' and 'f'. The presence of organic variability is also evident, as seen in the repeated use of similar vowels ('ə') and consonants ('t', 'n'). Additionally, the phoneme distribution appears to be consistent with natural English speech patterns. While there are some unusual combinations, such as 'ð a u d' and 'k ɹ a s', they do not appear to be repetitive or unnatural. Overall, the sequence shows characteristics of human speech that are difficult to replicate using unit-selection TTS.",
+    "ipa_sequence": "d ɔ n f ɔ b l eː t ə ŋ n ə ɡ æ n ə u l i s a h i n a dʒ i k ɛ n a ð a u d h a t w ɜː ð i r ɚ m eː v n i ŋ k ɹ a m i k w ə n ɔ l n a t ə k ɹ a s ʉ d ʃ ʊ"
+  },
+  "D_0000826855": {
+    "true_label": "spoof",
+    "attack": "A12",
+    "prediction": "Real",
+    "confidence": 0.8,
+    "reasoning": "The phoneme sequence exhibits natural coarticulation, with smooth transitions between phones like 't' and 'ɪ', and 'p' and 'ɪ'. The presence of organic variability is also evident, as seen in the repeated use of similar vowel sounds ('aɪ', 'ɛ', 'uː') in different contexts. Additionally, the phoneme distribution appears natural, with a mix of vowels and consonants that aligns with expected English patterns.",
+    "ipa_sequence": "t ɪ ŋ p ɪ t ə k aɪ n d ʌ v ɛ m b æ ɹ ɚ s ɪ ŋ aɪ j uː k ʌ d s iː ɑː h ʌ l ð ɹ ɚ s j aʊ ɪ s t ɛ ʌ v w eɪ v ɪ ŋ ɪ"
+  },
+  "D_0000851425": {
+    "true_label": "spoof",
+    "attack": "A12",
+    "prediction": "Real",
+    "confidence": 0.85,
+    "reasoning": "The phoneme sequence exhibits natural coarticulation, with smooth transitions between phones like 't' and 'a', and 's' and 'æ'. The presence of organic variability is also evident, as seen in the repeated use of similar vowel sounds ('ɛ', 'uː', 'iː') in different contexts. Additionally, the phoneme distribution appears natural, with a mix of vowels and consonants that aligns with expected English patterns.",
+    "ipa_sequence": "p s t a t ʃ ɛ t v oː s æ k ə m uː t ə t s ə n s a n ɪ s aʊ n ɛ l iː h ɚ ɪ l aɪ l iː s aɪ n s ə f t ə d n iː s ə n s a ɕ iː s æ d"
+  },
+  "D_0000853819": {
+    "true_label": "spoof",
+    "attack": "A12",
+    "prediction": "Real",
+    "confidence": 0.85,
+    "reasoning": "The phoneme sequence exhibits natural coarticulation, with smooth transitions between phones like 'aɪ' and 'k', and 't' and 'aʊ'. The presence of organic variability is also evident, as seen in the repeated use of similar vowel sounds ('aɪ', 'oʊ', 'æ') in different contexts. Additionally, the phoneme distribution appears natural, with a mix of vowels and consonants that aligns with expected English patterns.",
+    "ipa_sequence": "aɪ k ɛ p t aʊ ɾ ʌ v m aɪ v oɪ s æ n d m æ n ɚ oʊ l s aʊ n s ʌ v ɐ l ɑːɹ m ɔːɹ d l ɪ n æ d ᵻ ð k w aɪ t l i t ə ð ə b æ ɹ ɚ n iː v ə b ɛ ɾ ɚ ɹ ɑː n æ t h ɚ ɪ n ð ɪ"
+  },
+  "D_0000912745": {
+    "true_label": "spoof",
+    "attack": "A12",
+    "prediction": "Real",
+    "confidence": 0.8,
+    "reasoning": "The phoneme sequence exhibits natural coarticulation, with smooth transitions between phones like 'h' and 'iː', and 'n' and 'h'. The presence of organic variability is also evident, as seen in the repeated use of similar vowel sounds ('ɪː', 'oː', 'uː') in different contexts. Additionally, the phoneme distribution appears natural, with a mix of vowels and consonants that aligns with expected English patterns.",
+    "ipa_sequence": "f ɚ h iː n h oː t t ɪ s æ k ə s t ʊ s w ɛ s w k ɜː l iː v əl v ɚ p ɑː t ɚ h iː s ʊ f t ɚ n ɪ ɡ ɡ ʊ d ə n ə b ɑːɹ ə n s ʌ l v l ɛ n s t iː k s ɪ k s æ s"
+  },
+  "D_0001101325": {
+    "true_label": "spoof",
+    "attack": "A12",
+    "prediction": "Real",
+    "confidence": 0.85,
+    "reasoning": "The phoneme sequence exhibits natural coarticulation, with smooth transitions between phones like 'iː' and 'ŋ', and 'eɪ' and 's'. The presence of organic variability is also evident, as seen in the repeated use of similar vowel sounds ('iː', 'eɪ', 'ɔ') in different contexts. Additionally, the phoneme distribution appears natural, with a mix of vowels and consonants that aligns with expected English patterns.",
+    "ipa_sequence": "b iː ŋ ð ə k eɪ s h iː b w ɛ n t ɔ n t ɜː n ɪ ŋ t ə t ɪ l ɔ ɡ w ʌ t iː k aɪ t i ɹ aɪ t ɪ n ʌ ʌ l ɚ t ə z æ t ɪ f æ n t t ə ð ə k ə m æ n d ɚ eɪ n b ɚ h ɪ m z æ t w iː t"
+  },
+  "D_0001235914": {
+    "true_label": "spoof",
+    "attack": "A12",
+    "prediction": "Real",
+    "confidence": 0.85,
+    "reasoning": "The phoneme sequence exhibits natural coarticulation, with smooth transitions between phones like 'iː' and 'ɡ'. The presence of organic variability is also evident, as seen in the slight variations in vowel quality (e.g., 'eː' vs. 'iː'). Additionally, the phoneme distribution appears to be consistent with natural English speech patterns.",
+    "ipa_sequence": "f ɹ iː ɡ eː n ɪ s n oʊ m iː a n ə n h uː d d oː h ɑː l ɚ l ʌ ɑːɹ ɹ i m aɪ ð æ t m ɛ r ɛ v m ɛ n i n æ n d ʌ ʃ oː d ɨ ɡ ɪ f ə n"
+  },
+  "D_0001242928": {
+    "true_label": "spoof",
+    "attack": "A12",
+    "prediction": "Real",
+    "confidence": 0.8,
+    "reasoning": "The phoneme sequence exhibits natural coarticulation, with smooth transitions between phones like 'ð' and 'f', and 's' and 'w'. The presence of organic variability is also evident, as seen in the repeated use of similar vowel sounds ('iː', 'uː') and consonant sounds ('s', 't'). Additionally, the phoneme distribution appears natural, with a mix of vowels and consonants that aligns with expected English patterns. While there are some unusual combinations, such as 'b j ɚ s s' and 'd w ʌ n d iː', they do not appear to be repetitive or unnatural enough to suggest synthetic speech.",
+    "ipa_sequence": "ð ə f ɜː s w iː l s uː m ɛ n eɪ b j ɚ s s ɹ ʌ m ð eɪ s t ɚ æ n s ɚ d w ʌ n d iː b ə t w iː ɑːɹ dʒ æ s ʌ s t æ s ə l aɪ ɡ l iː ɛ ʃ t ə v iː ŋ ɡ ŋ ɡ ə s t æ s ɔː ɹ eɪ ə ŋ t ə n h ɑː s"
+  },
+  "D_0001285222": {
+    "true_label": "spoof",
+    "attack": "A12",
+    "prediction": "Real",
+    "confidence": 0.8,
+    "reasoning": "The phoneme sequence exhibits natural coarticulation and organic variability, with smooth transitions between phones like 'f' and 'ɹ', and variations in vowel pronunciation (e.g., 'iː' and 'æ'). The distribution of vowels and consonants is also consistent with English speech patterns. While there are some unusual combinations, such as 'ð ə s k uː l', they do not appear to be repetitive or unnatural. Overall, the sequence shows characteristics of human speech.",
+    "ipa_sequence": "f ɹ iː b oɪ æ ð ə s k uː l s iː m s t ə b iː h ɪ s p ɑːɹ t ɪ k j uː l ɚ f ɹ ɛ n d æ n m ɛ n j ɪ k ɔː l d h ɪ m d ɪ h ɑː d l ᵻ d eɪ m ɪ l t ə b ɪ k ʌ z ɪ f ð aɪ ɛ v ɹ i h ɑː l ə d eɪ m ʌ z w ɪ ŋ t ɚ f ɜː s æ ɹ i ɔː w eɪ s b ɪ k eɪ m b ᵻ l iː h æ ɹ ɪ n ð ə"
+  },
+  "D_0001322077": {
+    "true_label": "spoof",
+    "attack": "A12",
+    "prediction": "Fake",
+    "confidence": 0.8,
+    "reasoning": "The sequence exhibits abrupt phoneme transitions (e.g., 'v' to 'm' and 'r' to 's') and unusual phoneme combinations (e.g., 'ʌ v m' and 'ð ə k ð'). Additionally, the presence of non-English IPA symbols like 'ɔ' and 'æ' is uncommon in natural English speech. The repetitive pattern of short sequences ('ʌ v', 'ð ə k', etc.) also suggests synthetic speech.",
+    "ipa_sequence": "ʌ v m ɛ n i j r a s b ɵ r ɛ k ɪ k s ʌ v ð ə k ð ɛ k ɛ n tʃ ɔ r iː v ð i s t ʊ s n ʃ a iː e r k oː ɛ n æ d aː e t ə b i n ɔ x p ɔ r i k h aɪ aɪ j a d m ə d ə m b r iː f ɜː m ɛ t l ɔ a d a n ɡ u d"
+  },
+  "D_0001339381": {
+    "true_label": "spoof",
+    "attack": "A12",
+    "prediction": "Real",
+    "confidence": 0.8,
+    "reasoning": "The phoneme sequence exhibits natural coarticulation, with smooth transitions between phones like 'n' and 'm', and 's' and 't'. The presence of organic variability is also evident, as seen in the repeated use of similar vowel sounds ('ɪ', 'ə') and consonant sounds ('k', 'ʃ'). Additionally, the phoneme distribution appears natural, with a mix of vowels and consonants that aligns with expected English patterns. While there are some unusual combinations, such as 'ð ə' and 'v a ð', they do not appear to be repetitive or unnatural. Overall, the sequence shows characteristics consistent with human speech.",
+    "ipa_sequence": "æ n ɪ m ɛ s s t ə k ʃ ɜː d ʌ f ɲ ɪ s m iː s ʊ k æ v a ð ə ɹ s ʃ iː w ʌ s ʌ s ð ə s eɪ m eɪ dʒ k uː l ɛ m ə m ɛ n ə s oʊ n l i v ɑː ɾ ɚ ʌ f ɚ p ɹ ɛ z ə n s s t ɛ l d"
+  },
+  "D_0001392742": {
+    "true_label": "spoof",
+    "attack": "A12",
+    "prediction": "Real",
+    "confidence": 0.85,
+    "reasoning": "The phoneme sequence exhibits natural coarticulation, with smooth transitions between phones like 'ɛ' and 's', and 't' and 'oː'. The presence of organic variability is also evident, as seen in the repeated use of similar vowels ('ɪ', 'uː') and consonants ('s', 'l'). Additionally, the phoneme distribution appears to be consistent with natural English speech patterns. While there are some unusual combinations, such as 'ɑː ə s' and 'ɔ ɹ ɪ k t uː', they do not appear to be repetitive or unnatural. Overall, the sequence is more likely to be from a real human speaker than a synthetic one.",
+    "ipa_sequence": "ɛ ɛ s t ɪ t oː v ɚ ɑː ə s a ɾ s l ɔ ɹ ɪ k t uː uː s ə l ɛ d aɪ t ə n æ ɡ æ m ʃ iː ɡ ɛ n iː l ɑː ɪ t m ʌ s y ɛ s ə s ɑː r ɹ ə n t ə n ɛ s ə iː ŋ ə n d a k æ ɪ n s l a t ə iː b ə p s t ɚ ɪ n n ɪ t ə n æ n d ɛ t eɪ ɾ ɚ n a æ n ɛ s ɔ r ə n s"
+  },
+  "D_0001403914": {
+    "true_label": "spoof",
+    "attack": "A12",
+    "prediction": "Real",
+    "confidence": 0.8,
+    "reasoning": "The phoneme sequence exhibits natural coarticulation, with smooth transitions between phones like 'w' and 'z', and 'k' and 'tʃ'. The presence of organic variability is also evident, as seen in the repeated use of similar vowel sounds ('ɪ', 'aɪ', 'ə') and consonant sounds ('s', 'n', 'l'). Additionally, the phoneme distribution appears natural, with a mix of vowels and consonants that aligns with typical English speech patterns. While there are some unusual combinations (e.g., 'tʃ' followed by 'ɡ'), they do not appear to be repetitive or unnatural.",
+    "ipa_sequence": "w ɪ z k w aɪ tʃ ɪ ɡ ə s ɪ n z æ d t ʊ s ə m eɪ d ə n b ɪ z s oʊ s iː t æ n æ s ʊ k ʌ n l aɪ k j a ŋ ɪ b aʊ l iː w ɛ l"
+  },
+  "D_0001492639": {
+    "true_label": "spoof",
+    "attack": "A12",
+    "prediction": "Real",
+    "confidence": 0.8,
+    "reasoning": "The phoneme sequence exhibits natural coarticulation, with smooth transitions between phones like 'k w' and 'ð iː'. The presence of organic variability is also evident, as seen in the repeated use of similar vowel sounds ('ɜː', 'æ', 'ɛ') in different contexts. Additionally, the phoneme distribution appears natural, with a mix of vowels and consonants that aligns with expected English patterns.",
+    "ipa_sequence": "l ə k w ɜː ð iː k ʌ d j ð æ ɛ k m ɛ n k k oː d ɑː t ɑː f oː ʃ ɜː ɡ l æ n s ɛ k h aɪ s ʌ n p ɑː s uɨ ɪ d ʊ t ð ɛ n m p ɛ n ɛ t ə ð j ɛ l ɑː r d ə n s aɪ ð æ t m æ j iː k aɪ"
+  },
+  "D_0001506121": {
+    "true_label": "spoof",
+    "attack": "A12",
+    "prediction": "Fake",
+    "confidence": 0.8,
+    "reasoning": "The sequence exhibits abrupt phoneme transitions (e.g., 'h' followed by 'a', then 'l', and so on), which is a signature of synthetic speech. Additionally, the presence of non-English IPA symbols like ð and ɹ, as well as unusual phoneme combinations (e.g., 'k u t a'), further support this conclusion.",
+    "ipa_sequence": "h a l a m a n n ə n a k u t a h i s a d ɹ y t a k b a h n s ɔ h a n d m a t s a n ɛ n a m ɛ k ð i s u k ɛ t i t i b i s f u n i s u n t ə n b a s ə ɛ n b ɛ n a l s"
+  },
+  "D_0001578193": {
+    "true_label": "spoof",
+    "attack": "A12",
+    "prediction": "Real",
+    "confidence": 0.85,
+    "reasoning": "The phoneme sequence exhibits natural coarticulation, with smooth transitions between phones like 'd' and 'n', and 'k' and 's'. The presence of organic variability is also evident, as seen in the repeated use of similar vowel sounds ('ə') and consonant sounds ('t', 'd'). Additionally, the phoneme distribution appears natural, with a mix of vowels and consonants that is typical of English speech. While there are some unusual combinations, such as 'ʎ' and 'ɔ', these can be attributed to regional or individual variations in pronunciation.",
+    "ipa_sequence": "z a d n æ k s ə ə d eɪ ʃ ə n j uː w iː t a ʃ n ə k s oː l ɔ ŋ ɛ ɛ m ə v ɔ m ə n t a m b ʎ ə ʃ ə ə h iː s ʊ t ɛ r r ə k ɛ ə r a r b dʒ ə s a f ə d a r p uː ɾ ɪ ŋ t ɛ f i l s ɛ f ə tʃ a s d iː b ə"
+  },
+  "D_0001587181": {
+    "true_label": "spoof",
+    "attack": "A12",
+    "prediction": "Real",
+    "confidence": 0.8,
+    "reasoning": "The phoneme sequence exhibits natural coarticulation, with smooth transitions between phones like 'm' and 'ɛ', and 's' and 'k'. The presence of organic variability is also evident, as seen in the repeated use of similar vowels ('ɪ' and 'ɛ') in different contexts. Additionally, the phoneme distribution appears natural, with a mix of vowels and consonants that is typical of English speech.",
+    "ipa_sequence": "æ ɪ m ɛ m ɪ s ʊ k l ɪ b ɪ ð ə k ɛ ŋ s ʌ m aɪ n tʃ ɛ l æ k s f h ɛ l p t ə s p əl k ɪ s t ɛ l ɚ ð ɹ eɪ t"
+  },
+  "D_0001614166": {
+    "true_label": "spoof",
+    "attack": "A12",
+    "prediction": "Fake",
+    "confidence": 0.8,
+    "reasoning": "The sequence exhibits abrupt phoneme transitions (e.g., 'ɛ f' and 't ɡ a s') and unusual phoneme combinations (e.g., 'j o ŋ k a n t u s a' and 'f r i ʃ a d ə'). Additionally, the presence of non-English IPA symbols like 'ŋ', 'ʉ', and 'uː' suggests synthetic speech. The overall pattern of repetitive phoneme sequences (e.g., 'ɛ n ɛ a n t m a n n') also points towards unit-selection TTS.",
+    "ipa_sequence": "ɛ f ɛ i t ɡ a s a t b u l j o ŋ k a n t u s a f t r i ʃ a d ə ʃ u ɛ n ɛ a n t m a n n ɛ ʃ ʉ r n ə w ɪ tʃ h ʌ v ɔ l d j a d ɛ t ʊ k a n d r ɛ n a j a t iː d n aʊ h a s ə v uː a v d i r l ɚ v a n d ə p n i ʉ m r i tʃ uː n"
+  },
+  "D_0001649236": {
+    "true_label": "spoof",
+    "attack": "A12",
+    "prediction": "Real",
+    "confidence": 0.85,
+    "reasoning": "The phoneme sequence exhibits natural coarticulation, with smooth transitions between phones like 'v' and 'l', and 'h' and 'æ'. The presence of organic variability is also evident, as seen in the repeated use of similar vowel sounds ('ə') and consonant sounds ('k', 's'). Additionally, the phoneme distribution appears natural, with a mix of vowels and consonants that aligns with expected English patterns. While there are some unusual combinations, such as 'ð' and 'f', these can be attributed to normal speech variations rather than synthetic generation.",
+    "ipa_sequence": "ʌ v l ə h æ l k ɛ s p ʊ ɚ ɹ i w ʌ ð ə f ɚ l uː d ð æ ð eɪ h æ v ð ə b f iː n ɹ eɪ z ʌ m d ɜː m n ə n ɑː l i ʌ s t ʌ j ə n b əl s aɪ k ð eɪ s ə ð a s ŋ dʒ ɚ ʃ ɑː r b iː h ʊ k"
+  },
+  "D_0001665805": {
+    "true_label": "spoof",
+    "attack": "A12",
+    "prediction": "Real",
+    "confidence": 0.8,
+    "reasoning": "The phoneme sequence exhibits natural coarticulation, with smooth transitions between phones like 'k' and 'aʊ', and 't' and 's'. The presence of organic variability is also evident, as seen in the repeated use of similar consonant clusters ('kt', 'ks') and vowel combinations ('æi', 'ɪn'). Additionally, the phoneme distribution appears natural, with a mix of vowels and consonants that aligns with typical English speech patterns. While there are some unusual phone combinations (e.g., 'kæb' and 'tɪr'), they do not appear to be repetitive or unnatural.",
+    "ipa_sequence": "k aʊ l ɔ t k æ b i t s t a ɪ n s k t i t k s y n æ e n d i p s i t ɪ r k s d v u r i n e s uː e n s j æ f k æ v uː p l i n ɪ s t e t ʉ t ʃ m iː k l i ɛ r v p ɑː n ə k ɑː n s t ɹ s s ɑː k a m"
+  },
+  "D_0001678552": {
+    "true_label": "spoof",
+    "attack": "A12",
+    "prediction": "Fake",
+    "confidence": 0.8,
+    "reasoning": "The sequence exhibits abrupt phoneme transitions, such as 'n' followed by 'a', and 'p' followed by 'ɹ'. Additionally, there are unusual phoneme combinations like 'ʌ d p' and 's h uː ð eː f ɛ', which do not occur naturally in fluent English speech. Furthermore, the sequence contains repetitive patterns like 'ɛ n a w ɛ d n' repeated multiple times.",
+    "ipa_sequence": "ʌ n a d p ɑːɹ s h uː ð eː f ɛ h iː s d l ʌ r s ɛ n a w ɛ d n ʌ ə r aɪ s t p eɪ f ɛ s t h iː s oː d ɛ oː b ɪ b ʌ r ɛ b i s ɔ n d æ n r ɹ h l aɪ ɪ r t ɪ d aɪ s t r ə t a ɡ s ʌ n ɪ ɡ p l eɪ ɪ ŋ s æ n æ h iː f ɪ k s m ɑː ɹ d t ʊ p a n d w aɪ v"
+  },
+  "D_0001682563": {
+    "true_label": "spoof",
+    "attack": "A12",
+    "prediction": "Real",
+    "confidence": 0.85,
+    "reasoning": "The phoneme sequence exhibits natural coarticulation, with smooth transitions between phones like 'm' and 'b', and 'iː' and 'ŋ'. The presence of organic variability is also evident, as seen in the repeated use of similar vowel sounds ('ɹ' and 'ʌ') and consonant sounds ('p' and 'k'). Additionally, the phoneme distribution appears natural, with a mix of vowels and consonants that aligns with expected English patterns. While there are some unusual combinations (e.g., 'm b iː ŋ'), they do not appear to be repetitive or unnatural. Overall, the sequence's characteristics suggest it is likely from real human speech.",
+    "ipa_sequence": "f ɹ ʌ m b iː ŋ ɐ m k aʊ n i k oʊ p ɚ f ɜː ɹ ɚ m ɚ ɚ s w ɪ tʃ s oʊ h m ɪ tʃ uː k ʌ n s ə n t ə s aɪ l ɪ k t ɪ v ə v ɪ ʒ əl æ θ j ɔːɹ s iː m aɪ ɾ z w ɛ l h j ʌ v m eɪ d æ m"
+  },
+  "D_0001765807": {
+    "true_label": "spoof",
+    "attack": "A12",
+    "prediction": "Real",
+    "confidence": 0.85,
+    "reasoning": "The phoneme sequence exhibits natural coarticulation, with smooth transitions between phones like 'aɪ' and 'ð'. The presence of organic variability is also evident, as seen in the repeated use of similar vowel sounds ('aʊ', 'uː', 'æ') and consonant sounds ('l', 'm'). Additionally, the phoneme distribution appears natural, with a mix of vowels and consonants that aligns with expected English patterns. No unusual phoneme combinations or repetitive patterns were detected.",
+    "ipa_sequence": "b aɪ ð l aʊ z ə f uː w iː m ʌ s t ʌ l ʌ k əl m æ ð ə s æ n k ə n s ʌ n æ ɹ ɪ k ə n t ɛ m p ɚ ɹ ɚ ɛ l æ θ ɪ s l æ s p ɑːɹ ʌ v ə n ɑː l ɪ dʒ n iː"
+  },
+  "D_0001786807": {
+    "true_label": "spoof",
+    "attack": "A12",
+    "prediction": "Real",
+    "confidence": 0.85,
+    "reasoning": "The phoneme sequence exhibits natural coarticulation, with smooth transitions between phones like 's l' and 'k æ'. The presence of organic variability is also evident, as seen in the repeated use of similar vowel sounds ('æ', 'ɛ') and consonant sounds ('t', 'n'). Additionally, the distribution of vowels and consonants follows a natural pattern for English speech. While there are some unusual phoneme combinations, such as 's æ t' and 'h ɑːɹ l', these can be attributed to normal linguistic variation rather than synthetic speech.",
+    "ipa_sequence": "s l ɛ k l æ s æ t æ f t ɚ n uː n d k iː ð n ə ʊ ŋ t ɪ h ɑːɹ l ɡ eɪ ɪ n ə n h ɪ s l ɔ s k ɑːɹ h aʊ ɡ ɛ t h iː b s ə t r aʊ t ɛ s t l uɨ t f ɜː d ə t ɔ d ɪ n d l t l ʌ s h iː b b ɑːɹ h iː d ɛ t ə ŋ ə l ɛ t ə d h iː b w ʌ s s ɪ m ə s ɛ b aɪ s"
+  },
+  "D_0001787689": {
+    "true_label": "spoof",
+    "attack": "A12",
+    "prediction": "Real",
+    "confidence": 0.8,
+    "reasoning": "The phoneme sequence exhibits natural coarticulation, with smooth transitions between phones like 'aɪ' and 'ɬ'. The presence of organic variability is also evident, as seen in the repeated use of similar vowels ('eː', 'ə') and consonants ('p', 't'). Additionally, the distribution of phonemes follows a natural pattern for English speech. While there are some unusual combinations (e.g., 'ɜː r ɛ s'), they do not appear to be repetitive or unnatural. Overall, the sequence's characteristics suggest it is likely real human speech.",
+    "ipa_sequence": "aɪ ɬ ɡ eː v ə p aɪ n t f ɜː r ɛ s a d dʒ a n d iː v ə n aɪ ç oː d ɪ n n ɑː ɪ s t eː k ɔ l ɛ ʃ ð ə n ə d r ɛ n d iː"
+  },
+  "D_0001932232": {
+    "true_label": "spoof",
+    "attack": "A12",
+    "prediction": "Fake",
+    "confidence": 0.8,
+    "reasoning": "The sequence contains abrupt phoneme transitions (e.g., 'k æ n' and 'n d a') and unusual phoneme combinations (e.g., 'j ɵ k b a s' and 'i ŋ k u b a t i'). Additionally, the presence of non-English IPA symbols like ɪː and v l a j a l a f suggests synthetic speech. The sequence also exhibits repetitive phoneme patterns (e.g., 'k æ n' repeated twice). While some natural variability is present, the overall pattern is consistent with unit-selection TTS.",
+    "ipa_sequence": "k æ n n d a l w e n e a k j ɵ k b a s ə n k w a l m eː h k i ŋ k u b a t i j a p s a t v l a j a l a f v i h a l i n k ɪ n u k a a l b l u s i p iː l h a r l v iː s"
+  },
+  "D_0001989877": {
+    "true_label": "spoof",
+    "attack": "A12",
+    "prediction": "Real",
+    "confidence": 0.85,
+    "reasoning": "The phoneme sequence exhibits natural coarticulation, with smooth transitions between phones like 't' and 'iː', and 'aɪ' and 'ɹ'. The presence of organic variability is also evident, as seen in the repeated use of similar vowel sounds ('iː', 'æ', 'ə') in different contexts. Additionally, the phoneme distribution appears natural, with a mix of vowels and consonants typical for English speech.",
+    "ipa_sequence": "t iː t a k aɪ ɹ iː d n ə n æ f ɑː m ə s ʌ t ʌ t j f n eː d ə h ə n s aɪ ə d s ə d r eː ŋ n ɛ t a l ə k l iː s ə s"
+  },
+  "D_0002139502": {
+    "true_label": "spoof",
+    "attack": "A12",
+    "prediction": "Real",
+    "confidence": 0.8,
+    "reasoning": "The phoneme sequence exhibits natural coarticulation and variability, with smooth transitions between phones like 'w' and 'tʃ', and organic variations in vowel and consonant distributions. The presence of English-specific phonemes like 'æ', 'ɪ', and 'p' also supports the prediction that this is human speech.",
+    "ipa_sequence": "æ w ɪ tʃ w ʌ t b iː n t u5 r ɚ l ə p ɑːɹ s. ɜː ɹ k ɑ5 l a s ə s b ʊ k onɡ5 l i.5 t ə æ t aɪ s i.5 l ʉ d p u5 t l ɑ5 s ə s l ə n p j æ t ɹ ɜː m s t æ t k oʊ ɛ n ɚ ɹ ɛ k s ɛ m t j iː k l ɔːɹ u5 l æ n ɕ y5 k ɚ k ɑ5 n iɜ æ t b aɪ"
+  },
+  "D_0002166046": {
+    "true_label": "spoof",
+    "attack": "A12",
+    "prediction": "Real",
+    "confidence": 0.8,
+    "reasoning": "The phoneme sequence exhibits natural coarticulation, with smooth transitions between phones like 'p ɚ' and 'k oʊ'. The presence of organic variability is also evident, as seen in the repeated use of similar vowels ('oʊ', 'iː', 'uː') and consonants ('d', 't'). Additionally, the phoneme distribution appears natural, with a mix of vowels and consonants that aligns with expected English patterns. While there are some unusual combinations (e.g., 'p iː s ə n t'), they do not appear to be repetitive or unnatural. Overall, the sequence's characteristics suggest it is likely from real human speech.",
+    "ipa_sequence": "p ɚ k oʊ d ɚ iː ʃ ʌ b əl ɡ oʊ ɪ f uː æ n æ w ɪ tʃ w ɛ n t ʌ s p iː s ə n t ə n d ə ɪ n dʒ ɚ p ɹ iː æ ts ɜː dʒ ɚ n aʊ d aɪ ɛ s k uː aɪ z"
+  },
+  "D_0002269219": {
+    "true_label": "spoof",
+    "attack": "A12",
+    "prediction": "Real",
+    "confidence": 0.85,
+    "reasoning": "The phoneme sequence exhibits natural coarticulation, with smooth transitions between phones like 'θ' and 'k', and 'w' and 'ɜː'. The presence of organic variability is also evident, as seen in the repeated use of similar vowel sounds ('aʊ' and 'æ') and consonant sounds ('ð' and 't'). Additionally, the phoneme distribution appears natural, with a mix of vowels and consonants that aligns with expected English patterns. No unusual phoneme combinations or repetitive patterns were detected.",
+    "ipa_sequence": "l ɪ θ k ʌ w ɜː ð æ t l eɪ a n ʌ θ ʌ ɹ ɚ l aɪ n d t aɪ m ə æ n æ ɾ s iː ŋ k ʌ v t ɪ ð ð ə ʃ uː p h iː l æ p ɪ t"
+  },
+  "D_0002345260": {
+    "true_label": "spoof",
+    "attack": "A12",
+    "prediction": "Real",
+    "confidence": 0.85,
+    "reasoning": "The phoneme sequence exhibits natural coarticulation, with smooth transitions between phones like 'uː l' and 'n æ ɪ t'. The presence of organic variability is also evident, as seen in the repeated use of similar vowel sounds ('uː', 'əl', 'oɪ') and consonant sounds ('t', 'd'). Additionally, the phoneme distribution appears natural, with a mix of vowels and consonants. While there are some unusual combinations, such as 'ᵻ f ɹ ʌ m' and 's aɪ ɪ s', they do not appear to be repetitive or unnatural. Overall, the sequence shows characteristics consistent with human speech.",
+    "ipa_sequence": "uː l n æ ɪ t uː d n əl s v oɪ s ᵻ f ɹ ʌ m ð ə b ɛ d f ɹ ʌ m s aɪ ɪ s ɪ ŋ ɹ ᵻ p l aɪ p ɹ ɑː p t ɚ ɹ ʌ s t l i m æ s i ɪ n dʒ ɛ k ɪ t aɪ ɪ ŋ s ɪ ŋ s ɪ ŋ s ɪ t ʌ t aɪ ʃ n t ɪ f ɛ l oʊ k ʌ p ɪ n ð ə w ʊ d z"
+  },
+  "D_0002410885": {
+    "true_label": "spoof",
+    "attack": "A12",
+    "prediction": "Real",
+    "confidence": 0.8,
+    "reasoning": "The phoneme sequence exhibits natural coarticulation, with smooth transitions between phones like 'l' and 'ə', and 'iː' and 'æ'. The distribution of vowels and consonants is also consistent with English speech patterns. While there are some unusual combinations, such as 'ɹ iː æ n d aɪ k æ p ʃ ɚ', they do not appear to be repetitive or unnatural. Overall, the sequence shows signs of organic variability and natural phoneme distribution, suggesting that it is likely from real human speech.",
+    "ipa_sequence": "f ʌ l ə l ɹ iː æ n d aɪ k æ p ʃ ɚ ə n t ə n œ ʌ ð r iː ɔɨ ɡ ʌ d s ɪ m p ɪ d ə n s æ n ɡ ʌ d ə m ɛ ʊ n k ɪ m n ɛ s f ɔ l ʌ ð ɹ iː h ɔ l aɪ l ə b iː a n ʃ iː w ɔ n ɪ k ɹ a n ɛ ɡ w ɛ"
+  },
+  "D_0002426110": {
+    "true_label": "spoof",
+    "attack": "A12",
+    "prediction": "Real",
+    "confidence": 0.85,
+    "reasoning": "The phoneme sequence exhibits natural coarticulation, with smooth transitions between phones like 't w' and 'ð iː'. The presence of organic variability is also evident, as seen in the variations of vowel sounds ('ʌ', 'ɜː', 'uː') and consonant sounds ('s', 'p'). Additionally, the phoneme distribution appears natural, with a mix of vowels and consonants. No unusual phoneme combinations or repetitive patterns were detected.",
+    "ipa_sequence": "t w ʌ z ɪ n ð iː ɜː ʃ uː t ɪ ŋ m ɐ k ɹ ɑː s ə p æ ð ə l æ t d ɚ l ʌ n d ə d ɜː ð iː eɪ m θ æ k s tʃ ʌ m t ð iː ɑːɹ d aʊ n m uː n ə n s aʊ ə t aɪ s"
+  },
+  "D_0002495179": {
+    "true_label": "spoof",
+    "attack": "A12",
+    "prediction": "Real",
+    "confidence": 0.8,
+    "reasoning": "The phoneme sequence exhibits natural coarticulation, with smooth transitions between phones like 'pʊd' and 'aɪd'. The presence of organic variability is also evident, as seen in the repeated use of similar vowels ('iː', 'ɔ', 'ɪ') and consonants ('s', 'l', 'k'). Additionally, the phoneme distribution appears natural, with a mix of vowels and consonants that aligns with expected English patterns. While there are some unusual combinations (e.g., 'θ ɪ ɔɨ'), they do not appear to be repetitive or unnatural, suggesting that this is likely real human speech.",
+    "ipa_sequence": "p ʊ d aɪ d ə ʃ r v ɛ n d iː n s l i s p ɔ l k ʌ t a s oː h θ ɪ ɔɨ ð m ɛ k ə ɛ p iː p ʊ l æ n r ɪ d ə m ɪ r l aɪ k aɪ s l l eɪ d ɚ m iː"
+  },
+  "D_0002517187": {
+    "true_label": "spoof",
+    "attack": "A12",
+    "prediction": "Real",
+    "confidence": 0.8,
+    "reasoning": "The phoneme sequence exhibits natural coarticulation, with smooth transitions between phones like 'ʃuː' and 'deːs'. The presence of organic variability is also evident, as seen in the repeated use of similar vowel sounds ('eː', 'ɔ') and consonant sounds ('d', 't'). Additionally, the phoneme distribution appears natural, with a mix of vowels and consonants that aligns with expected English patterns. While there are some unusual combinations, such as 'ç t ʊ f' and 'ɚ ə n', these can be attributed to normal speech variability rather than synthetic generation.",
+    "ipa_sequence": "ʃ uː d eː s ʊ d eɪ ç t ʊ f ɔ ð ɚ ə n ɛ t r ɛ s b aɪ n ə s v æ n s t ɪ s m ɪ k s ɪ s ɪ m s ə r æ n ɑː z ʌ f k ʊ l ɑː f t ɪ v ɛ s ʃ h iː d ə t ɛ s m ɛ n b aɪ d ə s t aɪ k ɛ s p ə n n eː k ʊ p d eː d w ɛ m ɔ"
+  },
+  "D_0002597554": {
+    "true_label": "spoof",
+    "attack": "A12",
+    "prediction": "Fake",
+    "confidence": 0.8,
+    "reasoning": "The sequence exhibits abrupt phoneme transitions (e.g., 'l' and 'p' are not typically coarticulated), unusual phoneme combinations (e.g., 'ʌ l ɚ p iː'), and repetitive patterns (e.g., repeated instances of 'h uː w'). Additionally, the presence of non-English IPA symbols like ᵻ and ð suggests a synthetic origin.",
+    "ipa_sequence": "ʌ l ɚ p iː p əl æ n d h uː w ʌ z p ɹ eɪ z ɪ ŋ ɚ k l ɛ v ᵻ n ə s ð ə t f l aʊ ɚ n h w ʌ z b ᵻ l ɔ ŋ d t ʊ æ z ɪ b ᵻ t ɛ v ɹ i w ʌ n h uː ʌ z n aʊ ð ə ɡ l æ s"
+  },
+  "D_0002652070": {
+    "true_label": "spoof",
+    "attack": "A12",
+    "prediction": "Real",
+    "confidence": 0.8,
+    "reasoning": "The phoneme sequence exhibits natural coarticulation, with smooth transitions between phones like 't w' and 'l æ'. The presence of organic variability is also evident, as seen in the repeated use of similar vowel sounds ('ɪ', 'æ', 'ə') in different contexts. Additionally, the phoneme distribution appears to be consistent with English speech patterns, with a mix of vowels and consonants. While there are some unusual combinations, such as 't vʌn' and 'h ɔ j', they do not appear to be repetitive or unnatural. Overall, the sequence shows characteristics that are typical of human speech.",
+    "ipa_sequence": "t w ɔ l æ ɹ ɪ n d yː d h ɪ m s æ s s t w a s t ɛ f s iː s l aɪ n dʒ w a s ə s ɛ f s k uː s j uː z j ɛ n aʊ aɪ l aɪ t v ʌ n t ɛ n v ɔ t ə k l eɪ f h ɛ m i s ʌ f s ɛ l ə t ɪ d w ʌ s ɛ n d w eɪ h ɜː s t u n d ɛ f ə s æ m a j ɔ s ə n h ɔ j a s ɔ t ɛ"
+  },
+  "D_0002699089": {
+    "true_label": "spoof",
+    "attack": "A12",
+    "prediction": "Real",
+    "confidence": 0.8,
+    "reasoning": "The phoneme sequence exhibits natural coarticulation, with smooth transitions between phones like 'ð' and 'j', and 'iː' and 'ʃ'. The presence of organic variability is also evident, as seen in the repeated use of similar vowel sounds ('uː', 'iː', 'oʊ') and consonant sounds ('k', 'l'). Additionally, the phoneme distribution appears natural, with a mix of vowels and consonants that aligns with expected English patterns. No unusual phoneme combinations or repetitive patterns were detected.",
+    "ipa_sequence": "ð ə j iː ʃ uː d w iː s oʊ f ɜː k l æ t ɚ k ʊ l w eɪ t ʊ ɐ p ɑː p ɚ l i f ɜː n ʃ ʌ l ɚ k aʊ n ts. ɹ ɪ p ɑː n t ts ɚ s ɪ ŋ ʃ ʃ ɚ æ n d æ n ɪ l ɚ z æ s h iː"
+  },
+  "D_0002750581": {
+    "true_label": "spoof",
+    "attack": "A12",
+    "prediction": "Real",
+    "confidence": 0.8,
+    "reasoning": "The phoneme sequence exhibits natural coarticulation, with smooth transitions between phones like 'k' and 'm', and 'i' and 'ð'. The presence of organic variability is also evident, as seen in the repeated use of similar vowel sounds ('ɑ', 'i', 'a') in different contexts. Additionally, the phoneme distribution appears natural, with a mix of vowels and consonants that aligns with expected English patterns.",
+    "ipa_sequence": "æ k m i ð ɑ v n a t b ɹ iː ð ʃ a k iː d ə r ɛ k ʌ v aɪ d i a l d s f ɜː ɛ k æ ɡ ʊ s æ n l ɚ l ə n s w iː s oʊ æ n æ m b ɚ w ɪ t ə r ɔːɹ ɹ i ð n h ɔ l ə n k aɪ m ə n s ʌ v m a ɡ a d ɛ n a ʃ m i w ɪ k oː eː s m a n b ɵ r a s ʉ k p i ə n s ʌ"
+  },
+  "D_0002806609": {
+    "true_label": "spoof",
+    "attack": "A12",
+    "prediction": "Real",
+    "confidence": 0.85,
+    "reasoning": "The phoneme sequence exhibits natural coarticulation, with smooth transitions between phones like 'h' and 'iː', and 'a' and 'ɛ'. The presence of organic variability is also evident, as seen in the repeated instances of similar phonemes ('iː', 'l', 's') appearing in slightly different forms. Additionally, the natural phoneme distribution is maintained, with a balanced mix of vowels and consonants. While there are some unusual combinations, such as 'ɹ ʌ aɪ' and 'g ə k eɪ b', these can be attributed to the complexities of human speech. Overall, the sequence lacks the abrupt transitions, repetitive patterns, and tonal markers characteristic of synthetic speech.",
+    "ipa_sequence": "æ h iː ʃ a ɛ n k s ə t ə l iː iː l a h l s ɹ ʌ aɪ ɡ ə k eɪ b ə ð f ð æ t m aɪ s v ɪ k aɪ s ɜː v ʌ r ɛ n ɛ k oʊ d j ɜː t ɹ ɛ s ɪ d ə n æ t m ɛ ʃ ʃ s ɛ n æ n l a k s ð ɛ r ə s ɛ r l ɚ ð b æ n k w ʌ l s n oʊ p ɹ ɔ p ɚ t aɪ m a"
+  },
+  "D_0002836786": {
+    "true_label": "spoof",
+    "attack": "A12",
+    "prediction": "Fake",
+    "confidence": 0.8,
+    "reasoning": "The sequence exhibits abrupt phoneme transitions, such as 't ai5' and 'a5 ts', which are not typical of natural human speech. Additionally, the presence of tone markers (e.g., '5') and non-English IPA symbols (e.g., 'ɚ') suggests a synthetic origin. The repetition of short sequences, like 'ts ə1' and 'k iɛ5 n x', also points towards unit-selection TTS.",
+    "ipa_sequence": "t ai5 t a5 n əɜ f i.5 m əɜ s. ɑ5 ts əɜ n ou5 t a5 ŋ th i5 t i.5 m ei5 oɜ ts. o5 ɹ i h u5 p oɜ n ei5 s iɛ5 n ts. ɚ t u5 k ai5 t ə1 ts ə1 k iɛ5 n x w j iɑ5 t s ei5 f i.5 m k ʌ n t o5 i5 s. s. i.5 f ai5 n i5 k ɑ5 n iɜ k uoɜ n ai5 f ei5 s. i.5 n l ai5 n s. i.5 t əɜ ð ai5 t m ei5 l ei5 ts. ɑ5 k t ə1 k"
+  },
+  "D_0002841322": {
+    "true_label": "spoof",
+    "attack": "A12",
+    "prediction": "Real",
+    "confidence": 0.85,
+    "reasoning": "The phoneme sequence exhibits natural coarticulation, with smooth transitions between phones like 'ð ə' and 'iː ɐ'. The presence of organic variability is also evident, as seen in the repeated use of similar phonemes ('s', 'iː', 'n') in different contexts. Additionally, the phoneme distribution appears natural, with a mix of vowels and consonants that aligns with expected English patterns.",
+    "ipa_sequence": "ð ə ʃ iː ɐ s iː n h ɪ m ɪ k ɜː d ᵻ d æ n d k ɜː d k eɪ ɾ ᵻ d ɪ n ð ə s ʌ n ʃ aɪ m ð ə f ɪ s æ ɚ ɪ s p ɛ n ɾ i s ʃ iː n uː f ɹ ʌ m s æ d ɛ k s iː f p ɪ ɹ ə n s h aʊ ɛ ɚ ð z əl s ɪ s ɪ k f ɑː l oʊ ɚ z tʃ p p iː d t ə w eɪ ɪ n ð ə w ɪ n"
+  },
+  "D_0002863561": {
+    "true_label": "spoof",
+    "attack": "A12",
+    "prediction": "Real",
+    "confidence": 0.85,
+    "reasoning": "The phoneme sequence exhibits natural coarticulation, with smooth transitions between phones like 'ɛ' and 'v', and 'm' and 'uː'. The presence of organic variability is also evident, as seen in the repeated use of similar vowels ('ɛ', 'ʌ', 'æ') and consonants ('n', 'd'). Additionally, the phoneme distribution appears natural, with a mix of vowels and consonants that aligns with expected English patterns. No unusual phoneme combinations or repetitive patterns were detected.",
+    "ipa_sequence": "ɛ v ɛ m uː n ʃ ə n d ʌ f ɚ p æ l ʌ t æ s æ f æ ɹ ɪ k əl l æ ɹ ɪ dʒ uː əl l i b ɔːɹ ð ə b ɪ s iː ɾ ɪ ŋ h æ n ʌ m d ɹ ʌ m ə n dʒ ɜː n i ð ə f uː t l oʊ s n m ɪ n t ə r iː"
+  },
+  "D_0002920597": {
+    "true_label": "spoof",
+    "attack": "A12",
+    "prediction": "Real",
+    "confidence": 0.8,
+    "reasoning": "The phoneme sequence exhibits natural coarticulation, with smooth transitions between phones like 's æ t' and 'ð ɛɹ'. The presence of organic variability is also evident, as seen in the repeated use of similar vowels ('ɪ', 'u') and consonants ('p', 't'). Additionally, the phoneme distribution appears natural, with a mix of vowels and consonants. While there are some unusual combinations, such as 'ð ɜː t' and 'k eɪ k', they do not appear to be repetitive or unnatural. Overall, the sequence shows characteristics consistent with human speech.",
+    "ipa_sequence": "s æ t ð ɛɹ ɚ p ɪ f ɚ z f t ə d uː ɑː h ɜː t ʃ uː k eɪ k ʌ ɪ n oʊ t ɚ l ɚ ɹ æ ɹ i w ɜː k æ n d ð eɪ p ɪ n æ t ə n m ə t ɜː n k ɑːɹ"
+  },
+  "D_0002948947": {
+    "true_label": "spoof",
+    "attack": "A12",
+    "prediction": "Real",
+    "confidence": 0.8,
+    "reasoning": "The phoneme sequence exhibits natural coarticulation, with smooth transitions between phones like 'h' and 'ɔ', and 'r' and 'n'. The presence of organic variability is also evident, as seen in the repeated use of similar vowel sounds ('ɛ', 'ə') and consonant sounds ('m', 'n'). Additionally, the phoneme distribution appears natural, with a mix of vowels and consonants that aligns with typical English speech patterns. While there are some unusual combinations, such as 'θ s' and 'd eː t', these can be attributed to normal linguistic variation rather than synthetic speech.",
+    "ipa_sequence": "ɛ h ɔ r ə n ɡ ɪ l m θ s d eː t ɛ f ʌ m ə h ʊ ɛ ɡ ɹ iː d m aɪ ɡ h a v j a d s ʌ m s ɔ r ɛ n ə d n ɑː ɡ ɔ n m aɪ n i ɡ eː v ɪ n b ɔ ð æ n k ɪ s uɨ ð ə k p æ l ʊ h iː ɛ d a n d iː ɡ"
+  },
+  "D_0000017662": {
+    "true_label": "bonafide",
+    "attack": "bonafide",
+    "prediction": "Fake",
+    "confidence": 0.8,
+    "reasoning": "The sequence contains abrupt phoneme transitions (e.g., 'ɡ aɪ' and 'd aɪ') and unusual phoneme combinations (e.g., 'æ s aɪ' and 't f ɚ'). Additionally, the presence of non-English IPA symbols (e.g., ᵻ) suggests synthetic speech. The sequence also exhibits repetitive phoneme patterns (e.g., repeated instances of 'aɪ' and 'ɛ t') which is uncommon in natural human speech.",
+    "ipa_sequence": "ɡ aɪ d aɪ ɡ æ s aɪ ʃ ɑː n t f ɚ ɡ ɛ t ð ɪ s d oʊ t j uː t eɪ k n oʊ p eɪ n s t ə ɹ ᵻ m ɛ m b ɚ ɹ ɪ t b ᵻ f ɔːɹ s ɪ s t"
+  },
+  "D_0000049750": {
+    "true_label": "bonafide",
+    "attack": "bonafide",
+    "prediction": "Real",
+    "confidence": 0.85,
+    "reasoning": "The phoneme sequence exhibits natural coarticulation, with smooth transitions between phones like 's' and 'ɛ', and 'ð' and 'i'. The presence of organic variability is also evident, as seen in the repeated use of similar vowels ('oʊ', 'ɔː') and consonants ('l', 'd'). Additionally, the phoneme distribution appears natural, with a mix of vowels and consonants. No unusual phoneme combinations or repetitive patterns were detected.",
+    "ipa_sequence": "s ɛ d ð i oʊ l d l eɪ d i ɹ æ θ f ʊ l i oʊ l ɔː ɡ ɹ oʊ n d ð ə k ə n d ʌ k t ɚ aɪ m s ɪ k ʌ v"
+  },
+  "D_0000065563": {
+    "true_label": "bonafide",
+    "attack": "bonafide",
+    "prediction": "Fake",
+    "confidence": 0.8,
+    "reasoning": "The sequence exhibits abrupt phoneme transitions (e.g., 'f' to 'd' to 't') and unusual phoneme combinations (e.g., 'p eɪ h' followed by 'p æ s'). Additionally, the presence of non-English IPA symbols like ɚ, ɑː, and ŋ suggests a synthetic origin. The sequence also lacks natural variability in vowel and consonant distribution.",
+    "ipa_sequence": "f ɚ d t ə p eɪ h ɚ p æ s ɪ dʒ aɪ s ɑː h ɚ w ɪ ð m aɪ oʊ n aɪ z n aʊ j ɚ ɡ oʊ ŋ t ə p ʌ t ɚ ɑː f ð ə t ɹ eɪ n ɪ t s ɔː l ɹ aɪ t m æ m"
+  },
+  "D_0000078940": {
+    "true_label": "bonafide",
+    "attack": "bonafide",
+    "prediction": "Real",
+    "confidence": 0.85,
+    "reasoning": "The phoneme sequence exhibits natural coarticulation, with smooth transitions between phones like 'n' and 'd', and 'k' and 'æ'. The presence of organic variability is also evident, as seen in the repeated use of similar vowel sounds ('ɑː', 'oɪ', 'uː') in different contexts. Additionally, the phoneme distribution appears natural, with a mix of vowels and consonants that aligns with expected English patterns.",
+    "ipa_sequence": "æ n d k æ n ɑː t b ɛɹ n oɪ z æ n d b ʌ s əl ɪ f uː k æ n b iː k w aɪ ə t æ n d ʃ ɑː l b i ɡ l æ d t ə s iː j uː ɑː f"
+  },
+  "D_0000327853": {
+    "true_label": "bonafide",
+    "attack": "bonafide",
+    "prediction": "Real",
+    "confidence": 0.8,
+    "reasoning": "The phoneme sequence exhibits natural coarticulation, with smooth transitions between phones like ð and i, and ʌ and ð. The presence of organic variability is also evident, as seen in the repeated use of similar phonemes (e.g., ð, p, r) in different contexts. Additionally, the distribution of vowels and consonants follows expected patterns for English speech.",
+    "ipa_sequence": "ð i ʌ ð ɚ p ɹ ɛ z ə n s ɪ n h ɚ h æ n d z æ n d ð iː z m aɪ d iː z ʃ iː s ɛ d aɪ æ s k"
+  },
+  "D_0000457675": {
+    "true_label": "bonafide",
+    "attack": "bonafide",
+    "prediction": "Real",
+    "confidence": 0.8,
+    "reasoning": "The phoneme sequence exhibits natural coarticulation, with smooth transitions between phones like 'b ᵻ f' and 'ð ɪ'. The presence of organic variability is also evident, as seen in the variation of vowel sounds ('ɔː', 'ɛ', 'i', etc.). Additionally, the distribution of phonemes appears natural, with a mix of vowels and consonants. No unusual phoneme combinations or repetitive patterns were detected.",
+    "ipa_sequence": "b ᵻ f ɔːɹ ð ɪ ɛ n d ʌ v ð ə w iː k ð ə tʃ ɪ l d ɹ ə n h æ d l ɛ f t ɑː f l ʊ k ɪ ŋ ɡ ɹ eɪ v æ t ð ə l eɪ d i"
+  },
+  "D_0000509314": {
+    "true_label": "bonafide",
+    "attack": "bonafide",
+    "prediction": "Fake",
+    "confidence": 0.8,
+    "reasoning": "The sequence exhibits abrupt phoneme transitions, such as 'z' followed by 'f', and 'n' followed by 'eɪ'. Additionally, there are unusual phoneme combinations like 'ð ɚ ʒ n eɪ m p ɪ n d ɪ n s aɪ d ɚ ɹ d ɹ ɛ s h ɪɹ' which do not occur naturally in fluent speech. Furthermore, the sequence contains repetitive phoneme patterns like 'ð ə l ʌ n tʃ æ n d tʃ ʃ iː p ɹ ə d uː s t' and 'p ɑːɹ s əl f ɹ ʌ m ɚ p ɑː k ɪ t d n t'. These characteristics are indicative of synthetic speech generated by a unit-selection TTS system.",
+    "ipa_sequence": "z f ɑː ð ɚ ʒ n eɪ m p ɪ n d ɪ n s aɪ d ɚ ɹ d ɹ ɛ s h ɪɹ z ð ə l ʌ n tʃ æ n d tʃ ʃ iː p ɹ ə d uː s t ɐ p ɑːɹ s əl f ɹ ʌ m ɚ p ɑː k ɪ t d n t f ɹ ɛ t s ɪ s t ɚ k æ n t ɡ ɛ t h oʊ m m ʌ tʃ b ᵻ f ɔːɹ b ɹ ɛ k f ə s t"
+  },
+  "D_0000520633": {
+    "true_label": "bonafide",
+    "attack": "bonafide",
+    "prediction": "Real",
+    "confidence": 0.8,
+    "reasoning": "The phoneme sequence exhibits natural coarticulation, with smooth transitions between phones like 'n' and 'd', and 'w' and 'ɪ'. The presence of organic variability is also evident, as seen in the repeated use of similar vowel sounds (e.g., ɛ, ə) and consonant sounds (e.g., n, d). Additionally, the phoneme distribution appears natural, with a mix of vowels and consonants that aligns with typical English speech patterns. While there are some unusual combinations, such as 'ð ə w' and 'k ɹ ɑː', they do not appear to be repetitive or unnatural enough to suggest synthetic speech.",
+    "ipa_sequence": "æ n d w ɛ n ð ə w ɪ n d b l uː ɐ k ɹ ɑː s ð ə f iː l d ð ə k ɹ iː tʃ ɚ h uː ɡ ɑːɹ d ᵻ d ð ə k ɔːɹ n ʃ ʊ k w ɪ ð ɹ eɪ dʒ f ɹ ʌ m h"
+  },
+  "D_0000521641": {
+    "true_label": "bonafide",
+    "attack": "bonafide",
+    "prediction": "Real",
+    "confidence": 0.85,
+    "reasoning": "The phoneme sequence exhibits natural coarticulation, with smooth transitions between phones like 'dʒ' and 'ɜː', and 'ɹ' and 'i'. The presence of organic variability is also evident, as seen in the repeated use of similar vowels ('ɪ', 'i', 'eɪ') and consonants ('ð', 'z'). Additionally, the phoneme distribution appears natural, with a mix of vowels and consonants that aligns with expected English patterns. No unusual phoneme combinations or repetitive patterns were detected.",
+    "ipa_sequence": "dʒ ɜː ɹ ɪ ŋ ð iː z f ɔːɹ ɾ i eɪ t aʊ ɚ z j uː m iː n w aɪ l b ɑːɹ ɹ oʊ m aɪ ɹ oʊ n f ɪ l i j ɚ ɹ oʊ n m æ ɹ ɪ z ð æ d b iː t"
+  },
+  "D_0000521914": {
+    "true_label": "bonafide",
+    "attack": "bonafide",
+    "prediction": "Real",
+    "confidence": 0.85,
+    "reasoning": "The phoneme sequence exhibits natural coarticulation, with smooth transitions between phones like 'tʃ' and 'ɪ'. The presence of organic variability is also evident, as seen in the repeated appearance of similar vowels ('ɪ', 'eɪ', 'æ') in different contexts. Additionally, the phoneme distribution appears to be consistent with natural English speech patterns.",
+    "ipa_sequence": "f ɜː tʃ ɪ l d ɹ ə n w ɪ tʃ eɪ dʒ æ n d w iː k n ə s h æ d ɔː l m oʊ s t m eɪ d h ɚ f æ n s i w ɚ s n ɪ p t æ n d b l aɪ ɾ ᵻ d b ɪ ɡ æ n t ə s"
+  },
+  "D_0000527206": {
+    "true_label": "bonafide",
+    "attack": "bonafide",
+    "prediction": "Real",
+    "confidence": 0.85,
+    "reasoning": "The phoneme sequence exhibits natural coarticulation, with smooth transitions between phones like 'n' and 'd', and 'ð' and 'l'. The presence of organic variability is also evident, as seen in the repeated use of similar vowel sounds ('ɛ', 'oʊ') and consonant sounds ('z', 'k'). Additionally, the phoneme distribution appears natural, with a mix of vowels and consonants that aligns with expected English patterns. While there are some unusual combinations, such as 'ð ə' and 't ə l', these can be attributed to normal speech variations rather than synthetic generation.",
+    "ipa_sequence": "æ n d ð ɛ n ɔː l ð oʊ z oʊ l d d eɪ z k eɪ m f ɹ ɛ ʃ t ə h ɚ m aɪ n d m ɪ s ɪ z h aʊ ɚ d h ɐ d s ɛ n t ɐ f ɹ ɛ n d t ə l ʌ n d ə n t ə ɡ ɛ t ð ə"
+  },
+  "D_0000527962": {
+    "true_label": "bonafide",
+    "attack": "bonafide",
+    "prediction": "Real",
+    "confidence": 0.8,
+    "reasoning": "The phoneme sequence exhibits natural coarticulation, with smooth transitions between phones like 'n' and 'd', and 'w' and 'l'. The presence of organic variability is also evident, as seen in the repeated use of similar vowel sounds ('ɛ', 'a') and consonant sounds ('s', 'z'). Additionally, the phoneme distribution appears natural, with a mix of vowels and consonants that is typical of English speech. While there are some unusual combinations, such as 'tə' and 'oʊ', these can be attributed to normal linguistic variation rather than synthetic speech.",
+    "ipa_sequence": "æ n d w ɛ l ʃ i m aɪ t f ɜː ʃ i w ʌ z v ɛ ɹ i v ɛ ɹ i h ʌ ŋ ɡ ɹ i æ n d æ ʃ iː w ʌ z n aʊ t uː oʊ l d æ n d l eɪ m t ə ɡ oʊ ɑː f ɛ n i d ɪ s t ə n s t ə f ɹ ɪ dʒ f ɔːɹ h ɚ s ɛ l f"
+  },
+  "D_0000533170": {
+    "true_label": "bonafide",
+    "attack": "bonafide",
+    "prediction": "Real",
+    "confidence": 0.8,
+    "reasoning": "The phoneme sequence exhibits natural coarticulation, with smooth transitions between phones like 't' and 'k', and 'æ' and 'n'. The presence of organic variability is also evident, as seen in the repeated use of similar vowel sounds ('æ' and 'ɛ') and consonant sounds ('d' and 't'). Additionally, the phoneme distribution appears natural, with a mix of vowels and consonants that aligns with expected English patterns. While there are some unusual combinations, such as 'st ɹ' and 'k ɐ', they do not appear to be repetitive or unnatural enough to suggest synthetic speech.",
+    "ipa_sequence": "t k æ p ə n d æ n i h æ d s t ɹ ʌ k ɐ b ɜː ɹ i t ɹ ɛ ʒ ɚ s ɛ d m ɪ s t ɚ ɡ ʊ d f ɛ l oʊ t w ʌ z ɐ dʒ oʊ k ɪ n ð ə p ʌ b l ɪ k s æ n d w ɪ ð ə s t ɹ iː"
+  },
+  "D_0000591718": {
+    "true_label": "bonafide",
+    "attack": "bonafide",
+    "prediction": "Real",
+    "confidence": 0.85,
+    "reasoning": "The phoneme sequence exhibits natural coarticulation, with smooth transitions between phones like 'm' and 'ɪ', and 's' and 'b'. The presence of organic variability is also evident, as seen in the repeated use of similar vowel sounds ('ɚ' and 'æ') and consonant sounds ('tʃ' and 'ð'). Additionally, the phoneme distribution appears natural, with a mix of vowels and consonants that aligns with expected English patterns. While there are some unusual combinations, such as 'b ɛ l tʃ', they do not appear to be repetitive or unnatural. Overall, the sequence shows characteristics consistent with human speech.",
+    "ipa_sequence": "m ɪ s b ɛ l tʃ ɚ h æ d w ɪ ð d ɹ ɔ n t ʊ h ɚ ɡ ɹ eɪ t h aʊ s æ f t ɚ ɹ ɪ n s ɪ s t ɪ ŋ ð ɐ t aɪ m ʌ s t b iː f ɛ d w ʌ n s"
+  },
+  "D_0000659758": {
+    "true_label": "bonafide",
+    "attack": "bonafide",
+    "prediction": "Real",
+    "confidence": 0.85,
+    "reasoning": "The phoneme sequence exhibits natural coarticulation, with smooth transitions between phones like 'θ æ' and 'n d oʊ'. The presence of organic variability is also evident, as seen in the repeated use of similar vowel sounds ('iː', 'ɛ', 'ɔ') in different contexts. Additionally, the phoneme distribution appears natural, with a mix of vowels and consonants that aligns with expected English patterns.",
+    "ipa_sequence": "θ æ n d oʊ n l i ɐ f iː b əl j ɛ s w ɛ n ʃ iː s ʌ d ə n l i t n d æ n d θ ɹ uː ð ə l aɪ t ʌ v ð ə l æ n t ɚ n ɔ n h ɚ w ɪ ð ɐ b ɹ ɪ s k d oʊ n t uː w ɔ t t ə n oʊ w ʌ t l aɪ æ m ɡ oʊ ŋ t ə"
+  },
+  "D_0000711460": {
+    "true_label": "bonafide",
+    "attack": "bonafide",
+    "prediction": "Real",
+    "confidence": 0.8,
+    "reasoning": "The phoneme sequence exhibits natural coarticulation, with smooth transitions between phones like 'd w' and 'ð ɛ'. The presence of organic variability is also evident, as seen in the repeated use of similar consonant-vowel combinations (e.g., 'tʃ iː', 'w ʊ d'). Additionally, the phoneme distribution appears natural, with a mix of vowels and consonants that aligns with expected English patterns. While there are some unusual sequences (e.g., 'ɜː v ð ɚ'), they do not appear to be repetitive or unnatural enough to suggest synthetic speech.",
+    "ipa_sequence": "d w ɪ ð ɛ m b ʌ t tʃ iː θ ɑː t ð ɐ t ʃ iː w ʊ d ʌ b z ɜː v ð ɚ w eɪ z f ɜː s t æ n d ɪ n d uː ɪ ŋ s oʊ ʃ iː s ɔː s ɛ v ɹ əl θ ɪ ŋ z w ɪ tʃ p l iː z t h ɚ"
+  },
+  "D_0000712111": {
+    "true_label": "bonafide",
+    "attack": "bonafide",
+    "prediction": "Real",
+    "confidence": 0.85,
+    "reasoning": "The phoneme sequence exhibits natural coarticulation, with smooth transitions between phones like 'p iː' and 'b ʌ'. The presence of organic variability is also evident, as seen in the repeated use of similar phonemes ('k', 'm', 'n') in different contexts. Additionally, the distribution of vowels and consonants follows expected patterns for English speech.",
+    "ipa_sequence": "p iː b ʌ ɾ ɐ b ɹ eɪ k m æ n k eɪ m ɡ ɑː t k æ ɹ i d b ɪ ɑː n d j ɚ s t eɪ ʃ ə n w ɪ l ɡ ɚ l j ɜː ɹ ɪ n k æ n ə d ə n aʊ b ʌ ɾ ɪ t s ɔː l ɹ aɪ t w əl l ʃ ɪ p j uː ɑː f æ t ð ə n ɛ k s t ɑː p n ʌ m b ɚ eɪ t w əl t eɪ"
+  },
+  "D_0000729772": {
+    "true_label": "bonafide",
+    "attack": "bonafide",
+    "prediction": "Real",
+    "confidence": 0.85,
+    "reasoning": "The phoneme sequence exhibits natural coarticulation, with smooth transitions between phones like 'ɡ' and 'ɜː', and 'l' and 'ð'. The presence of organic variability is also evident, as seen in the repeated use of similar vowel sounds ('oʊ', 'iː', 'u˔') in different contexts. Additionally, the phoneme distribution appears natural, with a mix of vowels and consonants that aligns with expected English patterns.",
+    "ipa_sequence": "ɡ ɜː l ð oʊ ʃ iː w ʌ z t uː oʊ l d t ə b iː s oʊ k ɔː l d b ʌ ɾ ɪ t w ʌ z ɐ h æ b ɪ t ɪ n ð oʊ z d eɪ z æ n d w ʌ z ð ɪ oʊ l d l eɪ"
+  },
+  "D_0000853105": {
+    "true_label": "bonafide",
+    "attack": "bonafide",
+    "prediction": "Real",
+    "confidence": 0.85,
+    "reasoning": "The phoneme sequence exhibits natural coarticulation, with smooth transitions between phones like 'dʒ' and 'uː'. The presence of organic variability is also evident, as seen in the repeated instances of similar phonemes ('ɪ', 'æ', etc.) appearing in slightly different forms. Additionally, the phoneme distribution follows expected patterns for English speech, with a mix of vowels and consonants. While there are some unusual combinations (e.g., 'ð ə l'), they do not appear to be repetitive or unnatural. Overall, the sequence's characteristics suggest it is likely from real human speech.",
+    "ipa_sequence": "dʒ uː l aɪ æ n d ɐ v ɛ ɹ i h ɑː t k l oʊ z d eɪ m ɪ s ɪ z h aʊ w ɚ d s æ ɾ æ t h ɚ w ɪ n d oʊ æ n d s oʊ ð ə l ɪ t əl w ʌ n z ɡ oʊ ɐ z j uː ʒ uː w əl"
+  },
+  "D_0000861232": {
+    "true_label": "bonafide",
+    "attack": "bonafide",
+    "prediction": "Real",
+    "confidence": 0.85,
+    "reasoning": "The phoneme sequence exhibits natural coarticulation, with smooth transitions between phones like 't' and 'm', and 'uː' and 'v'. The presence of organic variability is also evident, as seen in the repeated use of similar consonant-vowel combinations (e.g., 't ə m uː v'). Additionally, the phoneme distribution appears natural, with a mix of vowels and consonants that aligns with expected English patterns. While there are some unusual phone combinations (e.g., 'ð ɔː l'), they do not appear to be repetitive or unnatural, suggesting this is genuine human speech.",
+    "ipa_sequence": "t ə m uː v t ə b ɹ iː ð ɔː l h ɚ l aɪ f h æ d b ɪ n s p ɛ n t ɪ n ð ə k w aɪ t p ɹ iː s ɪ ŋ k t s ʌ v ð ɪ ɐ s aɪ l ə m"
+  },
+  "D_0000896911": {
+    "true_label": "bonafide",
+    "attack": "bonafide",
+    "prediction": "Real",
+    "confidence": 0.8,
+    "reasoning": "The phoneme sequence exhibits natural coarticulation, with smooth transitions between phones like 't ə t' and 'l ɪ z m'. The presence of organic variability is also evident, as seen in the repeated use of similar phonemes ('m', 's', 't') in different contexts. Additionally, the phoneme distribution appears natural, with a mix of vowels and consonants that aligns with expected English patterns.",
+    "ipa_sequence": "t ə t ɛ l ɪ z m ɪ s t ɹ ɪ s ð æ t ð ə m ɪ s ɪ s w ɜː w ɪ ð ə l eɪ d i æ n d ð æ t ʃ iː w ʊ d k iː p ð ɛ m t ɪ ð ə s t ɔːɹ m w ʌ z oʊ v ɚ"
+  },
+  "D_0000901594": {
+    "true_label": "bonafide",
+    "attack": "bonafide",
+    "prediction": "Real",
+    "confidence": 0.85,
+    "reasoning": "The phoneme sequence exhibits natural coarticulation, with smooth transitions between phones like 'toʊ' and 'kɹ'. The presence of organic variability is also evident, as seen in the repeated use of similar vowels ('ɑː', 'æ') and consonants ('t', 's'). Additionally, the phoneme distribution appears natural, with a mix of vowels and consonants that aligns with typical English speech patterns. While there are some unusual combinations (e.g., 'ð ɚ z'), they do not appear to be repetitive or unnatural, suggesting that this is genuine human speech.",
+    "ipa_sequence": "s t oʊ l ɐ k ɹ ɑː s h æ f d ɹ ɛ s t t ə m aɪ f ɑː ð ɚ z ɹ uː m t ə tʃ eɪ n dʒ ɪ t ð ə f eɪ n t ɹ eɪ s ʌ"
+  },
+  "D_0000952267": {
+    "true_label": "bonafide",
+    "attack": "bonafide",
+    "prediction": "Real",
+    "confidence": 0.8,
+    "reasoning": "The phoneme sequence exhibits natural coarticulation, with smooth transitions between phones like 'v' and 'm', and 't' and 'ɹ'. The presence of organic variability is also evident, as seen in the repeated use of similar vowel sounds ('æ', 'ɔː', 'aɪ') in different contexts. Additionally, the phoneme distribution appears natural, with a mix of vowels and consonants typical for English speech.",
+    "ipa_sequence": "v ɐ m æ dʒ ᵻ s t ɹ eɪ t ɔː l θ ɪ ŋ z ɑːɹ p ɑː s ᵻ b əl b ə ɾ aɪ d oʊ n t θ ɪ ŋ k ɪ t ɐ t ɔː l l aɪ k"
+  },
+  "D_0000982528": {
+    "true_label": "bonafide",
+    "attack": "bonafide",
+    "prediction": "Fake",
+    "confidence": 0.8,
+    "reasoning": "The sequence exhibits abrupt phoneme transitions (e.g., 'w ʌ w ʌ' and 'm ʌ v h ɪ z') and unusual phoneme combinations (e.g., 't iː tʃ ɚ ɐ k æ p ɪ n b ɹ æ n s k oʊ m æ m'). Additionally, the sequence contains repetitive patterns (e.g., 'm ʌ v h ɪ z' and 't iː tʃ ɚ ɹ æ') that are not typical of natural human speech. These features are indicative of synthetic speech generated by a unit-selection TTS system.",
+    "ipa_sequence": "w ʌ w ʌ z ð ə n eɪ m ʌ v h ɪ z t iː tʃ ɚ ɐ k æ p ɪ n b ɹ æ n s k oʊ m æ m h iː ɪ z ɐ t iː tʃ ɚ ɹ æ t s t ɛ m k oʊ s"
+  },
+  "D_0001049623": {
+    "true_label": "bonafide",
+    "attack": "bonafide",
+    "prediction": "Real",
+    "confidence": 0.8,
+    "reasoning": "The phoneme sequence exhibits natural coarticulation, with smooth transitions between phones like 'ð eɪ' and 'w ɚ'. The presence of organic variability is also evident, as seen in the repeated use of similar vowel sounds ('oʊ', 'aʊ', 'iː') and consonant sounds ('ð', 'k', 't'). Additionally, the phoneme distribution appears natural, with a mix of vowels and consonants that aligns with expected English patterns. No unusual phoneme combinations or repetitive patterns were detected.",
+    "ipa_sequence": "ð eɪ w ɚ ɡ oʊ ɪ ŋ aʊ ɾ ʌ v ð ə k ʌ n t ɹ i æ n d ʃ iː w ʌ z f ɑːɹ n iː z ʃ iː m aɪ t p ɚ h æ p s n ɛ v ɚ s iː ð ə m ɐ ɡ ɛ n ɪ n ð ɪ s w ɜː l d ʃ iː ð ɛ n s p oʊ"
+  },
+  "D_0001108885": {
+    "true_label": "bonafide",
+    "attack": "bonafide",
+    "prediction": "Real",
+    "confidence": 0.85,
+    "reasoning": "The phoneme sequence exhibits natural coarticulation, with smooth transitions between phones like 's' and 't', and 'ɪ' and 'l'. The presence of organic variability is also evident, as seen in the repeated use of similar vowel sounds ('æ', 'ɪ', 'e') and consonant sounds ('n', 's', 'r'). Additionally, the phoneme distribution appears natural, with a mix of vowels and consonants that aligns with expected English patterns. No unusual phoneme combinations or repetitive patterns were detected.",
+    "ipa_sequence": "æ n s ɪ s t ɚ ɹ əl l ɹ eɪ v æ n d t eɪ æ n d ɹ ʌ n ɹ aʊ n d l aɪ k ɐ k ɹ eɪ z i θ ɪ ŋ æ n d l ʊ k ʌ t m ɪ s ɡ ɹ æ n ɪ s aʊ ɾ ʌ v ð ə k ɔːɹ n ɚ ʌ v"
+  },
+  "D_0001135723": {
+    "true_label": "bonafide",
+    "attack": "bonafide",
+    "prediction": "Real",
+    "confidence": 0.85,
+    "reasoning": "The phoneme sequence exhibits natural coarticulation, with smooth transitions between phones like 'ð ə' and 'ɹ ɪ n'. The presence of organic variability is also evident, as seen in the repeated use of similar consonant clusters ('ð ɛ ɹ', 'ð ə s') and vowel combinations ('aʊ s h iː f aʊ'). Additionally, the phoneme distribution appears to be consistent with natural English speech patterns. While there are some unusual sequences (e.g., 't ʌ p ɪ n'), they do not appear to be indicative of synthetic speech.",
+    "ipa_sequence": "ð ə ɡ ɑːɹ d ə n h ɪɹ ð ɛ ɹ ɪ n ð ə s ʌ m ɚ h aʊ s h iː f aʊ n d ð ə m eɪ dʒ ɚ h uː m iː n w aɪ l h æ d f ɛ tʃ ʃ t h ɪ z k æ ʃ b ɑː k s f ʌ m ð ə h aʊ s æ n d l ɑː k t ɐ tʃ ɑːɹ t ʌ p ɪ n ɪ t w ʌ t f ɑː l oʊ d"
+  },
+  "D_0001138663": {
+    "true_label": "bonafide",
+    "attack": "bonafide",
+    "prediction": "Real",
+    "confidence": 0.85,
+    "reasoning": "The phoneme sequence exhibits natural coarticulation, with smooth transitions between phones like 'ð' and 'm', and 'j' and 'uː'. The presence of organic variability is also evident, as seen in the repeated use of similar vowels ('ɚ', 'ɹ', 'ɑː') and consonants ('d', 'z', 'k'). Additionally, the phoneme distribution appears natural, with a mix of vowels and consonants that aligns with expected English patterns. No unusual phoneme combinations or repetitive patterns were detected.",
+    "ipa_sequence": "ð ɚ m j uː z d m ɪ s t ɚ ɹ ɑː dʒ ɚ z ɐ k ʌ p əl l ʌ v m ɜː d ɚ z ɪ n ð ɪ s p ɑːɹ ɾ ʌ v ð ə w ɜː l d"
+  },
+  "D_0001165144": {
+    "true_label": "bonafide",
+    "attack": "bonafide",
+    "prediction": "Real",
+    "confidence": 0.85,
+    "reasoning": "The phoneme sequence exhibits natural coarticulation, with smooth transitions between phones like 'uː' and 'ɑːɹ'. The presence of organic variability is also evident, as seen in the repeated use of similar consonant clusters ('ʃ', 'ð', 'k') and vowel combinations ('ɪ s k', 'æ p t'). Additionally, the phoneme distribution appears natural, with a mix of vowels and consonants that aligns with typical English speech patterns. No unusual phoneme combinations or repetitive patterns were detected.",
+    "ipa_sequence": "j uː ɑːɹ ʃ ɜː ð ɪ s k æ p t ə n k ɑː f ɪ n ʃ oʊ d ð ə tʃ ɑːɹ t t ə n oʊ w ʌ n b ʌ t j ɔːɹ s ɛ l f ʃ iː æ s t aɪ æ m p ɹ ɪ ɾ i ʃ ɔːɹ m æ m"
+  },
+  "D_0001295617": {
+    "true_label": "bonafide",
+    "attack": "bonafide",
+    "prediction": "Real",
+    "confidence": 0.85,
+    "reasoning": "The phoneme sequence exhibits natural coarticulation, with smooth transitions between phones like 't w' and 'ʌ n'. The presence of organic variability is also evident, as seen in the repeated use of similar vowels ('ɔː', 'ɹ') and consonants ('t', 'w'). Additionally, the phoneme distribution appears natural, with a mix of vowels and consonants that aligns with expected English patterns. While there are some unusual combinations (e.g., 'ð ə h iː'), they do not appear to be repetitive or unnatural. Overall, the sequence's characteristics suggest it is likely from real human speech.",
+    "ipa_sequence": "t w ʌ n f ɔːɹ ɹ ɪ t w ʌ z ɐ h æ f h ɑː l ə d eɪ ð ə h iː t b ᵻ k eɪ m ɡ ɹ eɪ ɾ ɚ æ n d ɡ ɹ eɪ ɾ ɚ t ɚ w ɔːɹ d z n uː n ð ɛ w ʌ z n ɑː ɾ ɐ b ɹ ɛ θ ʌ v æ æ n d ð ə s ʌ n w ʌ z h ɪ d ə n"
+  },
+  "D_0001383124": {
+    "true_label": "bonafide",
+    "attack": "bonafide",
+    "prediction": "Real",
+    "confidence": 0.8,
+    "reasoning": "The phoneme sequence exhibits natural coarticulation, with smooth transitions between phones like 's' and 'ɛ', and 'd' and 'm'. The presence of organic variability is also evident, as seen in the repeated use of similar vowels ('ɪ', 'aʊ', 'eɪ') and consonants ('b', 'h'). Additionally, the phoneme distribution appears natural, with a mix of vowels and consonants. While there are some unusual combinations, such as 't ə w eɪ' and 'p ɑː n h', they do not appear to be repetitive or unnatural. Overall, the sequence shows characteristics consistent with human speech.",
+    "ipa_sequence": "s ɛ d m ɪ s ɪ z h aʊ ɚ d t uː ɐ m eɪ d h uː ɐ d b ɪ n h aɪ d t ə w eɪ ɾ ɐ p ɑː n h ɚ aɪ h oʊ p ð ə l ɪ t ə ɡ ɜː l z w ɪ ɡ ɛ t h oʊ m b ᵻ f ɔːɹ ɹ ɪ t k ʌ m z ɔ n h æ v ð eɪ f ɑːɹ t ə ɡ oʊ"
+  },
+  "D_0001446817": {
+    "true_label": "bonafide",
+    "attack": "bonafide",
+    "prediction": "Real",
+    "confidence": 0.8,
+    "reasoning": "The phoneme sequence exhibits natural coarticulation, with smooth transitions between phones like 'oʊ' and 'ð'. The presence of organic variability is also evident, as seen in the repeated use of similar vowel sounds ('uː', 'ɑː') and consonant sounds ('d', 'k'). Additionally, the phoneme distribution appears natural, with a mix of vowels and consonants. While there are some unusual combinations, such as 'ᵻ' and 'ð ə k', they do not appear to be repetitive or unnatural. Overall, the sequence shows characteristics consistent with human speech.",
+    "ipa_sequence": "oʊ ð ə dʒ aɪ n t h uː ɡ ɑːɹ d ᵻ d ð ə k ɑːɹ n ʊ s ɪ n d iː d ɐ f ɜː f əl m ɑː n s t ɚ b ɪ l t ɐ p ɔ n s ɪ m ɪ l ɚ l æ n s ɪ ɾ ə f ɑːɹ m ɚ h ɪ m s ɛ l f h uː m ð eɪ h æ d"
+  },
+  "D_0001470211": {
+    "true_label": "bonafide",
+    "attack": "bonafide",
+    "prediction": "Real",
+    "confidence": 0.85,
+    "reasoning": "The phoneme sequence exhibits natural coarticulation, with smooth transitions between phones like 'h ɚ' and 'z ɹ'. The presence of organic variability is also evident, as seen in the repeated use of similar vowels ('oʊ', 'aɪ', 'æ') and consonants ('ð', 't'). Additionally, the phoneme distribution appears natural, with a mix of vowels and consonants. While there are some unusual combinations, such as 'ᵻ' and 't uː k aɪ n d', they do not appear to be repetitive or unnatural. Overall, the sequence shows characteristics consistent with human speech.",
+    "ipa_sequence": "h ɚ ɹ oʊ z ɹ ᵻ z aɪ n d l i b ʌ t ð ə t uː k aɪ n d æ n d ʌ f ɪ ʃ ə s oʊ d l eɪ d i k l ʌ ŋ t ə h ɚ s oʊ w aɪ l d l i ð æ t ð ə t uː m ɛ n w ɜː f ɔːɹ s t ə d ɹ ɔː h ɚ ɹ ɐ w eɪ f ɹ ʌ m"
+  },
+  "D_0001477897": {
+    "true_label": "bonafide",
+    "attack": "bonafide",
+    "prediction": "Real",
+    "confidence": 0.8,
+    "reasoning": "The phoneme sequence exhibits natural coarticulation, with smooth transitions between phones like 't' and 'ə', and 'm' and 'ɪ'. The presence of organic variability is also evident, as seen in the repeated instances of 'w' and 'iː' which appear in slightly different forms depending on context. Additionally, the phoneme distribution appears natural, with a mix of vowels and consonants that is typical of English speech.",
+    "ipa_sequence": "t ə m ɪ s ᵻ z h aʊ w ɚ d z ɑːɹ m z w iː w ɪ l w iː w ɪ l t ɹ aɪ t ə d uː b ɛ ɾ ɚ m æ m"
+  },
+  "D_0001585060": {
+    "true_label": "bonafide",
+    "attack": "bonafide",
+    "prediction": "Real",
+    "confidence": 0.8,
+    "reasoning": "The phoneme sequence exhibits natural coarticulation, with smooth transitions between phones like 's' and 'p', and 'æ' and 't'. The presence of organic variability is also evident, as seen in the repeated use of similar vowel sounds ('ɪ' and 'iː') and consonant sounds ('ð' and 'd'). Additionally, the phoneme distribution appears natural, with a mix of vowels and consonants that is typical of English speech. While there are some unusual combinations, such as 'w ʌ n z', they do not appear to be repetitive or unnatural. Overall, the sequence shows characteristics consistent with human speech.",
+    "ipa_sequence": "s p æ s t ð ə l ɪ ɾ əl w ʌ n z w ɪ ð æ t k w ɪ k ə b iː d j ə n s w ɪ tʃ ɹ iː s iː ɪ n tʃ ɪ l d ɹ ə n oʊ n l i"
+  },
+  "D_0001637497": {
+    "true_label": "bonafide",
+    "attack": "bonafide",
+    "prediction": "Real",
+    "confidence": 0.85,
+    "reasoning": "The phoneme sequence exhibits natural coarticulation, with smooth transitions between phones like 't' and 'ə', and 'aɪ' and 'j'. The presence of organic variability is also evident, as seen in the repeated use of similar vowel sounds ('ɔː', 'eɪ', 'ɚ') and consonant sounds ('k', 't', 's'). Additionally, the phoneme distribution appears natural, with a mix of vowels and consonants that aligns with expected English patterns. No unusual phoneme combinations or repetitive patterns were detected.",
+    "ipa_sequence": "t ə b aɪ j ɔːɹ t ɪ k ɪ t aɪ eɪ n t ɡ ɑː t m ʌ tʃ s ɪ s t ɚ k iː f s ɪ m ʃ ɔːɹ t æ n d ʃ iː s t ɪ k ɐ w eɪ w ɪ ð h ɚ w ʌ t h æ ŋ k m ɪ l s ə n ɡ eɪ v ɚ"
+  },
+  "D_0001811020": {
+    "true_label": "bonafide",
+    "attack": "bonafide",
+    "prediction": "Real",
+    "confidence": 0.85,
+    "reasoning": "The phoneme sequence exhibits natural coarticulation, with smooth transitions between phones like 'p' and 'ɹ', and 'h' and 'ɚ'. The presence of organic variability is also evident, as seen in the repeated use of similar phonemes like 'm' and 's' in different contexts. Additionally, the phoneme distribution appears natural, with a mix of vowels and consonants that aligns with expected English patterns.",
+    "ipa_sequence": "p ɛɹ h ɚ m ɪ s t eɪ k æ n d ɐ ɡ ɛ n h æ d f ɚ ɡ ɑː ɾ ə n m aɪ ɪ n t ɛ n ʃ ə n m ɪ s t ɚ dʒ æ k ɹ ɑː dʒ ɚ z h ɐ d d ɹ ɪ v ə n ɑː f f ɔːɹ s eɪ n t m ɑː z w ɪ ð m ɪ s t ɚ ɡ ə d f ɛ l oʊ ɪ n t ə t ɪ l b ɚ ɹ i b ɪ s aɪ d h ɪ m"
+  },
+  "D_0001881118": {
+    "true_label": "bonafide",
+    "attack": "bonafide",
+    "prediction": "Fake",
+    "confidence": 0.8,
+    "reasoning": "The sequence exhibits abrupt phoneme transitions (e.g., 'n' to 'd' to 't') and unusual phoneme combinations (e.g., 'ð j uː s' which is not a natural combination in English). Additionally, the presence of non-English IPA symbols like ʌ, ɚ, and ð suggests synthetic speech. The sequence also lacks organic variability, with similar phonemes appearing in identical forms without context-dependent variation.",
+    "ipa_sequence": "æ n d t ə d ɹ ɪ ŋ k t iː w ɪ ð j uː s ʌ m t aɪ m z m ɪ s ɪ z h aʊ ɚ d d ɪ d n ɑː t j ɛ t n oʊ w ʌ n f ɹ ʌ m ð i ʌ ð ɚ b ʌ tʃ ʃ iː f"
+  },
+  "D_0002113231": {
+    "true_label": "bonafide",
+    "attack": "bonafide",
+    "prediction": "Real",
+    "confidence": 0.85,
+    "reasoning": "The phoneme sequence exhibits natural coarticulation, with smooth transitions between phones like 'k ə' and 'm æ n'. The presence of organic variability is also evident, as seen in the repeated use of similar vowel sounds ('æ', 'ɪ') and consonant sounds ('s', 't'). Additionally, the phoneme distribution appears to be consistent with natural English speech patterns. While there are some unusual combinations, such as 'f æ k ʃ' and 'h ʌ ŋ', these can be attributed to the complexity of human language rather than synthetic generation.",
+    "ipa_sequence": "k ə m æ n d s æ ɾ ɪ s f æ k ʃ ə n ʃ iː æ k s ɛ p t ᵻ d iː ɡ ɚ l i æ n d f ɛ l t t ɜː m ʌ n tʃ ɪ ŋ h ʌ ŋ ɡ ɹ ᵻ l i ð ə h ɑːɹ d ʌ n ɹ aɪ p æ p əl w ɪ tʃ iː h ɐ d b ɹ ɑː t t ə h ɚ h aʊ ɛ v ɚ ʃ iː f ɛ l t"
+  },
+  "D_0002190595": {
+    "true_label": "bonafide",
+    "attack": "bonafide",
+    "prediction": "Real",
+    "confidence": 0.85,
+    "reasoning": "The phoneme sequence exhibits natural coarticulation, with smooth transitions between phones like 'h aʊ' and 'ɛ v'. The presence of organic variability is also evident, as seen in the repeated use of similar phonemes like 'p æ s t' and 'b aɪ ð ə w ɪ n d oʊ'. Additionally, the natural phoneme distribution is consistent with English speech patterns. While there are some unusual combinations, such as 'ð ɪ iː v', they do not appear to be repetitive or unnatural. Overall, the sequence appears to be a genuine human utterance.",
+    "ipa_sequence": "h aʊ ɛ v ɚ p æ s t b aɪ ð ə w ɪ n d oʊ ɪ n ð ɪ iː v n ɪ ŋ w ɪ ð aʊ ɾ ɐ s ɜː v ə n t æ n d s ʌ m t aɪ m z w ɜː m ɛ t b aɪ ɐ s ɜː v ə n t n ɪɹ ð ə h aʊ s ð iː z l ɪ t əl w ʌ n z"
+  },
+  "D_0002295490": {
+    "true_label": "bonafide",
+    "attack": "bonafide",
+    "prediction": "Real",
+    "confidence": 0.85,
+    "reasoning": "The phoneme sequence exhibits natural coarticulation, with smooth transitions between phones like 'f' and 'ɔː', and 'h' and 'ɐ'. The presence of organic variability is also evident, as seen in the repeated use of similar vowel sounds ('iː', 'ɚ', 'ɐ') in different contexts. Additionally, the phoneme distribution appears natural, with a mix of vowels and consonants that aligns with expected English patterns.",
+    "ipa_sequence": "f ɔːɹ ʃ iː h ɐ d s ɛ n t h ɚ ɹ ɐ m ɛ s ɪ dʒ b aɪ ð ə b oːɹ ð ɛ n w iː k æ n s t eɪ m æ m s ɛ d ð ə tʃ ɪ l d ɹ ə n k w aɪ t p l iː z d"
+  },
+  "D_0002307166": {
+    "true_label": "bonafide",
+    "attack": "bonafide",
+    "prediction": "Real",
+    "confidence": 0.85,
+    "reasoning": "The phoneme sequence exhibits natural coarticulation, with smooth transitions between phones like 'oʊ' and 'aɪ', and 'm' and 's'. The presence of organic variability is also evident, as seen in the repeated use of similar consonant clusters like 'mʌtʃ' and 'ðeɪd'. Additionally, the phoneme distribution appears natural, with a mix of vowels and consonants that aligns with expected English patterns. While there are some unusual combinations, such as 't ə m', they do not appear to be repetitive or unnatural.",
+    "ipa_sequence": "f s oʊ aɪ m ʌ s s eɪ ð eɪ d oʊ n t ɐ m aʊ n t t ə m ʌ tʃ ð eɪ d oʊ t ɐ m aʊ t t m ʌ tʃ m ɪ s b ɑː tʃ ɚ ɹ ɐ ɡ ɹ iː d b ə ð eɪ d oʊ n t ʌ n ð ɪ ʌ ð ɚ h æ n d k w aɪ t k ʌ"
+  },
+  "D_0002331631": {
+    "true_label": "bonafide",
+    "attack": "bonafide",
+    "prediction": "Real",
+    "confidence": 0.8,
+    "reasoning": "The phoneme sequence exhibits natural coarticulation, with smooth transitions between phones like 'dəl' and 'stɪk'. The presence of organic variability is also evident, as seen in the repeated use of similar vowel sounds ('i', 'ɪ', 'æ') and consonant sounds ('t', 'n'). Additionally, the phoneme distribution appears natural, with a mix of vowels and consonants that aligns with expected English patterns. While there are some unusual combinations, such as 'ð ɪ ʌ n k' and 'tʃ ə n', these can be attributed to normal linguistic variation rather than synthetic speech.",
+    "ipa_sequence": "f ɪ d əl s t ɪ k æ n s n æ p t ð ɪ ʌ n k ɑː n tʃ ə n ə b əl l eɪ d i n ɑː t ɹ ᵻ m uː v ɪ ŋ h ɚ ɹ aɪ z f ɹ ʌ m m aɪ n"
+  },
+  "D_0002464666": {
+    "true_label": "bonafide",
+    "attack": "bonafide",
+    "prediction": "Real",
+    "confidence": 0.8,
+    "reasoning": "The phoneme sequence exhibits natural coarticulation, with smooth transitions between phones like 'b' and 't', and 'uː' and 'g'. The presence of organic variability is also evident, as seen in the repeated use of similar vowels ('uː') and consonants ('p'). Additionally, the phoneme distribution appears to be consistent with natural English speech patterns. While there are some unusual combinations, such as 'ᵻ f ɔːɹ', they do not appear to be repetitive or unnatural. Overall, the sequence shows characteristics of human speech that are difficult to replicate using synthetic methods.",
+    "ipa_sequence": "b ʌ t b ᵻ f ɔːɹ j uː ɡ oʊ j uː m ʌ s t p ʊ ɾ ɔ n ð ɚ n aɪ t d ɹ ɛ s ᵻ z æ n d p ʊ t ð ɛ m t ə b ɛ d ɪ n ð ə k ɹ eɪ d əl"
+  },
+  "D_0002539657": {
+    "true_label": "bonafide",
+    "attack": "bonafide",
+    "prediction": "Real",
+    "confidence": 0.85,
+    "reasoning": "The phoneme sequence exhibits natural coarticulation, with smooth transitions between phones like 's' and 'ð', and 'w' and 'm'. The presence of organic variability is also evident, as seen in the repeated use of similar vowel sounds ('ə', 'ɪ', 'ɐ') and consonant sounds ('n', 'd', 't'). Additionally, the phoneme distribution appears natural, with a mix of vowels and consonants that aligns with expected English patterns. No unusual phoneme combinations or repetitive patterns were detected.",
+    "ipa_sequence": "s ɛ d ð ə w ʌ m ə n ɪ n ɐ h ɑːɹ d ɪ n t ɛ n s v oɪ s æ n d p ʊ ɾ ɪ ŋ d aʊ ð ə k æ n d əl b ʌ l ɔːɹ d h aʊ k ə n aɪ s eɪ ɾ ɔː l ð ɛ w ʌ z ɐ k aɪ n d ʌ v d ɛ s"
+  },
+  "D_0002604883": {
+    "true_label": "bonafide",
+    "attack": "bonafide",
+    "prediction": "Real",
+    "confidence": 0.85,
+    "reasoning": "The phoneme sequence exhibits natural coarticulation, with smooth transitions between phones like 'aɪ' and 'm f iː'. The presence of organic variability is also evident, as seen in the repeated use of similar vowel sounds ('iː', 'æ', 'oʊ') and consonant sounds ('θ', 'k', 't'). Additionally, the phoneme distribution appears natural, with a mix of vowels and consonants. While there are some unusual combinations like 'm f iː' and 'b ʌ t', these can be attributed to normal speech patterns. Overall, the sequence lacks the abrupt transitions, repetitive patterns, and tonal markers characteristic of synthetic speech.",
+    "ipa_sequence": "aɪ m f iː d æ n d θ ɪ ŋ k ʃ iː z ɡ oʊ ɪ ŋ t ə d aɪ b ʌ t ʃ ɪ l t ɛ n d m aɪ f j uː n ɚ ɹ əl"
+  },
+  "D_0002623426": {
+    "true_label": "bonafide",
+    "attack": "bonafide",
+    "prediction": "Real",
+    "confidence": 0.85,
+    "reasoning": "The phoneme sequence exhibits natural coarticulation, with smooth transitions between phones like θ-æ and n-d-s. The presence of organic variability is also evident, as seen in the variations of vowel sounds (e.g., iː vs. uː). Additionally, the distribution of vowels and consonants follows expected patterns for English speech. While there are some unusual phoneme combinations, such as ɹ-ɪ-t-w-ɛ-n, they do not appear to be repetitive or unnatural. Overall, the sequence's characteristics suggest it is likely a genuine human voice.",
+    "ipa_sequence": "θ æ n d s iː k ɐ n uː h oʊ m æ t l æ s t s oʊ ð æ t v ɛ ɹ i n aɪ t w ɛ n ð ə ɡ ɹ eɪ t j ɛ l oʊ m uː n ɹ oʊ z oʊ v ɚ ð ə"
+  },
+  "D_0002842813": {
+    "true_label": "bonafide",
+    "attack": "bonafide",
+    "prediction": "Real",
+    "confidence": 0.85,
+    "reasoning": "The phoneme sequence exhibits natural coarticulation, with smooth transitions between phones like 'v' and 'n', and 'oʊ' and 'n'. The presence of organic variability is also evident, as seen in the repeated use of similar vowel sounds ('ɪ', 'ɹ', 'ɔ') in different contexts. Additionally, the phoneme distribution appears natural, with a mix of vowels and consonants that aligns with expected English patterns.",
+    "ipa_sequence": "v n oʊ n v ɛ ɹ i l ɪ ɾ əl f ɔːɹ ð ə s aɪ t s iː ɚ z w eɪ s t ᵻ d ɔː l ð ɚ k uː ɹ ɑː s ᵻ ɾ i ɔ n ð ə h aʊ s æ n d k ə n s ɜː n d ð ə m s ɛ l v z n ɑː ɾ æ t ɔː l w ɪ ð ə p l æ n t eɪ ʃ ə n"
+  },
+  "D_0002882188": {
+    "true_label": "bonafide",
+    "attack": "bonafide",
+    "prediction": "Real",
+    "confidence": 0.85,
+    "reasoning": "The phoneme sequence exhibits natural coarticulation, with smooth transitions between phones like 't w' and 'h ɜː ð'. The presence of organic variability is also evident, as seen in the variations of vowel sounds ('ʌ', 'ə', 'ɹ eɪ l') and consonant sounds ('t', 'ð', 'b'). Additionally, the phoneme distribution appears natural, with a mix of vowels and consonants that aligns with expected English patterns. No unusual phoneme combinations or repetitive patterns were detected.",
+    "ipa_sequence": "t w ʌ z t ə h ɜː ð ə t ɹ eɪ l ɪ ŋ ɹ oʊ b ʌ v ɐ n eɪ n dʒ əl h uː æ d ɡ ɑː n b ᵻ f ɔːɹ ð ə l ɑːɹ dʒ f l æ t s n oʊ f l eɪ k s"
+  },
+  "D_0002958712": {
+    "true_label": "bonafide",
+    "attack": "bonafide",
+    "prediction": "PARSE_ERROR",
+    "confidence": 0.5,
+    "reasoning": "HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=180)",
+    "ipa_sequence": "m aɪ p ɛ ɹ ə n t s ɑːɹ d ɛ d æ n d m aɪ b ɹ ʌ ð ɚ l ɪ v ɪ ŋ f ɑːɹ ɹ ɑː f æ n d aɪ h ʌ v b ɪ n b l ɛ s t b ɪ j ɔ n d m aɪ d ᵻ s ɜː v ɪ ŋ z"
+  }
+}
