@@ -1,0 +1,502 @@
+[
+  {
+    "perm_id": 0,
+    "bonafide_file": "D_0002331631",
+    "spoof_file": "D_0000375397"
+  },
+  {
+    "perm_id": 1,
+    "bonafide_file": "D_0000049750",
+    "spoof_file": "D_0002517187"
+  },
+  {
+    "perm_id": 2,
+    "bonafide_file": "D_0000729772",
+    "spoof_file": "D_0000826183"
+  },
+  {
+    "perm_id": 3,
+    "bonafide_file": "D_0000659758",
+    "spoof_file": "D_0000491968"
+  },
+  {
+    "perm_id": 4,
+    "bonafide_file": "D_0002539657",
+    "spoof_file": "D_0000363196"
+  },
+  {
+    "perm_id": 5,
+    "bonafide_file": "D_0002604883",
+    "spoof_file": "D_0002517187"
+  },
+  {
+    "perm_id": 6,
+    "bonafide_file": "D_0002623426",
+    "spoof_file": "D_0000262228"
+  },
+  {
+    "perm_id": 7,
+    "bonafide_file": "D_0001446817",
+    "spoof_file": "D_0001403914"
+  },
+  {
+    "perm_id": 8,
+    "bonafide_file": "D_0000065563",
+    "spoof_file": "D_0000112792"
+  },
+  {
+    "perm_id": 9,
+    "bonafide_file": "D_0000457675",
+    "spoof_file": "D_0000802180"
+  },
+  {
+    "perm_id": 10,
+    "bonafide_file": "D_0000659758",
+    "spoof_file": "D_0002948947"
+  },
+  {
+    "perm_id": 11,
+    "bonafide_file": "D_0002295490",
+    "spoof_file": "D_0000112792"
+  },
+  {
+    "perm_id": 12,
+    "bonafide_file": "D_0001470211",
+    "spoof_file": "D_0000797833"
+  },
+  {
+    "perm_id": 13,
+    "bonafide_file": "D_0002190595",
+    "spoof_file": "D_0002836786"
+  },
+  {
+    "perm_id": 14,
+    "bonafide_file": "D_0002464666",
+    "spoof_file": "D_0002166046"
+  },
+  {
+    "perm_id": 15,
+    "bonafide_file": "D_0001135723",
+    "spoof_file": "D_0000805624"
+  },
+  {
+    "perm_id": 16,
+    "bonafide_file": "D_0001165144",
+    "spoof_file": "D_0002495179"
+  },
+  {
+    "perm_id": 17,
+    "bonafide_file": "D_0000729772",
+    "spoof_file": "D_0000055294"
+  },
+  {
+    "perm_id": 18,
+    "bonafide_file": "D_0001637497",
+    "spoof_file": "D_0000551293"
+  },
+  {
+    "perm_id": 19,
+    "bonafide_file": "D_0002464666",
+    "spoof_file": "D_0001403914"
+  },
+  {
+    "perm_id": 20,
+    "bonafide_file": "D_0000901594",
+    "spoof_file": "D_0000851425"
+  },
+  {
+    "perm_id": 21,
+    "bonafide_file": "D_0000521914",
+    "spoof_file": "D_0000802180"
+  },
+  {
+    "perm_id": 22,
+    "bonafide_file": "D_0001637497",
+    "spoof_file": "D_0001235914"
+  },
+  {
+    "perm_id": 23,
+    "bonafide_file": "D_0000509314",
+    "spoof_file": "D_0000262228"
+  },
+  {
+    "perm_id": 24,
+    "bonafide_file": "D_0001049623",
+    "spoof_file": "D_0000363196"
+  },
+  {
+    "perm_id": 25,
+    "bonafide_file": "D_0000952267",
+    "spoof_file": "D_0001242928"
+  },
+  {
+    "perm_id": 26,
+    "bonafide_file": "D_0002295490",
+    "spoof_file": "D_0000826855"
+  },
+  {
+    "perm_id": 27,
+    "bonafide_file": "D_0000065563",
+    "spoof_file": "D_0002139502"
+  },
+  {
+    "perm_id": 28,
+    "bonafide_file": "D_0001295617",
+    "spoof_file": "D_0002166046"
+  },
+  {
+    "perm_id": 29,
+    "bonafide_file": "D_0000520633",
+    "spoof_file": "D_0001322077"
+  },
+  {
+    "perm_id": 30,
+    "bonafide_file": "D_0000457675",
+    "spoof_file": "D_0001765807"
+  },
+  {
+    "perm_id": 31,
+    "bonafide_file": "D_0000853105",
+    "spoof_file": "D_0001678552"
+  },
+  {
+    "perm_id": 32,
+    "bonafide_file": "D_0002842813",
+    "spoof_file": "D_0001285222"
+  },
+  {
+    "perm_id": 33,
+    "bonafide_file": "D_0002307166",
+    "spoof_file": "D_0000797833"
+  },
+  {
+    "perm_id": 34,
+    "bonafide_file": "D_0002190595",
+    "spoof_file": "D_0000206053"
+  },
+  {
+    "perm_id": 35,
+    "bonafide_file": "D_0000065563",
+    "spoof_file": "D_0001932232"
+  },
+  {
+    "perm_id": 36,
+    "bonafide_file": "D_0000659758",
+    "spoof_file": "D_0001989877"
+  },
+  {
+    "perm_id": 37,
+    "bonafide_file": "D_0000853105",
+    "spoof_file": "D_0000262228"
+  },
+  {
+    "perm_id": 38,
+    "bonafide_file": "D_0000659758",
+    "spoof_file": "D_0000363196"
+  },
+  {
+    "perm_id": 39,
+    "bonafide_file": "D_0001049623",
+    "spoof_file": "D_0000851425"
+  },
+  {
+    "perm_id": 40,
+    "bonafide_file": "D_0001295617",
+    "spoof_file": "D_0001678552"
+  },
+  {
+    "perm_id": 41,
+    "bonafide_file": "D_0000982528",
+    "spoof_file": "D_0000551293"
+  },
+  {
+    "perm_id": 42,
+    "bonafide_file": "D_0000982528",
+    "spoof_file": "D_0001242928"
+  },
+  {
+    "perm_id": 43,
+    "bonafide_file": "D_0000591718",
+    "spoof_file": "D_0001932232"
+  },
+  {
+    "perm_id": 44,
+    "bonafide_file": "D_0000729772",
+    "spoof_file": "D_0001665805"
+  },
+  {
+    "perm_id": 45,
+    "bonafide_file": "D_0002604883",
+    "spoof_file": "D_0002836786"
+  },
+  {
+    "perm_id": 46,
+    "bonafide_file": "D_0000327853",
+    "spoof_file": "D_0001786807"
+  },
+  {
+    "perm_id": 47,
+    "bonafide_file": "D_0002331631",
+    "spoof_file": "D_0000551293"
+  },
+  {
+    "perm_id": 48,
+    "bonafide_file": "D_0002623426",
+    "spoof_file": "D_0002139502"
+  },
+  {
+    "perm_id": 49,
+    "bonafide_file": "D_0000711460",
+    "spoof_file": "D_0000551293"
+  },
+  {
+    "perm_id": 50,
+    "bonafide_file": "D_0001295617",
+    "spoof_file": "D_0001322077"
+  },
+  {
+    "perm_id": 51,
+    "bonafide_file": "D_0000729772",
+    "spoof_file": "D_0001678552"
+  },
+  {
+    "perm_id": 52,
+    "bonafide_file": "D_0002464666",
+    "spoof_file": "D_0001765807"
+  },
+  {
+    "perm_id": 53,
+    "bonafide_file": "D_0000659758",
+    "spoof_file": "D_0002652070"
+  },
+  {
+    "perm_id": 54,
+    "bonafide_file": "D_0000896911",
+    "spoof_file": "D_0001989877"
+  },
+  {
+    "perm_id": 55,
+    "bonafide_file": "D_0002958712",
+    "spoof_file": "D_0000200614"
+  },
+  {
+    "perm_id": 56,
+    "bonafide_file": "D_0000659758",
+    "spoof_file": "D_0000163696"
+  },
+  {
+    "perm_id": 57,
+    "bonafide_file": "D_0000896911",
+    "spoof_file": "D_0001339381"
+  },
+  {
+    "perm_id": 58,
+    "bonafide_file": "D_0000729772",
+    "spoof_file": "D_0000206053"
+  },
+  {
+    "perm_id": 59,
+    "bonafide_file": "D_0000591718",
+    "spoof_file": "D_0002269219"
+  },
+  {
+    "perm_id": 60,
+    "bonafide_file": "D_0002190595",
+    "spoof_file": "D_0001101325"
+  },
+  {
+    "perm_id": 61,
+    "bonafide_file": "D_0000591718",
+    "spoof_file": "D_0002836786"
+  },
+  {
+    "perm_id": 62,
+    "bonafide_file": "D_0001383124",
+    "spoof_file": "D_0001339381"
+  },
+  {
+    "perm_id": 63,
+    "bonafide_file": "D_0001811020",
+    "spoof_file": "D_0001506121"
+  },
+  {
+    "perm_id": 64,
+    "bonafide_file": "D_0000521914",
+    "spoof_file": "D_0000826855"
+  },
+  {
+    "perm_id": 65,
+    "bonafide_file": "D_0000521641",
+    "spoof_file": "D_0000826183"
+  },
+  {
+    "perm_id": 66,
+    "bonafide_file": "D_0002539657",
+    "spoof_file": "D_0001765807"
+  },
+  {
+    "perm_id": 67,
+    "bonafide_file": "D_0002623426",
+    "spoof_file": "D_0000826855"
+  },
+  {
+    "perm_id": 68,
+    "bonafide_file": "D_0002539657",
+    "spoof_file": "D_0002495179"
+  },
+  {
+    "perm_id": 69,
+    "bonafide_file": "D_0001138663",
+    "spoof_file": "D_0002495179"
+  },
+  {
+    "perm_id": 70,
+    "bonafide_file": "D_0001108885",
+    "spoof_file": "D_0001285222"
+  },
+  {
+    "perm_id": 71,
+    "bonafide_file": "D_0000659758",
+    "spoof_file": "D_0000491968"
+  },
+  {
+    "perm_id": 72,
+    "bonafide_file": "D_0002113231",
+    "spoof_file": "D_0002597554"
+  },
+  {
+    "perm_id": 73,
+    "bonafide_file": "D_0000457675",
+    "spoof_file": "D_0001587181"
+  },
+  {
+    "perm_id": 74,
+    "bonafide_file": "D_0000078940",
+    "spoof_file": "D_0000375397"
+  },
+  {
+    "perm_id": 75,
+    "bonafide_file": "D_0000521914",
+    "spoof_file": "D_0001678552"
+  },
+  {
+    "perm_id": 76,
+    "bonafide_file": "D_0000527206",
+    "spoof_file": "D_0002652070"
+  },
+  {
+    "perm_id": 77,
+    "bonafide_file": "D_0001138663",
+    "spoof_file": "D_0001786807"
+  },
+  {
+    "perm_id": 78,
+    "bonafide_file": "D_0000327853",
+    "spoof_file": "D_0001322077"
+  },
+  {
+    "perm_id": 79,
+    "bonafide_file": "D_0001049623",
+    "spoof_file": "D_0001786807"
+  },
+  {
+    "perm_id": 80,
+    "bonafide_file": "D_0001295617",
+    "spoof_file": "D_0002426110"
+  },
+  {
+    "perm_id": 81,
+    "bonafide_file": "D_0000712111",
+    "spoof_file": "D_0001765807"
+  },
+  {
+    "perm_id": 82,
+    "bonafide_file": "D_0000017662",
+    "spoof_file": "D_0002652070"
+  },
+  {
+    "perm_id": 83,
+    "bonafide_file": "D_0001585060",
+    "spoof_file": "D_0000375397"
+  },
+  {
+    "perm_id": 84,
+    "bonafide_file": "D_0002604883",
+    "spoof_file": "D_0002166046"
+  },
+  {
+    "perm_id": 85,
+    "bonafide_file": "D_0001637497",
+    "spoof_file": "D_0000851425"
+  },
+  {
+    "perm_id": 86,
+    "bonafide_file": "D_0002958712",
+    "spoof_file": "D_0002836786"
+  },
+  {
+    "perm_id": 87,
+    "bonafide_file": "D_0000901594",
+    "spoof_file": "D_0000375397"
+  },
+  {
+    "perm_id": 88,
+    "bonafide_file": "D_0000853105",
+    "spoof_file": "D_0001403914"
+  },
+  {
+    "perm_id": 89,
+    "bonafide_file": "D_0000527206",
+    "spoof_file": "D_0001506121"
+  },
+  {
+    "perm_id": 90,
+    "bonafide_file": "D_0000017662",
+    "spoof_file": "D_0002139502"
+  },
+  {
+    "perm_id": 91,
+    "bonafide_file": "D_0001585060",
+    "spoof_file": "D_0000826855"
+  },
+  {
+    "perm_id": 92,
+    "bonafide_file": "D_0002113231",
+    "spoof_file": "D_0001587181"
+  },
+  {
+    "perm_id": 93,
+    "bonafide_file": "D_0000527962",
+    "spoof_file": "D_0002948947"
+  },
+  {
+    "perm_id": 94,
+    "bonafide_file": "D_0000509314",
+    "spoof_file": "D_0001678552"
+  },
+  {
+    "perm_id": 95,
+    "bonafide_file": "D_0000861232",
+    "spoof_file": "D_0001678552"
+  },
+  {
+    "perm_id": 96,
+    "bonafide_file": "D_0002113231",
+    "spoof_file": "D_0001786807"
+  },
+  {
+    "perm_id": 97,
+    "bonafide_file": "D_0000533170",
+    "spoof_file": "D_0000507025"
+  },
+  {
+    "perm_id": 98,
+    "bonafide_file": "D_0000982528",
+    "spoof_file": "D_0001587181"
+  },
+  {
+    "perm_id": 99,
+    "bonafide_file": "D_0000527206",
+    "spoof_file": "D_0002166046"
+  }
+]
