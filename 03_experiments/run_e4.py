@@ -2,16 +2,23 @@
 E4 — Zero-shot CUPE IPA, 20 prompts, 100 utterances
 Outputs: results/experiments/e4/run_{i:02d}.json  +  e4_summary.json
 """
-import json, requests, statistics
+import json, statistics, torch
+from transformers import AutoTokenizer, AutoModelForCausalLM
 from pathlib import Path
 
 # ── Paths ─────────────────────────────────────────────────────────────────────
-CUPE_FILE = Path("/home/allainb/phoneme-deepfake-detection/results/phonemes/cupe_sequences_100.json")
-PROMPTS   = Path("/home/allainb/phoneme-deepfake-detection/prompts/e4_prompts.json")
-OUT_DIR   = Path("/home/allainb/phoneme-deepfake-detection/results/experiments/e4")
+ROOT      = Path(__file__).parent.parent
+CUPE_FILE = ROOT / "results/phonemes/cupe_sequences_100.json"
+PROMPTS   = ROOT / "prompts/e4_prompts.json"
+OUT_DIR   = ROOT / "results/experiments/e4"
 OUT_DIR.mkdir(parents=True, exist_ok=True)
-OLLAMA_URL = "http://localhost:11434/api/generate"
-MODEL      = "llama3"
+# ── Load LLM ─────────────────────────────────────────────────────────────────
+print("Loading LLM...")
+model_id  = "unsloth/llama-3-8b-Instruct"
+tokenizer = AutoTokenizer.from_pretrained(model_id)
+model     = AutoModelForCausalLM.from_pretrained(model_id, torch_dtype=torch.float16, device_map="auto")
+model.eval()
+print("LLM ready.\n")
 
 # ── Load data ─────────────────────────────────────────────────────────────────
 sequences = json.load(open(CUPE_FILE))
@@ -20,13 +27,18 @@ prompts   = json.load(open(PROMPTS))
 
 print(f"Loaded {len(targets)} CUPE sequences, {len(prompts)} prompts.\n")
 
-def query_llm(system_prompt, sequence):
-    full_prompt = system_prompt + "\n\nIPA PHONEME SEQUENCE: \"" + sequence + "\"\n\nJSON RESPONSE:"
-    resp = requests.post(OLLAMA_URL,
-        json={"model": MODEL, "prompt": full_prompt,
-              "stream": False, "options": {"temperature": 0}},
-        timeout=180)
-    return resp.json()["response"]
+def query_llm(system_prompt: str, sequence: str) -> str:
+    user_content = "IPA PHONEME SEQUENCE: \"" + sequence + "\"\n\nJSON RESPONSE:"
+    messages = [
+        {"role": "system", "content": system_prompt},
+        {"role": "user",   "content": user_content},
+    ]
+    input_ids = tokenizer.apply_chat_template(
+        messages, add_generation_prompt=True, return_tensors="pt"
+    ).to(model.device)
+    with torch.inference_mode():
+        output_ids = model.generate(input_ids, max_new_tokens=256, do_sample=False)
+    return tokenizer.decode(output_ids[0][input_ids.shape[-1]:], skip_special_tokens=True)
 
 def compute_metrics(results_dict):
     tp = fp = tn = fn = 0

@@ -4,10 +4,11 @@ from huggingface_hub import hf_hub_download
 import pandas as pd
 
 # ── Paths ────────────────────────────────────────────────────────────────────
+ROOT        = Path(__file__).parent.parent
 AUDIO_DIR   = Path("/home/allainb/asvspoof5/audio/flac_D")
-TSV_PATH    = Path("/home/allainb/phoneme-deepfake-detection/02_dataset_preparation/data/ASVspoof5.dev.track_1.tsv")
-TARGET_FILE = Path("/home/allainb/phoneme-deepfake-detection/02_dataset_preparation/data/target_files_100.txt")
-OUTPUT      = Path("/home/allainb/phoneme-deepfake-detection/results/phonemes/cupe_sequences_100.json")
+TSV_PATH    = ROOT / "02_dataset_preparation/data/ASVspoof5.dev.track_1.tsv"
+TARGET_FILE = ROOT / "02_dataset_preparation/data/target_files_100.txt"
+OUTPUT      = ROOT / "results/phonemes/cupe_sequences_100.json"
 OUTPUT.parent.mkdir(parents=True, exist_ok=True)
 
 # ── Load metadata ─────────────────────────────────────────────────────────────

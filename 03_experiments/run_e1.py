@@ -2,18 +2,18 @@
 E1 — Zero-shot CTC, 20 prompts, 100 utterances
 Outputs: results/experiments/e1/run_{i}.json  +  e1_summary.json
 """
-import json, torch, torchaudio, requests, soundfile as sf, pandas as pd
+import json, statistics, torch, torchaudio, soundfile as sf, pandas as pd
+from transformers import AutoTokenizer, AutoModelForCausalLM
 from pathlib import Path
 
 # ── Paths ─────────────────────────────────────────────────────────────────────
+ROOT        = Path(__file__).parent.parent
 AUDIO_DIR   = Path("/home/allainb/asvspoof5/audio/flac_D")
-TSV_PATH    = Path("/home/allainb/phoneme-deepfake-detection/02_dataset_preparation/data/ASVspoof5.dev.track_1.tsv")
-TARGET_FILE = Path("/home/allainb/phoneme-deepfake-detection/02_dataset_preparation/data/target_files_100.txt")
-PROMPTS     = Path("/home/allainb/phoneme-deepfake-detection/prompts/e1_prompts.json")
-OUT_DIR     = Path("/home/allainb/phoneme-deepfake-detection/results/experiments/e1")
+TSV_PATH    = ROOT / "02_dataset_preparation/data/ASVspoof5.dev.track_1.tsv"
+TARGET_FILE = ROOT / "02_dataset_preparation/data/target_files_100.txt"
+PROMPTS     = ROOT / "prompts/e1_prompts.json"
+OUT_DIR     = ROOT / "results/experiments/e1"
 OUT_DIR.mkdir(parents=True, exist_ok=True)
-OLLAMA_URL  = "http://localhost:11434/api/generate"
-MODEL       = "llama3"
 MAX_TOKENS  = 800
 
 # ── Load data ─────────────────────────────────────────────────────────────────
@@ -32,6 +32,14 @@ labels    = bundle.get_labels()
 ctc_model.eval()
 print("Ready.\n")
 
+# ── Load LLM ─────────────────────────────────────────────────────────────────
+print("Loading LLM...")
+model_id  = "unsloth/llama-3-8b-Instruct"
+tokenizer = AutoTokenizer.from_pretrained(model_id)
+model     = AutoModelForCausalLM.from_pretrained(model_id, torch_dtype=torch.float16, device_map="auto")
+model.eval()
+print("LLM ready.\n")
+
 def extract_ctc(flac_path):
     audio, sr = sf.read(str(flac_path))
     if audio.ndim > 1: audio = audio.mean(axis=1)
@@ -43,13 +51,18 @@ def extract_ctc(flac_path):
     tokens = torch.argmax(emissions[0], dim=-1)
     return "".join(labels[t] for t in tokens)[:MAX_TOKENS]
 
-def query_llm(system_prompt, stream):
-    full_prompt = system_prompt + "\n\nRAW TOKEN STREAM: \"" + stream + "\"\n\nJSON RESPONSE:"
-    resp = requests.post(OLLAMA_URL,
-        json={"model": MODEL, "prompt": full_prompt,
-              "stream": False, "options": {"temperature": 0}},
-        timeout=180)
-    return resp.json()["response"]
+def query_llm(system_prompt: str, stream: str) -> str:
+    user_content = "RAW TOKEN STREAM: \"" + stream + "\"\n\nJSON RESPONSE:"
+    messages = [
+        {"role": "system", "content": system_prompt},
+        {"role": "user",   "content": user_content},
+    ]
+    input_ids = tokenizer.apply_chat_template(
+        messages, add_generation_prompt=True, return_tensors="pt"
+    ).to(model.device)
+    with torch.inference_mode():
+        output_ids = model.generate(input_ids, max_new_tokens=256, do_sample=False)
+    return tokenizer.decode(output_ids[0][input_ids.shape[-1]:], skip_special_tokens=True)
 
 def compute_metrics(results_dict):
     tp = fp = tn = fn = 0
@@ -118,7 +131,6 @@ for p_idx, sys_prompt in enumerate(prompts):
     print(f"  -> EER={metrics['eer']:.3f} | BalAcc={metrics['bal_acc']:.3f}")
 
 # ── Summary ───────────────────────────────────────────────────────────────────
-import statistics
 summary = {
     "experiment": "E1",
     "n_prompts":  len(all_metrics),
