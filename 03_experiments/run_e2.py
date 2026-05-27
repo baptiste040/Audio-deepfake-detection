@@ -34,7 +34,7 @@ print("Ready.\n")
 
 # ── Load LLM ─────────────────────────────────────────────────────────────────
 print("Loading LLM...")
-model_id  = "unsloth/llama-3-8b-Instruct"
+model_id  = "meta-llama/Llama-3.1-8B-Instruct"
 tokenizer = AutoTokenizer.from_pretrained(model_id)
 model     = AutoModelForCausalLM.from_pretrained(model_id, torch_dtype=torch.float16, device_map="auto")
 model.eval()
