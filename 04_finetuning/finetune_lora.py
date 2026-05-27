@@ -66,7 +66,8 @@ LORA_TARGETS  = ["q_proj", "k_proj", "v_proj", "o_proj",
 SYSTEM_PROMPT = (
     "You are a forensic speech analyst specialising in voice deepfake detection. "
     "You will be given a raw CTC token stream produced by a wav2vec2 acoustic model. "
-    "In this stream '|' represents silence or blank frames; repeated characters "
+    "In this stream '|' represents word boundaries; '-' represents the CTC blank token, "
+    "which may indicate silence, pause, or inter-phoneme uncertainty; repeated characters "
     "indicate phoneme duration (e.g. 'SSS' is a longer /s/ than 'S'). "
     "Analyse the silence structure, phoneme cluster lengths, and timing variability "
     "to decide whether the utterance is genuine human speech or synthesised audio. "
