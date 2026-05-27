@@ -20,6 +20,7 @@ Usage:
 import argparse
 import json
 import sys
+from typing import Dict, Tuple
 from pathlib import Path
 
 import pandas as pd
@@ -129,7 +130,7 @@ def load_model_and_tokenizer(adapter_dir: str):
 # 3. INFERENCE
 # ===========================================================================
 
-def predict(model, tokenizer, ctc_stream: str) -> tuple[str, float]:
+def predict(model, tokenizer, ctc_stream: str) -> Tuple[str, float, str]:
     """
     Run one inference step. Returns (prediction, confidence).
 
@@ -220,7 +221,7 @@ def run(adapter_dir: str, audio_dir: str, dry_run: bool):
         print(f"[dry-run] Evaluating on first {len(targets)} files only.\n")
 
     # --- load CTC cache (training set cache; test files likely absent) ---
-    ctc_cache: dict[str, str] = {}
+    ctc_cache: Dict[str, str] = {}
     if CTC_CACHE_PATH.exists():
         raw_cache = json.load(open(CTC_CACHE_PATH))
         ctc_cache = {k: v["ctc_stream"] for k, v in raw_cache.items()}
