@@ -14,7 +14,7 @@ from pathlib import Path
 from tqdm import tqdm
 
 REPO_ROOT   = Path(__file__).resolve().parent.parent
-AUDIO_DIR   = Path("/home/allainb/asvspoof5/audio/flac_D")
+AUDIO_DIR   = Path("/tmp/flac_D/flac_D")
 INPUT_PATH  = REPO_ROOT / "02_dataset_preparation/data/finetune_train_files.json"
 OUTPUT_PATH = REPO_ROOT / "results/phonemes/ctc_sequences_finetune.json"
 OUTPUT_PATH.parent.mkdir(parents=True, exist_ok=True)
