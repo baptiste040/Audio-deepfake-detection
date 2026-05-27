@@ -1,13 +1,13 @@
 """
 05_evaluation/evaluate_finetuned.py
 ------------------------------------
-Evaluate the QLoRA fine-tuned model (E_FT) on the 100-utterance test set.
+Evaluate the QLoRA fine-tuned model (E_FT) on a test set.
 
 Pipeline:
   1. Load base model + LoRA adapter
   2. For each test file: use cached CTC stream if available, else extract live
   3. Generate one word ("bonafide" / "spoof") with greedy decoding
-  4. Compute EER, SMR, FAR, Balanced Accuracy
+  4. Compute EER, SMR, FAR, Balanced Accuracy — overall and per-attack
   5. Save per-file predictions + summary
 
 Usage:
@@ -15,6 +15,9 @@ Usage:
     python 05_evaluation/evaluate_finetuned.py --adapter-dir /tmp/results/finetuned/lora_adapter
     python 05_evaluation/evaluate_finetuned.py --audio-dir /path/to/flac_D
     python 05_evaluation/evaluate_finetuned.py --dry-run   # first 5 files only
+    python 05_evaluation/evaluate_finetuned.py \\
+        --test-manifest 02_dataset_preparation/data/generalization_test_files.json \\
+        --output-dir results/experiments/e_ft_generalization
 """
 
 import argparse
@@ -206,21 +209,69 @@ def compute_metrics(results: dict) -> dict:
 # 5. MAIN
 # ===========================================================================
 
-def run(adapter_dir: str, audio_dir: str, dry_run: bool):
-    OUT_DIR.mkdir(parents=True, exist_ok=True)
-    out_file = OUT_DIR / "results.json"
+def load_manifest(manifest_path: str) -> Dict[str, dict]:
+    """
+    Load a JSON manifest: [{"filename": "...", "label": "...", "attack": "..."}, ...]
+    Returns {filename: {"true_label": ..., "attack": ...}}.
+    """
+    entries = json.load(open(manifest_path))
+    return {e["filename"]: {"true_label": e["label"], "attack": e["attack"]}
+            for e in entries}
 
-    # --- load test list + labels ---
+
+def load_default_targets() -> Dict[str, dict]:
+    """
+    Build the same {filename: {true_label, attack}} dict from target_files_100.txt + TSV.
+    """
     df = pd.read_csv(TSV_PATH, sep=" ",
         names=["SPEAKER_ID","FLAC_FILE","GENDER","CODEC","CODEC_Q",
                "CODEC_SEED","ATTACK_TAG","ATTACK_LABEL","KEY","TMP"])
     with open(TARGET_FILE) as f:
-        targets = [Path(l.strip()).stem for l in f if l.strip()]
+        fnames = [Path(l.strip()).stem for l in f if l.strip()]
+    out = {}
+    for fname in fnames:
+        rows = df[df["FLAC_FILE"] == fname]
+        if rows.empty:
+            continue
+        row = rows.iloc[0]
+        out[fname] = {"true_label": row.KEY, "attack": row.ATTACK_LABEL}
+    return out
+
+
+def print_metrics_block(label: str, metrics: dict, n_total: int, n_errors: int):
+    print(f"  {label}")
+    print(f"  {'─'*40}")
+    print(f"  EER              : {metrics['eer']:.3f}")
+    print(f"  Balanced Acc     : {metrics['bal_acc']:.3f}")
+    print(f"  SMR (spoof miss) : {metrics['smr']:.3f}")
+    print(f"  FAR (false alarm): {metrics['far']:.3f}")
+    print(f"  TP={metrics['tp']}  FN={metrics['fn']}  "
+          f"FP={metrics['fp']}  TN={metrics['tn']}")
+    if n_errors:
+        print(f"  Parse errors     : {n_errors} / {n_total}")
+
+
+def run(adapter_dir: str, audio_dir: str, dry_run: bool,
+        test_manifest: str, out_dir: str):
+
+    out_path = Path(out_dir)
+    out_path.mkdir(parents=True, exist_ok=True)
+    out_file = out_path / "results.json"
+
+    # --- load test manifest ---
+    if test_manifest:
+        target_meta = load_manifest(test_manifest)
+        print(f"[data] Manifest: {test_manifest} — {len(target_meta)} files")
+    else:
+        target_meta = load_default_targets()
+        print(f"[data] Default test set: {len(target_meta)} files")
+
+    targets = list(target_meta.keys())
     if dry_run:
         targets = targets[:5]
         print(f"[dry-run] Evaluating on first {len(targets)} files only.\n")
 
-    # --- load CTC cache (training set cache; test files likely absent) ---
+    # --- load CTC cache ---
     ctc_cache: Dict[str, str] = {}
     if CTC_CACHE_PATH.exists():
         raw_cache = json.load(open(CTC_CACHE_PATH))
@@ -242,13 +293,11 @@ def run(adapter_dir: str, audio_dir: str, dry_run: bool):
         audio_path = Path(audio_dir)
 
         for i, fname in enumerate(remaining):
-            rows = df[df["FLAC_FILE"] == fname]
-            if rows.empty:
-                print(f"  [{i+1}/{len(remaining)}] {fname} — NOT IN TSV, skipping")
+            meta = target_meta.get(fname)
+            if meta is None:
+                print(f"  [{i+1}/{len(remaining)}] {fname} — not in manifest, skipping")
                 continue
-            row = rows.iloc[0]
 
-            # get CTC stream
             if fname in ctc_cache:
                 stream   = ctc_cache[fname]
                 src_flag = "cached"
@@ -260,8 +309,8 @@ def run(adapter_dir: str, audio_dir: str, dry_run: bool):
                 stream   = extract_ctc_live(flac_path)
                 src_flag = "live"
 
-            print(f"  [{i+1}/{len(remaining)}] {fname} | {row.KEY} [{src_flag}]",
-                  end=" ... ", flush=True)
+            print(f"  [{i+1}/{len(remaining)}] {fname} | {meta['true_label']} "
+                  f"[{meta['attack']}] [{src_flag}]", end=" ... ", flush=True)
 
             try:
                 pred, conf, raw_output = predict(model, tokenizer, stream)
@@ -271,61 +320,79 @@ def run(adapter_dir: str, audio_dir: str, dry_run: bool):
                 print(f"-> ERROR: {e}")
 
             results[fname] = {
-                "true_label":  row.KEY,
-                "attack":      row.ATTACK_LABEL,
-                "prediction":  pred,
-                "confidence":  conf,
-                "raw_output":  raw_output,
-                "ctc_source":  src_flag,
-                "ctc_stream":  stream,
+                "true_label": meta["true_label"],
+                "attack":     meta["attack"],
+                "prediction": pred,
+                "confidence": conf,
+                "raw_output": raw_output,
+                "ctc_source": src_flag,
+                "ctc_stream": stream,
             }
             json.dump(results, open(out_file, "w"), indent=2)
 
-    # --- metrics ---
-    valid = {k: v for k, v in results.items()
-             if v["prediction"] in ("bonafide", "spoof")}
+    # --- overall metrics ---
+    valid    = {k: v for k, v in results.items()
+                if v["prediction"] in ("bonafide", "spoof")}
     n_errors = len(results) - len(valid)
+    overall  = compute_metrics(valid)
 
-    metrics = compute_metrics(valid)
+    # --- per-attack metrics ---
+    attacks = sorted({v["attack"] for v in valid.values()})
+    per_attack = {}
+    for atk in attacks:
+        subset = {k: v for k, v in valid.items() if v["attack"] == atk}
+        per_attack[atk] = compute_metrics(subset)
 
     summary = {
-        "experiment":   "E_FT",
-        "adapter_dir":  adapter_dir,
-        "base_model":   BASE_MODEL_ID,
-        "n_total":      len(targets),
-        "n_evaluated":  len(results),
-        "n_errors":     n_errors,
-        "metrics":      metrics,
+        "experiment":  "E_FT",
+        "adapter_dir": adapter_dir,
+        "base_model":  BASE_MODEL_ID,
+        "manifest":    test_manifest or str(TARGET_FILE),
+        "n_total":     len(targets),
+        "n_evaluated": len(results),
+        "n_errors":    n_errors,
+        "overall":     overall,
+        "per_attack":  per_attack,
     }
-    json.dump(summary, open(OUT_DIR / "summary.json", "w"), indent=2)
+    json.dump(summary, open(out_path / "summary.json", "w"), indent=2)
 
     # --- print ---
-    print(f"\n{'='*44}")
+    print(f"\n{'='*46}")
     print(f"  E_FT — Fine-tuned Llama-3.1-8B (CTC)")
-    print(f"{'='*44}")
-    print(f"  Files evaluated : {len(results)} / {len(targets)}")
-    print(f"  Parse errors    : {n_errors}")
-    print(f"  {'─'*40}")
-    print(f"  EER             : {metrics['eer']:.3f}")
-    print(f"  Balanced Acc    : {metrics['bal_acc']:.3f}")
-    print(f"  SMR (spoof miss): {metrics['smr']:.3f}")
-    print(f"  FAR (false alarm): {metrics['far']:.3f}")
-    print(f"  {'─'*40}")
-    print(f"  TP={metrics['tp']}  FN={metrics['fn']}  FP={metrics['fp']}  TN={metrics['tn']}")
-    print(f"{'='*44}")
+    print(f"  Files: {len(results)} / {len(targets)}")
+    print(f"{'='*46}")
+    print_metrics_block("OVERALL", overall, len(results), n_errors)
+
+    if per_attack:
+        print(f"\n  {'─'*40}")
+        print(f"  {'Attack':<10} {'EER':>6} {'BalAcc':>8} {'SMR':>6} {'FAR':>6}")
+        print(f"  {'─'*40}")
+        for atk, m in per_attack.items():
+            print(f"  {atk:<10} {m['eer']:>6.3f} {m['bal_acc']:>8.3f} "
+                  f"{m['smr']:>6.3f} {m['far']:>6.3f}")
+        print(f"  {'─'*40}")
+
+    print(f"{'='*46}")
     print(f"  Results → {out_file}")
-    print(f"  Summary → {OUT_DIR / 'summary.json'}")
+    print(f"  Summary → {out_path / 'summary.json'}")
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
-    parser.add_argument("--adapter-dir", default=DEFAULT_ADAPTER,
-                        help=f"Path to LoRA adapter directory (default: {DEFAULT_ADAPTER})")
-    parser.add_argument("--audio-dir",   default=DEFAULT_AUDIO,
-                        help=f"Directory containing .flac files for live CTC extraction "
-                             f"(default: {DEFAULT_AUDIO})")
+    parser.add_argument("--adapter-dir",   default=DEFAULT_ADAPTER,
+                        help=f"LoRA adapter directory (default: {DEFAULT_ADAPTER})")
+    parser.add_argument("--audio-dir",     default=DEFAULT_AUDIO,
+                        help=f"Directory containing .flac files (default: {DEFAULT_AUDIO})")
+    parser.add_argument("--test-manifest", default=None,
+                        help="JSON manifest: [{filename, label, attack}, ...]. "
+                             "If omitted, uses target_files_100.txt + TSV.")
+    parser.add_argument("--output-dir",    default=str(OUT_DIR),
+                        help=f"Directory for results.json and summary.json "
+                             f"(default: {OUT_DIR})")
     parser.add_argument("--dry-run", action="store_true",
-                        help="Run on first 5 test files only")
+                        help="Run on first 5 files only")
     args = parser.parse_args()
 
-    run(adapter_dir=args.adapter_dir, audio_dir=args.audio_dir, dry_run=args.dry_run)
+    run(adapter_dir=args.adapter_dir, audio_dir=args.audio_dir,
+        dry_run=args.dry_run, test_manifest=args.test_manifest,
+        out_dir=args.output_dir)
