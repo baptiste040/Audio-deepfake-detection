@@ -1,0 +1,1402 @@
+[
+  {
+    "filename": "D_0001500913",
+    "label": "spoof",
+    "attack": "A09"
+  },
+  {
+    "filename": "D_0001635586",
+    "label": "spoof",
+    "attack": "A09"
+  },
+  {
+    "filename": "D_0001635859",
+    "label": "spoof",
+    "attack": "A09"
+  },
+  {
+    "filename": "D_0001175896",
+    "label": "spoof",
+    "attack": "A09"
+  },
+  {
+    "filename": "D_0000392974",
+    "label": "spoof",
+    "attack": "A09"
+  },
+  {
+    "filename": "D_0000553603",
+    "label": "spoof",
+    "attack": "A09"
+  },
+  {
+    "filename": "D_0000689221",
+    "label": "spoof",
+    "attack": "A09"
+  },
+  {
+    "filename": "D_0001011046",
+    "label": "spoof",
+    "attack": "A09"
+  },
+  {
+    "filename": "D_0000860098",
+    "label": "spoof",
+    "attack": "A09"
+  },
+  {
+    "filename": "D_0001325437",
+    "label": "spoof",
+    "attack": "A09"
+  },
+  {
+    "filename": "D_0002345890",
+    "label": "spoof",
+    "attack": "A09"
+  },
+  {
+    "filename": "D_0000737689",
+    "label": "spoof",
+    "attack": "A09"
+  },
+  {
+    "filename": "D_0002173921",
+    "label": "spoof",
+    "attack": "A09"
+  },
+  {
+    "filename": "D_0001426951",
+    "label": "spoof",
+    "attack": "A09"
+  },
+  {
+    "filename": "D_0000780634",
+    "label": "spoof",
+    "attack": "A09"
+  },
+  {
+    "filename": "D_0002179066",
+    "label": "spoof",
+    "attack": "A09"
+  },
+  {
+    "filename": "D_0001698670",
+    "label": "spoof",
+    "attack": "A09"
+  },
+  {
+    "filename": "D_0001560070",
+    "label": "spoof",
+    "attack": "A09"
+  },
+  {
+    "filename": "D_0001767382",
+    "label": "spoof",
+    "attack": "A09"
+  },
+  {
+    "filename": "D_0002669647",
+    "label": "spoof",
+    "attack": "A09"
+  },
+  {
+    "filename": "D_0001928011",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0002073184",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0002368906",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0000732250",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0002035489",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0001999558",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0001161049",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0000108088",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0001664461",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0000722947",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0002640184",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0000958672",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0002608558",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0002648710",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0000512590",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0001920073",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0000160000",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0000172600",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0001967764",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0002959741",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0001514164",
+    "label": "spoof",
+    "attack": "A10"
+  },
+  {
+    "filename": "D_0001650013",
+    "label": "spoof",
+    "attack": "A10"
+  },
+  {
+    "filename": "D_0001651147",
+    "label": "spoof",
+    "attack": "A10"
+  },
+  {
+    "filename": "D_0001179802",
+    "label": "spoof",
+    "attack": "A10"
+  },
+  {
+    "filename": "D_0000408577",
+    "label": "spoof",
+    "attack": "A10"
+  },
+  {
+    "filename": "D_0000571495",
+    "label": "spoof",
+    "attack": "A10"
+  },
+  {
+    "filename": "D_0000709276",
+    "label": "spoof",
+    "attack": "A10"
+  },
+  {
+    "filename": "D_0001015624",
+    "label": "spoof",
+    "attack": "A10"
+  },
+  {
+    "filename": "D_0000871879",
+    "label": "spoof",
+    "attack": "A10"
+  },
+  {
+    "filename": "D_0001326067",
+    "label": "spoof",
+    "attack": "A10"
+  },
+  {
+    "filename": "D_0002327242",
+    "label": "spoof",
+    "attack": "A10"
+  },
+  {
+    "filename": "D_0000761986",
+    "label": "spoof",
+    "attack": "A10"
+  },
+  {
+    "filename": "D_0002180137",
+    "label": "spoof",
+    "attack": "A10"
+  },
+  {
+    "filename": "D_0001434427",
+    "label": "spoof",
+    "attack": "A10"
+  },
+  {
+    "filename": "D_0000801970",
+    "label": "spoof",
+    "attack": "A10"
+  },
+  {
+    "filename": "D_0002187088",
+    "label": "spoof",
+    "attack": "A10"
+  },
+  {
+    "filename": "D_0001713307",
+    "label": "spoof",
+    "attack": "A10"
+  },
+  {
+    "filename": "D_0001570885",
+    "label": "spoof",
+    "attack": "A10"
+  },
+  {
+    "filename": "D_0001780192",
+    "label": "spoof",
+    "attack": "A10"
+  },
+  {
+    "filename": "D_0002661772",
+    "label": "spoof",
+    "attack": "A10"
+  },
+  {
+    "filename": "D_0002523550",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0000048847",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0000026167",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0002150065",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0000732628",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0000945295",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0000768202",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0002435308",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0000815725",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0001800394",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0002850814",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0002300404",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0000582226",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0001595182",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0002930803",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0000029884",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0002538145",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0001472710",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0000041098",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0002609125",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0001485772",
+    "label": "spoof",
+    "attack": "A11"
+  },
+  {
+    "filename": "D_0001628824",
+    "label": "spoof",
+    "attack": "A11"
+  },
+  {
+    "filename": "D_0001628950",
+    "label": "spoof",
+    "attack": "A11"
+  },
+  {
+    "filename": "D_0001163779",
+    "label": "spoof",
+    "attack": "A11"
+  },
+  {
+    "filename": "D_0000408472",
+    "label": "spoof",
+    "attack": "A11"
+  },
+  {
+    "filename": "D_0000568429",
+    "label": "spoof",
+    "attack": "A11"
+  },
+  {
+    "filename": "D_0000699280",
+    "label": "spoof",
+    "attack": "A11"
+  },
+  {
+    "filename": "D_0001007728",
+    "label": "spoof",
+    "attack": "A11"
+  },
+  {
+    "filename": "D_0000855415",
+    "label": "spoof",
+    "attack": "A11"
+  },
+  {
+    "filename": "D_0001307734",
+    "label": "spoof",
+    "attack": "A11"
+  },
+  {
+    "filename": "D_0002317582",
+    "label": "spoof",
+    "attack": "A11"
+  },
+  {
+    "filename": "D_0000749344",
+    "label": "spoof",
+    "attack": "A11"
+  },
+  {
+    "filename": "D_0002160460",
+    "label": "spoof",
+    "attack": "A11"
+  },
+  {
+    "filename": "D_0001406098",
+    "label": "spoof",
+    "attack": "A11"
+  },
+  {
+    "filename": "D_0000782314",
+    "label": "spoof",
+    "attack": "A11"
+  },
+  {
+    "filename": "D_0002166130",
+    "label": "spoof",
+    "attack": "A11"
+  },
+  {
+    "filename": "D_0001682311",
+    "label": "spoof",
+    "attack": "A11"
+  },
+  {
+    "filename": "D_0001543480",
+    "label": "spoof",
+    "attack": "A11"
+  },
+  {
+    "filename": "D_0001748566",
+    "label": "spoof",
+    "attack": "A11"
+  },
+  {
+    "filename": "D_0002646988",
+    "label": "spoof",
+    "attack": "A11"
+  },
+  {
+    "filename": "D_0001783195",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0000074614",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0002650705",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0001363468",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0000466180",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0002236291",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0000778408",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0001050715",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0001885759",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0000084106",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0000585544",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0002115982",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0002178856",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0002858479",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0002558557",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0001501774",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0001600810",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0000279532",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0001622167",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0001931413",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0001514941",
+    "label": "spoof",
+    "attack": "A13"
+  },
+  {
+    "filename": "D_0001655872",
+    "label": "spoof",
+    "attack": "A13"
+  },
+  {
+    "filename": "D_0001656565",
+    "label": "spoof",
+    "attack": "A13"
+  },
+  {
+    "filename": "D_0001200361",
+    "label": "spoof",
+    "attack": "A13"
+  },
+  {
+    "filename": "D_0000416305",
+    "label": "spoof",
+    "attack": "A13"
+  },
+  {
+    "filename": "D_0000576388",
+    "label": "spoof",
+    "attack": "A13"
+  },
+  {
+    "filename": "D_0000714148",
+    "label": "spoof",
+    "attack": "A13"
+  },
+  {
+    "filename": "D_0001030324",
+    "label": "spoof",
+    "attack": "A13"
+  },
+  {
+    "filename": "D_0000874336",
+    "label": "spoof",
+    "attack": "A13"
+  },
+  {
+    "filename": "D_0001341145",
+    "label": "spoof",
+    "attack": "A13"
+  },
+  {
+    "filename": "D_0002348935",
+    "label": "spoof",
+    "attack": "A13"
+  },
+  {
+    "filename": "D_0000761566",
+    "label": "spoof",
+    "attack": "A13"
+  },
+  {
+    "filename": "D_0002189209",
+    "label": "spoof",
+    "attack": "A13"
+  },
+  {
+    "filename": "D_0001441714",
+    "label": "spoof",
+    "attack": "A13"
+  },
+  {
+    "filename": "D_0000799093",
+    "label": "spoof",
+    "attack": "A13"
+  },
+  {
+    "filename": "D_0002194312",
+    "label": "spoof",
+    "attack": "A13"
+  },
+  {
+    "filename": "D_0001718389",
+    "label": "spoof",
+    "attack": "A13"
+  },
+  {
+    "filename": "D_0001573888",
+    "label": "spoof",
+    "attack": "A13"
+  },
+  {
+    "filename": "D_0001795732",
+    "label": "spoof",
+    "attack": "A13"
+  },
+  {
+    "filename": "D_0002664481",
+    "label": "spoof",
+    "attack": "A13"
+  },
+  {
+    "filename": "D_0002128918",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0000921775",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0000598165",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0001567063",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0000225100",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0000597094",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0000789937",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0000662194",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0002933113",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0001492051",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0001254499",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0001646842",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0000797602",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0002383354",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0000042757",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0000346039",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0000572020",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0001324513",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0001182763",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0002331253",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0001487830",
+    "label": "spoof",
+    "attack": "A14"
+  },
+  {
+    "filename": "D_0001616119",
+    "label": "spoof",
+    "attack": "A14"
+  },
+  {
+    "filename": "D_0001616434",
+    "label": "spoof",
+    "attack": "A14"
+  },
+  {
+    "filename": "D_0001165522",
+    "label": "spoof",
+    "attack": "A14"
+  },
+  {
+    "filename": "D_0000414352",
+    "label": "spoof",
+    "attack": "A14"
+  },
+  {
+    "filename": "D_0000565468",
+    "label": "spoof",
+    "attack": "A14"
+  },
+  {
+    "filename": "D_0000694849",
+    "label": "spoof",
+    "attack": "A14"
+  },
+  {
+    "filename": "D_0001001974",
+    "label": "spoof",
+    "attack": "A14"
+  },
+  {
+    "filename": "D_0000853000",
+    "label": "spoof",
+    "attack": "A14"
+  },
+  {
+    "filename": "D_0001313593",
+    "label": "spoof",
+    "attack": "A14"
+  },
+  {
+    "filename": "D_0002334319",
+    "label": "spoof",
+    "attack": "A14"
+  },
+  {
+    "filename": "D_0000749092",
+    "label": "spoof",
+    "attack": "A14"
+  },
+  {
+    "filename": "D_0002170351",
+    "label": "spoof",
+    "attack": "A14"
+  },
+  {
+    "filename": "D_0001418110",
+    "label": "spoof",
+    "attack": "A14"
+  },
+  {
+    "filename": "D_0000781222",
+    "label": "spoof",
+    "attack": "A14"
+  },
+  {
+    "filename": "D_0002176273",
+    "label": "spoof",
+    "attack": "A14"
+  },
+  {
+    "filename": "D_0001685902",
+    "label": "spoof",
+    "attack": "A14"
+  },
+  {
+    "filename": "D_0001552237",
+    "label": "spoof",
+    "attack": "A14"
+  },
+  {
+    "filename": "D_0001755286",
+    "label": "spoof",
+    "attack": "A14"
+  },
+  {
+    "filename": "D_0002654905",
+    "label": "spoof",
+    "attack": "A14"
+  },
+  {
+    "filename": "D_0001257187",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0000757471",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0000952771",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0002560762",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0000265672",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0001012747",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0001882735",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0000175267",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0001055566",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0002929438",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0000574162",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0002918266",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0000473803",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0002493730",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0002638336",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0000010081",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0002458240",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0001328524",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0000601630",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0002394946",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0001521514",
+    "label": "spoof",
+    "attack": "A15"
+  },
+  {
+    "filename": "D_0001655473",
+    "label": "spoof",
+    "attack": "A15"
+  },
+  {
+    "filename": "D_0001655620",
+    "label": "spoof",
+    "attack": "A15"
+  },
+  {
+    "filename": "D_0001206031",
+    "label": "spoof",
+    "attack": "A15"
+  },
+  {
+    "filename": "D_0000424663",
+    "label": "spoof",
+    "attack": "A15"
+  },
+  {
+    "filename": "D_0000594679",
+    "label": "spoof",
+    "attack": "A15"
+  },
+  {
+    "filename": "D_0000725824",
+    "label": "spoof",
+    "attack": "A15"
+  },
+  {
+    "filename": "D_0001027195",
+    "label": "spoof",
+    "attack": "A15"
+  },
+  {
+    "filename": "D_0000880426",
+    "label": "spoof",
+    "attack": "A15"
+  },
+  {
+    "filename": "D_0001340956",
+    "label": "spoof",
+    "attack": "A15"
+  },
+  {
+    "filename": "D_0002354521",
+    "label": "spoof",
+    "attack": "A15"
+  },
+  {
+    "filename": "D_0000779269",
+    "label": "spoof",
+    "attack": "A15"
+  },
+  {
+    "filename": "D_0002187844",
+    "label": "spoof",
+    "attack": "A15"
+  },
+  {
+    "filename": "D_0001449820",
+    "label": "spoof",
+    "attack": "A15"
+  },
+  {
+    "filename": "D_0000811168",
+    "label": "spoof",
+    "attack": "A15"
+  },
+  {
+    "filename": "D_0002193199",
+    "label": "spoof",
+    "attack": "A15"
+  },
+  {
+    "filename": "D_0001719082",
+    "label": "spoof",
+    "attack": "A15"
+  },
+  {
+    "filename": "D_0001581217",
+    "label": "spoof",
+    "attack": "A15"
+  },
+  {
+    "filename": "D_0001790440",
+    "label": "spoof",
+    "attack": "A15"
+  },
+  {
+    "filename": "D_0002675758",
+    "label": "spoof",
+    "attack": "A15"
+  },
+  {
+    "filename": "D_0002722189",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0002757763",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0000906466",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0001119763",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0002644720",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0001520821",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0000798568",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0000103846",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0000883240",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0002695183",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0000661459",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0001177156",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0002097733",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0002045296",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0001130662",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0000994939",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0001402885",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0000298054",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0002442217",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0000985174",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0001465465",
+    "label": "spoof",
+    "attack": "A16"
+  },
+  {
+    "filename": "D_0001593019",
+    "label": "spoof",
+    "attack": "A16"
+  },
+  {
+    "filename": "D_0001593124",
+    "label": "spoof",
+    "attack": "A16"
+  },
+  {
+    "filename": "D_0001149688",
+    "label": "spoof",
+    "attack": "A16"
+  },
+  {
+    "filename": "D_0000403432",
+    "label": "spoof",
+    "attack": "A16"
+  },
+  {
+    "filename": "D_0000560155",
+    "label": "spoof",
+    "attack": "A16"
+  },
+  {
+    "filename": "D_0000682795",
+    "label": "spoof",
+    "attack": "A16"
+  },
+  {
+    "filename": "D_0000991642",
+    "label": "spoof",
+    "attack": "A16"
+  },
+  {
+    "filename": "D_0000842857",
+    "label": "spoof",
+    "attack": "A16"
+  },
+  {
+    "filename": "D_0001286965",
+    "label": "spoof",
+    "attack": "A16"
+  },
+  {
+    "filename": "D_0002309812",
+    "label": "spoof",
+    "attack": "A16"
+  },
+  {
+    "filename": "D_0000736513",
+    "label": "spoof",
+    "attack": "A16"
+  },
+  {
+    "filename": "D_0002143114",
+    "label": "spoof",
+    "attack": "A16"
+  },
+  {
+    "filename": "D_0001393876",
+    "label": "spoof",
+    "attack": "A16"
+  },
+  {
+    "filename": "D_0000771793",
+    "label": "spoof",
+    "attack": "A16"
+  },
+  {
+    "filename": "D_0002148133",
+    "label": "spoof",
+    "attack": "A16"
+  },
+  {
+    "filename": "D_0001660807",
+    "label": "spoof",
+    "attack": "A16"
+  },
+  {
+    "filename": "D_0001521283",
+    "label": "spoof",
+    "attack": "A16"
+  },
+  {
+    "filename": "D_0001733530",
+    "label": "spoof",
+    "attack": "A16"
+  },
+  {
+    "filename": "D_0002652091",
+    "label": "spoof",
+    "attack": "A16"
+  },
+  {
+    "filename": "D_0000353515",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0002268568",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0001773745",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0000975451",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0001404271",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0002281231",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0000831937",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0002723008",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0002657362",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0001390117",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0000616120",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0001809550",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0001112980",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0002068039",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0001102711",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0000028603",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0000946765",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0002440516",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0001415716",
+    "label": "bonafide",
+    "attack": "bonafide"
+  },
+  {
+    "filename": "D_0002855119",
+    "label": "bonafide",
+    "attack": "bonafide"
+  }
+]
