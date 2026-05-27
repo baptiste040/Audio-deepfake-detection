@@ -23,6 +23,7 @@ Usage:
 """
 
 import argparse
+import os
 import json
 import random
 import sys
@@ -54,8 +55,8 @@ MODEL_ID      = "meta-llama/Llama-3.1-8B-Instruct"
 SEED          = 42
 MAX_SEQ_LEN   = 512
 NUM_EPOCHS    = 5
-BATCH_SIZE    = 4       # per-device; effective batch = BATCH_SIZE * GRAD_ACCUM
-GRAD_ACCUM    = 4
+BATCH_SIZE    = 1       # per-device; effective batch = BATCH_SIZE * GRAD_ACCUM
+GRAD_ACCUM    = 16
 LEARNING_RATE = 2e-4
 LORA_R        = 16
 LORA_ALPHA    = 32
@@ -157,6 +158,7 @@ def make_lora_config() -> LoraConfig:
 
 def train(dry_run: bool = False, num_epochs: int = NUM_EPOCHS,
           lr: float = LEARNING_RATE):
+    os.environ["PYTORCH_CUDA_ALLOC_CONF"] = "expandable_segments:True"
     random.seed(SEED)
     np.random.seed(SEED)
     torch.manual_seed(SEED)
