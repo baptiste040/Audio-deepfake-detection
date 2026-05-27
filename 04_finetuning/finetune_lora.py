@@ -131,7 +131,7 @@ def load_model_and_tokenizer(model_id: str):
         quantization_config=bnb_config,
         device_map="auto",
         torch_dtype=torch.bfloat16,
-        attn_implementation="flash_attention_2",
+        attn_implementation="eager",
     )
     model.config.use_cache      = False
     model.config.pretraining_tp = 1
