@@ -36,6 +36,7 @@ import json
 import random
 import sys
 from pathlib import Path
+from typing import Dict, List, Optional, Set
 
 import pandas as pd
 
@@ -72,7 +73,7 @@ def read_tsv(path: Path) -> pd.DataFrame:
 
 
 def sample_codec_balanced(df: pd.DataFrame, attack: str, n: int, seed: int,
-                           exclude: set | None = None) -> pd.DataFrame:
+                           exclude: Optional[Set[str]] = None) -> pd.DataFrame:
     """
     Sample n rows for `attack`, balanced across CODECS.
     Rows whose FLAC_FILE is in `exclude` are removed from the pool first.
@@ -84,7 +85,7 @@ def sample_codec_balanced(df: pd.DataFrame, attack: str, n: int, seed: int,
         pool = pool[~pool["FLAC_FILE"].isin(exclude)]
 
     per_codec = n // len(CODECS)   # base quota per codec
-    frames: list[pd.DataFrame] = []
+    frames: List[pd.DataFrame] = []
     remainder = n
 
     # --- first pass: take up to per_codec from each codec ---
@@ -131,9 +132,9 @@ def main(seed: int) -> None:
     df_dev   = read_tsv(DEV_TSV)
 
     # ── TRAIN MANIFEST ────────────────────────────────────────────────────────
-    train_records: list[dict] = []
-    train_stems_by_attack: dict[str, set] = {}
-    train_counts: dict[str, int] = {}
+    train_records: List[Dict] = []
+    train_stems_by_attack: Dict[str, Set[str]] = {}
+    train_counts: Dict[str, int] = {}
 
     for attack in TRAIN_ATTACKS:
         sampled = sample_codec_balanced(df_train, attack, N_PER_ATTACK, seed)
@@ -153,9 +154,9 @@ def main(seed: int) -> None:
     random.shuffle(train_records)
 
     # ── TEST MANIFEST ─────────────────────────────────────────────────────────
-    test_records: list[dict] = []
-    test_stems_by_attack: dict[str, set] = {}
-    test_counts: dict[str, int] = {}
+    test_records: List[Dict] = []
+    test_stems_by_attack: Dict[str, Set[str]] = {}
+    test_counts: Dict[str, int] = {}
 
     # A09–A16 from dev (simple random sample — no codec constraint for test)
     for attack in TEST_ATTACKS:
@@ -193,14 +194,14 @@ def main(seed: int) -> None:
 
     # ── AUDIO TARGET LISTS ────────────────────────────────────────────────────
     # Train partition: A01–A08 training spoof + train bonafide + A01 test spoof
-    train_audio: set[str] = set()
+    train_audio: Set[str] = set()
     for attack in TRAIN_ATTACKS:
         train_audio |= train_stems_by_attack[attack]
     train_audio |= bonafide_train_stems
     train_audio |= a01_test_stems   # held-out A01 test spoof come from train files
 
     # Dev partition: A09–A16 test spoof + dev bonafide
-    dev_audio: set[str] = set()
+    dev_audio: Set[str] = set()
     for attack in TEST_ATTACKS:
         dev_audio |= test_stems_by_attack[attack]
     dev_audio |= bonafide_dev_stems
