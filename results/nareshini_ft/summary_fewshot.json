@@ -1,0 +1,41 @@
+{
+  "experiment": "E_FT",
+  "adapter_dir": "/tmp/lora_adapter",
+  "base_model": "/tmp/hf_cache/hub/models--meta-llama--Llama-3.1-8B-Instruct/snapshots/0e9e39f249a16976918f6564b8830bc894c89659",
+  "manifest": "/homes/tamilara/phoneme-deepfake-detection/02_dataset_preparation/data/target_files_100.txt",
+  "n_total": 100,
+  "n_evaluated": 100,
+  "n_errors": 0,
+  "overall": {
+    "eer": 0.05,
+    "bal_acc": 0.95,
+    "smr": 0.0,
+    "far": 0.1,
+    "tp": 50,
+    "fp": 5,
+    "tn": 45,
+    "fn": 0
+  },
+  "per_attack": {
+    "A12": {
+      "eer": 0.0,
+      "bal_acc": 1.0,
+      "smr": 0.0,
+      "far": 0.0,
+      "tp": 50,
+      "fp": 0,
+      "tn": 0,
+      "fn": 0
+    },
+    "bonafide": {
+      "eer": 0.05,
+      "bal_acc": 0.95,
+      "smr": 0.0,
+      "far": 0.1,
+      "tp": 0,
+      "fp": 5,
+      "tn": 45,
+      "fn": 0
+    }
+  }
+}
