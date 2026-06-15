@@ -55,7 +55,7 @@ OUTPUT_DIR     = REPO_ROOT / "results/finetuned"
 # ---------------------------------------------------------------------------
 MODEL_ID      = "meta-llama/Llama-3.1-8B-Instruct"
 SEED          = 42
-MAX_SEQ_LEN   = 512
+MAX_SEQ_LEN   = 1024  # CTC streams up to ~800 chars + system prompt + label overhead
 NUM_EPOCHS    = 5
 BATCH_SIZE    = 1       # per-device; effective batch = BATCH_SIZE * GRAD_ACCUM
 GRAD_ACCUM    = 16
