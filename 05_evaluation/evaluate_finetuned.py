@@ -252,7 +252,7 @@ def print_metrics_block(label: str, metrics: dict, n_total: int, n_errors: int):
 
 
 def run(adapter_dir: str, audio_dir: str, dry_run: bool,
-        test_manifest: str, out_dir: str):
+        test_manifest: str, out_dir: str, ctc_cache: str):
 
     out_path = Path(out_dir)
     out_path.mkdir(parents=True, exist_ok=True)
@@ -272,11 +272,12 @@ def run(adapter_dir: str, audio_dir: str, dry_run: bool,
         print(f"[dry-run] Evaluating on first {len(targets)} files only.\n")
 
     # --- load CTC cache ---
-    ctc_cache: Dict[str, str] = {}
-    if CTC_CACHE_PATH.exists():
-        raw_cache = json.load(open(CTC_CACHE_PATH))
-        ctc_cache = {k: v["ctc_stream"] for k, v in raw_cache.items()}
-        print(f"[ctc] Loaded {len(ctc_cache)} cached CTC streams.")
+    ctc_cache_path = Path(ctc_cache)
+    ctc_streams: Dict[str, str] = {}
+    if ctc_cache_path.exists():
+        raw_cache = json.load(open(ctc_cache_path))
+        ctc_streams = {k: v["ctc_stream"] for k, v in raw_cache.items()}
+        print(f"[ctc] Loaded {len(ctc_streams)} cached CTC streams from {ctc_cache_path}")
 
     # --- resume ---
     if out_file.exists():
@@ -298,8 +299,8 @@ def run(adapter_dir: str, audio_dir: str, dry_run: bool,
                 print(f"  [{i+1}/{len(remaining)}] {fname} — not in manifest, skipping")
                 continue
 
-            if fname in ctc_cache:
-                stream   = ctc_cache[fname]
+            if fname in ctc_streams:
+                stream   = ctc_streams[fname]
                 src_flag = "cached"
             else:
                 flac_path = audio_path / f"{fname}.flac"
@@ -389,10 +390,13 @@ if __name__ == "__main__":
     parser.add_argument("--output-dir",    default=str(OUT_DIR),
                         help=f"Directory for results.json and summary.json "
                              f"(default: {OUT_DIR})")
+    parser.add_argument("--ctc-cache",      default=str(CTC_CACHE_PATH),
+                        help=f"Path to precomputed CTC sequences JSON "
+                             f"(default: {CTC_CACHE_PATH})")
     parser.add_argument("--dry-run", action="store_true",
                         help="Run on first 5 files only")
     args = parser.parse_args()
 
     run(adapter_dir=args.adapter_dir, audio_dir=args.audio_dir,
         dry_run=args.dry_run, test_manifest=args.test_manifest,
-        out_dir=args.output_dir)
+        out_dir=args.output_dir, ctc_cache=args.ctc_cache)
