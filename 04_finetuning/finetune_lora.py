@@ -17,9 +17,11 @@ Output: results/finetuned/lora_adapter/   (LoRA weights + tokenizer)
 Environment: EURECOM JupyterHub, GH200 MIG 2g.36gb (36 GB VRAM).
 
 Usage:
-    python 04_finetuning/finetune_lora.py
-    python 04_finetuning/finetune_lora.py --dry-run   # check shapes, no training
-    python 04_finetuning/finetune_lora.py --epochs 3 --lr 1e-4
+    python 04_finetuning/finetune_lora.py \
+        --input results/phonemes/ctc_sequences_finetune.json \
+        --output-dir results/finetuned
+    python 04_finetuning/finetune_lora.py --input ... --output-dir ... --dry-run
+    python 04_finetuning/finetune_lora.py --input ... --output-dir ... --epochs 3 --lr 1e-4
 """
 
 import argparse
@@ -156,14 +158,15 @@ def make_lora_config() -> LoraConfig:
 # 3. TRAINING
 # ===========================================================================
 
-def train(dry_run: bool = False, num_epochs: int = NUM_EPOCHS,
+def train(sequences_path: Path, output_dir: Path,
+          dry_run: bool = False, num_epochs: int = NUM_EPOCHS,
           lr: float = LEARNING_RATE):
     os.environ["PYTORCH_CUDA_ALLOC_CONF"] = "expandable_segments:True"
     random.seed(SEED)
     np.random.seed(SEED)
     torch.manual_seed(SEED)
 
-    data = load_sequences(SEQUENCES_PATH)
+    data = load_sequences(sequences_path)
     model, tokenizer = load_model_and_tokenizer(MODEL_ID)
 
     lora_cfg = make_lora_config()
@@ -179,10 +182,10 @@ def train(dry_run: bool = False, num_epochs: int = NUM_EPOCHS,
         print("...\n[dry-run] Exiting without training.")
         return
 
-    OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
+    output_dir.mkdir(parents=True, exist_ok=True)
 
     training_args = TrainingArguments(
-        output_dir=str(OUTPUT_DIR),
+        output_dir=str(output_dir),
         num_train_epochs=num_epochs,
         per_device_train_batch_size=BATCH_SIZE,
         gradient_accumulation_steps=GRAD_ACCUM,
@@ -217,14 +220,14 @@ def train(dry_run: bool = False, num_epochs: int = NUM_EPOCHS,
     print("[train] Starting fine-tuning...")
     trainer.train()
 
-    adapter_path = OUTPUT_DIR / "lora_adapter"
+    adapter_path = output_dir / "lora_adapter"
     model.save_pretrained(str(adapter_path))
     tokenizer.save_pretrained(str(adapter_path))
     print(f"[train] LoRA adapters saved → {adapter_path}")
 
     meta = {
         "model_id":    MODEL_ID,
-        "input_file":  str(SEQUENCES_PATH),
+        "input_file":  str(sequences_path),
         "lora_r":      LORA_R,
         "lora_alpha":  LORA_ALPHA,
         "lora_dropout": LORA_DROPOUT,
@@ -236,7 +239,7 @@ def train(dry_run: bool = False, num_epochs: int = NUM_EPOCHS,
         "seed":        SEED,
         "train_size":  len(data),
     }
-    with open(OUTPUT_DIR / "training_meta.json", "w") as f:
+    with open(output_dir / "training_meta.json", "w") as f:
         json.dump(meta, f, indent=2)
     print("[train] Done.")
 
@@ -247,10 +250,20 @@ def train(dry_run: bool = False, num_epochs: int = NUM_EPOCHS,
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
+    parser.add_argument("--input", required=True, type=Path,
+                        help="Path to CTC sequences JSON (output of extract_ctc_finetune.py)")
+    parser.add_argument("--output-dir", required=True, type=Path,
+                        help="Directory to write lora_adapter/ and training_meta.json")
     parser.add_argument("--dry-run", action="store_true",
                         help="Load model and data, print one sample, exit without training")
     parser.add_argument("--epochs", type=int, default=NUM_EPOCHS)
     parser.add_argument("--lr",     type=float, default=LEARNING_RATE)
     args = parser.parse_args()
 
-    train(dry_run=args.dry_run, num_epochs=args.epochs, lr=args.lr)
+    train(
+        sequences_path=args.input,
+        output_dir=args.output_dir,
+        dry_run=args.dry_run,
+        num_epochs=args.epochs,
+        lr=args.lr,
+    )
